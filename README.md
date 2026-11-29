@@ -11,18 +11,18 @@ The current reader reflects the consolidated sources selected for its last succe
 Recent parsed amendment acts, ordered by their source publication date and refreshed by the publishing workflow:
 
 <!-- AI_SUMMARY_START -->
-*Oppsummering av endringene, generert fra publiseringens diff · 2026-11-28*
+*Oppsummering av endringene, generert fra publiseringens diff · 2026-11-29*
 
-1 nytt dokument og 4 endrede dokumenter i denne publiseringen.
+2 nye dokumenter og 5 endrede dokumenter i denne publiseringen.
 
 Nye dokumenter:
-- forskrift/2026-11-24-2474: Forskrift om endring i forskrift om konkursregisteret og om kunngjøringer etter konkursloven (Justis- og beredskapsdepartementet)
+- forskrift/2026-11-25-2499: Forskrift om skip som bruker batterisystem (Nærings- og fiskeridepartementet)
+- forskrift/2026-11-27-2523: Forskrift om endring i forskrift 28. februar 1997 nr. 153 om kringkasting og audiovisuelle bestillingstjenester mv. (Kultur- og likestillingsdepartementet)
 
 Endrede dokumenter etter endringskilde:
-- forskrift/2026-11-25-2477 endrer 1 dokument: forskrift/2012-01-20-84 Transportklagenemndforskriften
-- forskrift/2026-11-24-2476 endrer 1 dokument: forskrift/2026-06-22-1211 Forskrift om regulering av fisket etter brisling i 2026–2027
-- forskrift/2026-11-24-2475 endrer 1 dokument: forskrift/2022-04-06-633 Dyreimportforskriften
-- forskrift/2026-11-24-2473 endrer 1 dokument: forskrift/2025-09-11-1850 Opptaksforskrifta
+- forskrift/2026-11-27-2523 endrer 1 dokument: forskrift/1997-02-28-153 Kringkastingsforskriften
+- forskrift/2026-06-18-2491 endrer 1 dokument: forskrift/2012-06-07-518 Stortingets forretningsorden
+- (endringskilde ikke oppgitt) endrer 3 dokumenter: lov/2025-02-28-2 Endringslov til kringkastingsloven mv.; lov/2025-06-10-30 Endringslov til folketrygdloven; lov/2026-06-23-64 Endringslov til folketrygdloven
 <!-- AI_SUMMARY_END -->
 
 <!-- RECENT_AMENDMENTS_START -->
@@ -40,11 +40,11 @@ Endrede dokumenter etter endringskilde:
 
 | Date | Amendment | Targets |
 |---|---|---|
-| 2026-11-26 | Stortingsvedtak om endringer i Stortingets forretningsorden | [`forskrift/2012-06-07-518`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2012-06-07-518.html) |
-| 2026-11-25 | Forskrift om endring i forskrift om konkursregisteret og om kunngjø… | [`forskrift/1993-08-23-824`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1993-08-23-824.html) |
-| 2026-11-25 | Endr. i dyreimportforskriften | [`forskrift/2022-04-06-633`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2022-04-06-633.html) |
-| 2026-11-25 | Endr. i transportklagenemndforskriften | [`forskrift/2012-01-20-84`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2012-01-20-84.html) |
-| 2026-11-25 | Endr. i opptaksforskrifta | [`forskrift/2025-09-11-1850`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2025-09-11-1850.html) |
+| 2026-11-27 | Forskrift om endring av forskrift 21. desember 1990 nr. 1027 om sta… | [`forskrift/1990-12-21-1027`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1990-12-21-1027.html) |
+| 2026-11-27 | Endring av delt ikraftsetting av lov 10. juni 2025 nr. 30 om endrin… | [`forskrift/2025-08-29-1743`](https://lovdata.no/dokument/SFO/forskrift/2025-08-29-1743) [`lov/1997-02-28-19`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-1997-02-28-19.html) [`lov/2025-06-10-30`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-2025-06-10-30.html) |
+| 2026-11-27 | Forskrift om endring i forskrift om fosterhjem | [`forskrift/2023-10-13-1632`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2023-10-13-1632.html) |
+| 2026-11-27 | Endr. i politiregisterforskriften | [`forskrift/2013-09-20-1097`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2013-09-20-1097.html) |
+| 2026-11-27 | Endr. i kringkastingsforskriften | [`forskrift/1997-02-28-153`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1997-02-28-153.html) |
 <!-- RECENT_AMENDMENTS_END -->
 
 ## Read, search, and subscribe

@@ -6,6 +6,21 @@ No entries exist between 28 July and 2 November 2026: the summary step depended 
 
 <!-- ENTRIES -->
 
+## 2026-11-29
+
+*Oppsummering av endringene, generert fra publiseringens diff*
+
+2 nye dokumenter og 5 endrede dokumenter i denne publiseringen.
+
+Nye dokumenter:
+- forskrift/2026-11-25-2499: Forskrift om skip som bruker batterisystem (Nærings- og fiskeridepartementet)
+- forskrift/2026-11-27-2523: Forskrift om endring i forskrift 28. februar 1997 nr. 153 om kringkasting og audiovisuelle bestillingstjenester mv. (Kultur- og likestillingsdepartementet)
+
+Endrede dokumenter etter endringskilde:
+- forskrift/2026-11-27-2523 endrer 1 dokument: forskrift/1997-02-28-153 Kringkastingsforskriften
+- forskrift/2026-06-18-2491 endrer 1 dokument: forskrift/2012-06-07-518 Stortingets forretningsorden
+- (endringskilde ikke oppgitt) endrer 3 dokumenter: lov/2025-02-28-2 Endringslov til kringkastingsloven mv.; lov/2025-06-10-30 Endringslov til folketrygdloven; lov/2026-06-23-64 Endringslov til folketrygdloven
+
 ## 2026-11-28
 
 *Oppsummering av endringene, generert fra publiseringens diff*
