@@ -11,18 +11,34 @@ The current reader reflects the consolidated sources selected for its last succe
 Recent parsed amendment acts, ordered by their source publication date and refreshed by the publishing workflow:
 
 <!-- AI_SUMMARY_START -->
-*Oppsummering av endringene, generert fra publiseringens diff · 2026-11-29*
+*Oppsummering av endringene, generert fra publiseringens diff · 2026-12-02*
 
-2 nye dokumenter og 5 endrede dokumenter i denne publiseringen.
+11 nye dokumenter og 12 endrede dokumenter i denne publiseringen.
 
 Nye dokumenter:
-- forskrift/2026-11-25-2499: Forskrift om skip som bruker batterisystem (Nærings- og fiskeridepartementet)
-- forskrift/2026-11-27-2523: Forskrift om endring i forskrift 28. februar 1997 nr. 153 om kringkasting og audiovisuelle bestillingstjenester mv. (Kultur- og likestillingsdepartementet)
+- forskrift/2026-11-24-2506: Forskrift om endring i forskrift om fosterhjem (Barne- og familiedepartementet)
+- forskrift/2026-11-25-2500: Forskrift om endring i forskrift om normaltransport på riks-, fylkes- og kommunale veger (Samferdselsdepartementet)
+- forskrift/2026-11-25-2501: Forskrift om endring i forskrift om tømmertransport på riks-, fylkes- og kommunale veger (Samferdselsdepartementet)
+- forskrift/2026-11-25-2502: Forskrift om endring i forskrift om modulvogntog på riks-, fylkes- og kommunale veger (Samferdselsdepartementet)
+- forskrift/2026-11-25-2503: Forskrift om endring i forskrift om spesialtransport på riks-, fylkes- og kommunale veger (Samferdselsdepartementet)
+- forskrift/2026-11-25-2504: Forskrift om endring i forskrift om 12/100 for spesialtransport på riks-, fylkes- og kommunale veger (Samferdselsdepartementet)
+- forskrift/2026-11-25-2505: Forskrift om endring i forskrift om 12/65 for mobilkran, betongpumpebil og liftbil på riks-, fylkes- og kommunale veger (Samferdselsdepartementet)
+- forskrift/2026-11-27-2507: Forskrift om endring av forskrift 21. desember 1990 nr. 1027 om standardisert erstatning etter lov om yrkesskadeforsikring (Justis- og beredskapsdepartementet)
+- forskrift/2026-11-27-2508: Forskrift om endring i forskrift 20. september 2013 nr. 1097 om behandling av opplysninger i politiet og påtalemyndigheten (Justis- og beredskapsdepartementet)
+- forskrift/2026-11-27-2527: Fastsetting av ansvarlig myndighet etter CBAM-loven § 3 for autorisering av CBAM-deklaranter etter forordning (EU) 2023/956 (CBAM-forordningen) artikkel 5 og 17 og delegering av Kongens myndighet etter CBAM-loven § 3 til å bestemme hvem som er ansvarlig myndighet etter loven (Klima- og miljødepartementet)
+- forskrift/2026-11-27-2528: Delegering av Kongens myndighet til å gi forskrift etter lov 19. juni 2026 nr. 52 om justering av karbonpris ved import av varer til EØS (CBAM-loven) §§ 2 annet og tredje ledd og 5 første ledd (Klima- og miljødepartementet)
 
 Endrede dokumenter etter endringskilde:
-- forskrift/2026-11-27-2523 endrer 1 dokument: forskrift/1997-02-28-153 Kringkastingsforskriften
-- forskrift/2026-06-18-2491 endrer 1 dokument: forskrift/2012-06-07-518 Stortingets forretningsorden
-- (endringskilde ikke oppgitt) endrer 3 dokumenter: lov/2025-02-28-2 Endringslov til kringkastingsloven mv.; lov/2025-06-10-30 Endringslov til folketrygdloven; lov/2026-06-23-64 Endringslov til folketrygdloven
+- forskrift/2026-11-25-2505 endrer 1 dokument: forskrift/2023-10-24-1699 Veglister 12/65 mobilkran m.m.
+- forskrift/2026-11-25-2504 endrer 1 dokument: forskrift/2023-10-24-1698 Veglister 12/100 spesialtransport
+- forskrift/2026-11-25-2503 endrer 1 dokument: forskrift/2023-10-24-1697 Veglister spesialtransport
+- forskrift/2026-11-25-2502 endrer 1 dokument: forskrift/2023-10-24-1696 Veglister modulvogntog
+- forskrift/2026-11-25-2501 endrer 1 dokument: forskrift/2023-10-24-1695 Veglister tømmertransport
+- forskrift/2026-11-25-2500 endrer 1 dokument: forskrift/2023-10-24-1694 Veglister normaltransport
+- forskrift/2026-11-24-2462 endrer 1 dokument: forskrift/2025-12-12-2508 Utrullingsforskriften
+- forskrift/2026-10-21-2175 endrer 1 dokument: forskrift/2010-09-30-1307 Forskrift om makspriser for drosjebilkjøring
+- forskrift/2025-12-04-2416 endrer 1 dokument: forskrift/1997-02-28-153 Kringkastingsforskriften
+- (endringskilde ikke oppgitt) endrer 3 dokumenter: forskrift/2026-10-15-2077 Endr. i tollavgiftsforskriften; lov/2025-06-10-30 Endringslov til folketrygdloven; lov/2026-06-19-52 CBAM-loven
 <!-- AI_SUMMARY_END -->
 
 <!-- RECENT_AMENDMENTS_START -->
@@ -40,11 +56,11 @@ Endrede dokumenter etter endringskilde:
 
 | Date | Amendment | Targets |
 |---|---|---|
-| 2026-11-27 | Forskrift om endring av forskrift 21. desember 1990 nr. 1027 om sta… | [`forskrift/1990-12-21-1027`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1990-12-21-1027.html) |
-| 2026-11-27 | Endring av delt ikraftsetting av lov 10. juni 2025 nr. 30 om endrin… | [`forskrift/2025-08-29-1743`](https://lovdata.no/dokument/SFO/forskrift/2025-08-29-1743) [`lov/1997-02-28-19`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-1997-02-28-19.html) [`lov/2025-06-10-30`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-2025-06-10-30.html) |
-| 2026-11-27 | Forskrift om endring i forskrift om fosterhjem | [`forskrift/2023-10-13-1632`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2023-10-13-1632.html) |
-| 2026-11-27 | Endr. i politiregisterforskriften | [`forskrift/2013-09-20-1097`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2013-09-20-1097.html) |
-| 2026-11-27 | Endr. i kringkastingsforskriften | [`forskrift/1997-02-28-153`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1997-02-28-153.html) |
+| 2026-11-30 | Forskrift om endring i forskrift om elsertifikater | [`forskrift/2011-12-16-1398`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2011-12-16-1398.html) |
+| 2026-11-30 | Forskrift om endring i forskrift om bygging av flyttbare innretning… | [`forskrift/1987-09-04-856`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1987-09-04-856.html) [`forskrift/1993-12-22-1239`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1993-12-22-1239.html) [`forskrift/1984-01-31-227`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1984-01-31-227.html) |
+| 2026-11-30 | Forskrift om endring i forskrift om eksport av forsvarsmateriell, f… | [`forskrift/2013-06-19-718`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2013-06-19-718.html) |
+| 2026-11-30 | Forskrift om endring i forskrift om tilskudd til naturrestaurering | [`forskrift/2025-11-02-2228`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2025-11-02-2228.html) |
+| 2026-11-30 | Endr. i våpenforskrifta | [`forskrift/2021-05-07-1452`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2021-05-07-1452.html) |
 <!-- RECENT_AMENDMENTS_END -->
 
 ## Read, search, and subscribe

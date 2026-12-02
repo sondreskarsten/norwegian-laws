@@ -6,6 +6,37 @@ No entries exist between 28 July and 2 November 2026: the summary step depended 
 
 <!-- ENTRIES -->
 
+## 2026-12-02
+
+*Oppsummering av endringene, generert fra publiseringens diff*
+
+11 nye dokumenter og 12 endrede dokumenter i denne publiseringen.
+
+Nye dokumenter:
+- forskrift/2026-11-24-2506: Forskrift om endring i forskrift om fosterhjem (Barne- og familiedepartementet)
+- forskrift/2026-11-25-2500: Forskrift om endring i forskrift om normaltransport på riks-, fylkes- og kommunale veger (Samferdselsdepartementet)
+- forskrift/2026-11-25-2501: Forskrift om endring i forskrift om tømmertransport på riks-, fylkes- og kommunale veger (Samferdselsdepartementet)
+- forskrift/2026-11-25-2502: Forskrift om endring i forskrift om modulvogntog på riks-, fylkes- og kommunale veger (Samferdselsdepartementet)
+- forskrift/2026-11-25-2503: Forskrift om endring i forskrift om spesialtransport på riks-, fylkes- og kommunale veger (Samferdselsdepartementet)
+- forskrift/2026-11-25-2504: Forskrift om endring i forskrift om 12/100 for spesialtransport på riks-, fylkes- og kommunale veger (Samferdselsdepartementet)
+- forskrift/2026-11-25-2505: Forskrift om endring i forskrift om 12/65 for mobilkran, betongpumpebil og liftbil på riks-, fylkes- og kommunale veger (Samferdselsdepartementet)
+- forskrift/2026-11-27-2507: Forskrift om endring av forskrift 21. desember 1990 nr. 1027 om standardisert erstatning etter lov om yrkesskadeforsikring (Justis- og beredskapsdepartementet)
+- forskrift/2026-11-27-2508: Forskrift om endring i forskrift 20. september 2013 nr. 1097 om behandling av opplysninger i politiet og påtalemyndigheten (Justis- og beredskapsdepartementet)
+- forskrift/2026-11-27-2527: Fastsetting av ansvarlig myndighet etter CBAM-loven § 3 for autorisering av CBAM-deklaranter etter forordning (EU) 2023/956 (CBAM-forordningen) artikkel 5 og 17 og delegering av Kongens myndighet etter CBAM-loven § 3 til å bestemme hvem som er ansvarlig myndighet etter loven (Klima- og miljødepartementet)
+- forskrift/2026-11-27-2528: Delegering av Kongens myndighet til å gi forskrift etter lov 19. juni 2026 nr. 52 om justering av karbonpris ved import av varer til EØS (CBAM-loven) §§ 2 annet og tredje ledd og 5 første ledd (Klima- og miljødepartementet)
+
+Endrede dokumenter etter endringskilde:
+- forskrift/2026-11-25-2505 endrer 1 dokument: forskrift/2023-10-24-1699 Veglister 12/65 mobilkran m.m.
+- forskrift/2026-11-25-2504 endrer 1 dokument: forskrift/2023-10-24-1698 Veglister 12/100 spesialtransport
+- forskrift/2026-11-25-2503 endrer 1 dokument: forskrift/2023-10-24-1697 Veglister spesialtransport
+- forskrift/2026-11-25-2502 endrer 1 dokument: forskrift/2023-10-24-1696 Veglister modulvogntog
+- forskrift/2026-11-25-2501 endrer 1 dokument: forskrift/2023-10-24-1695 Veglister tømmertransport
+- forskrift/2026-11-25-2500 endrer 1 dokument: forskrift/2023-10-24-1694 Veglister normaltransport
+- forskrift/2026-11-24-2462 endrer 1 dokument: forskrift/2025-12-12-2508 Utrullingsforskriften
+- forskrift/2026-10-21-2175 endrer 1 dokument: forskrift/2010-09-30-1307 Forskrift om makspriser for drosjebilkjøring
+- forskrift/2025-12-04-2416 endrer 1 dokument: forskrift/1997-02-28-153 Kringkastingsforskriften
+- (endringskilde ikke oppgitt) endrer 3 dokumenter: forskrift/2026-10-15-2077 Endr. i tollavgiftsforskriften; lov/2025-06-10-30 Endringslov til folketrygdloven; lov/2026-06-19-52 CBAM-loven
+
 ## 2026-11-29
 
 *Oppsummering av endringene, generert fra publiseringens diff*
