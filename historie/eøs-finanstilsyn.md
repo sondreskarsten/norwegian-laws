@@ -56,6 +56,13 @@ refid: "lov/2016-06-17-30"
 > Loven trer i kraft 1. juli 2025.
 >
 
+### 2027-01-01 — forskrift/2026-11-27-2561
+
+*Delt ikraftsetting av lov 6. februar 2026 nr. 3 om endringer i verdipapirhandelloven mv. (kapitalkrav for verdipapirforetak). Loven del I, II, IV og V trer i kraft 1. januar 2027.*
+
+> Delt ikraftsetting av lov 6. februar 2026 nr. 3 om endringer i verdipapirhandelloven mv. (kapitalkrav for verdipapirforetak). Loven del I, II, IV og V trer i kraft 1. januar 2027.
+>
+
 ## § 1
 
 ### 2025-05-27 — lov/2025-05-27-20

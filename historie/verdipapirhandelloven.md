@@ -6075,6 +6075,13 @@ refid: "lov/2007-06-29-75"
 > Ikraftsetting av lov 6. februar 2026 nr. 2 om folkefinansiering av næringsvirksomhet (folkefinansieringsloven). Loven trer i kraft 1. august 2026.
 >
 
+### 2027-01-01 — forskrift/2026-11-27-2561
+
+*Delt ikraftsetting av lov 6. februar 2026 nr. 3 om endringer i verdipapirhandelloven mv. (kapitalkrav for verdipapirforetak). Loven del I, II, IV og V trer i kraft 1. januar 2027.*
+
+> Delt ikraftsetting av lov 6. februar 2026 nr. 3 om endringer i verdipapirhandelloven mv. (kapitalkrav for verdipapirforetak). Loven del I, II, IV og V trer i kraft 1. januar 2027.
+>
+
 ## § 1
 
 ### 2016-06-17 — lov/2016-06-17-30

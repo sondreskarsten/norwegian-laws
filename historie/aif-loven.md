@@ -705,6 +705,13 @@ refid: "lov/2014-06-20-28"
 > Ikraftsetting av lov 19. juni 2026 nr. 48 om endringer i konkursloven mv. (rekonstruksjonsforhandling). Loven trer i kraft 1. januar 2027.
 >
 
+### 2027-01-01 — forskrift/2026-11-27-2561
+
+*Delt ikraftsetting av lov 6. februar 2026 nr. 3 om endringer i verdipapirhandelloven mv. (kapitalkrav for verdipapirforetak). Loven del I, II, IV og V trer i kraft 1. januar 2027.*
+
+> Delt ikraftsetting av lov 6. februar 2026 nr. 3 om endringer i verdipapirhandelloven mv. (kapitalkrav for verdipapirforetak). Loven del I, II, IV og V trer i kraft 1. januar 2027.
+>
+
 ## § 1a-3
 
 ### 2026-02-06 — lov/2026-02-06-4

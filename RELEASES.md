@@ -6,6 +6,28 @@ No entries exist between 28 July and 2 November 2026: the summary step depended 
 
 <!-- ENTRIES -->
 
+## 2026-12-03
+
+*Oppsummering av endringene, generert fra publiseringens diff*
+
+6 nye dokumenter og 6 endrede dokumenter i denne publiseringen.
+
+Nye dokumenter:
+- forskrift/2026-11-16-2551: Forskrift om endring i forskrift om elsertifikater (Energidepartementet)
+- forskrift/2026-11-18-2552: Forskrift om gebyr for behandling av private planforslag i Longyearbyen (Klima- og miljødepartementet)
+- forskrift/2026-11-25-2553: Forskrift om endring i forskrift om bygging av flyttbare innretninger, forskrift om risikoanalyse for flyttbare innretninger og forskrift om sikringstiltak mot brann og eksplosjon på flyttbare innretninger (Nærings- og fiskeridepartementet)
+- forskrift/2026-11-27-2556: Forskrift om justering av karbonpris ved import av varer til EØS (CBAM-forskriften) (Finansdepartementet\nKlima- og miljødepartementet)
+- forskrift/2026-11-27-2562: Overføring av forvaltningsansvaret for ansvarlig myndighets oppgaver etter artikkel 5 og 17 for autorisering av CBAM-deklaranter i forordning (EU) 2023/956 (CBAM-forordningen) fra Klima- og miljødepartementet til Finansdepartementet (Statsministerens kontor)
+- forskrift/2026-11-30-2560: Forskrift om midlertidig bruk av utenlandsregistrert motorvogn (midlertidigforskriften) (Finansdepartementet)
+
+Endrede dokumenter etter endringskilde:
+- forskrift/2026-11-30-2559 endrer 1 dokument: forskrift/2023-10-24-1699 Veglister 12/65 mobilkran m.m.
+- forskrift/2026-11-27-2558 endrer 1 dokument: forskrift/2021-05-07-1452 Våpenforskrifta
+- forskrift/2026-11-27-2557 endrer 1 dokument: forskrift/2014-08-22-1097 CRR/CRD-forskriften
+- forskrift/2026-11-26-2555 endrer 1 dokument: forskrift/2025-11-02-2228 Forskrift om tilskudd til naturrestaurering
+- forskrift/2026-11-26-2554 endrer 1 dokument: forskrift/2013-06-19-718 Eksportkontrollforskriften – ekf.
+- (endringskilde ikke oppgitt) endrer 1 dokument: lov/2026-02-06-3 Endringslov til verdipapirhandelloven mv.
+
 ## 2026-12-02
 
 *Oppsummering av endringene, generert fra publiseringens diff*

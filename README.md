@@ -11,34 +11,25 @@ The current reader reflects the consolidated sources selected for its last succe
 Recent parsed amendment acts, ordered by their source publication date and refreshed by the publishing workflow:
 
 <!-- AI_SUMMARY_START -->
-*Oppsummering av endringene, generert fra publiseringens diff · 2026-12-02*
+*Oppsummering av endringene, generert fra publiseringens diff · 2026-12-03*
 
-11 nye dokumenter og 12 endrede dokumenter i denne publiseringen.
+6 nye dokumenter og 6 endrede dokumenter i denne publiseringen.
 
 Nye dokumenter:
-- forskrift/2026-11-24-2506: Forskrift om endring i forskrift om fosterhjem (Barne- og familiedepartementet)
-- forskrift/2026-11-25-2500: Forskrift om endring i forskrift om normaltransport på riks-, fylkes- og kommunale veger (Samferdselsdepartementet)
-- forskrift/2026-11-25-2501: Forskrift om endring i forskrift om tømmertransport på riks-, fylkes- og kommunale veger (Samferdselsdepartementet)
-- forskrift/2026-11-25-2502: Forskrift om endring i forskrift om modulvogntog på riks-, fylkes- og kommunale veger (Samferdselsdepartementet)
-- forskrift/2026-11-25-2503: Forskrift om endring i forskrift om spesialtransport på riks-, fylkes- og kommunale veger (Samferdselsdepartementet)
-- forskrift/2026-11-25-2504: Forskrift om endring i forskrift om 12/100 for spesialtransport på riks-, fylkes- og kommunale veger (Samferdselsdepartementet)
-- forskrift/2026-11-25-2505: Forskrift om endring i forskrift om 12/65 for mobilkran, betongpumpebil og liftbil på riks-, fylkes- og kommunale veger (Samferdselsdepartementet)
-- forskrift/2026-11-27-2507: Forskrift om endring av forskrift 21. desember 1990 nr. 1027 om standardisert erstatning etter lov om yrkesskadeforsikring (Justis- og beredskapsdepartementet)
-- forskrift/2026-11-27-2508: Forskrift om endring i forskrift 20. september 2013 nr. 1097 om behandling av opplysninger i politiet og påtalemyndigheten (Justis- og beredskapsdepartementet)
-- forskrift/2026-11-27-2527: Fastsetting av ansvarlig myndighet etter CBAM-loven § 3 for autorisering av CBAM-deklaranter etter forordning (EU) 2023/956 (CBAM-forordningen) artikkel 5 og 17 og delegering av Kongens myndighet etter CBAM-loven § 3 til å bestemme hvem som er ansvarlig myndighet etter loven (Klima- og miljødepartementet)
-- forskrift/2026-11-27-2528: Delegering av Kongens myndighet til å gi forskrift etter lov 19. juni 2026 nr. 52 om justering av karbonpris ved import av varer til EØS (CBAM-loven) §§ 2 annet og tredje ledd og 5 første ledd (Klima- og miljødepartementet)
+- forskrift/2026-11-16-2551: Forskrift om endring i forskrift om elsertifikater (Energidepartementet)
+- forskrift/2026-11-18-2552: Forskrift om gebyr for behandling av private planforslag i Longyearbyen (Klima- og miljødepartementet)
+- forskrift/2026-11-25-2553: Forskrift om endring i forskrift om bygging av flyttbare innretninger, forskrift om risikoanalyse for flyttbare innretninger og forskrift om sikringstiltak mot brann og eksplosjon på flyttbare innretninger (Nærings- og fiskeridepartementet)
+- forskrift/2026-11-27-2556: Forskrift om justering av karbonpris ved import av varer til EØS (CBAM-forskriften) (Finansdepartementet\nKlima- og miljødepartementet)
+- forskrift/2026-11-27-2562: Overføring av forvaltningsansvaret for ansvarlig myndighets oppgaver etter artikkel 5 og 17 for autorisering av CBAM-deklaranter i forordning (EU) 2023/956 (CBAM-forordningen) fra Klima- og miljødepartementet til Finansdepartementet (Statsministerens kontor)
+- forskrift/2026-11-30-2560: Forskrift om midlertidig bruk av utenlandsregistrert motorvogn (midlertidigforskriften) (Finansdepartementet)
 
 Endrede dokumenter etter endringskilde:
-- forskrift/2026-11-25-2505 endrer 1 dokument: forskrift/2023-10-24-1699 Veglister 12/65 mobilkran m.m.
-- forskrift/2026-11-25-2504 endrer 1 dokument: forskrift/2023-10-24-1698 Veglister 12/100 spesialtransport
-- forskrift/2026-11-25-2503 endrer 1 dokument: forskrift/2023-10-24-1697 Veglister spesialtransport
-- forskrift/2026-11-25-2502 endrer 1 dokument: forskrift/2023-10-24-1696 Veglister modulvogntog
-- forskrift/2026-11-25-2501 endrer 1 dokument: forskrift/2023-10-24-1695 Veglister tømmertransport
-- forskrift/2026-11-25-2500 endrer 1 dokument: forskrift/2023-10-24-1694 Veglister normaltransport
-- forskrift/2026-11-24-2462 endrer 1 dokument: forskrift/2025-12-12-2508 Utrullingsforskriften
-- forskrift/2026-10-21-2175 endrer 1 dokument: forskrift/2010-09-30-1307 Forskrift om makspriser for drosjebilkjøring
-- forskrift/2025-12-04-2416 endrer 1 dokument: forskrift/1997-02-28-153 Kringkastingsforskriften
-- (endringskilde ikke oppgitt) endrer 3 dokumenter: forskrift/2026-10-15-2077 Endr. i tollavgiftsforskriften; lov/2025-06-10-30 Endringslov til folketrygdloven; lov/2026-06-19-52 CBAM-loven
+- forskrift/2026-11-30-2559 endrer 1 dokument: forskrift/2023-10-24-1699 Veglister 12/65 mobilkran m.m.
+- forskrift/2026-11-27-2558 endrer 1 dokument: forskrift/2021-05-07-1452 Våpenforskrifta
+- forskrift/2026-11-27-2557 endrer 1 dokument: forskrift/2014-08-22-1097 CRR/CRD-forskriften
+- forskrift/2026-11-26-2555 endrer 1 dokument: forskrift/2025-11-02-2228 Forskrift om tilskudd til naturrestaurering
+- forskrift/2026-11-26-2554 endrer 1 dokument: forskrift/2013-06-19-718 Eksportkontrollforskriften – ekf.
+- (endringskilde ikke oppgitt) endrer 1 dokument: lov/2026-02-06-3 Endringslov til verdipapirhandelloven mv.
 <!-- AI_SUMMARY_END -->
 
 <!-- RECENT_AMENDMENTS_START -->
@@ -56,11 +47,11 @@ Endrede dokumenter etter endringskilde:
 
 | Date | Amendment | Targets |
 |---|---|---|
-| 2026-11-30 | Forskrift om endring i forskrift om elsertifikater | [`forskrift/2011-12-16-1398`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2011-12-16-1398.html) |
-| 2026-11-30 | Forskrift om endring i forskrift om bygging av flyttbare innretning… | [`forskrift/1987-09-04-856`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1987-09-04-856.html) [`forskrift/1993-12-22-1239`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1993-12-22-1239.html) [`forskrift/1984-01-31-227`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1984-01-31-227.html) |
-| 2026-11-30 | Forskrift om endring i forskrift om eksport av forsvarsmateriell, f… | [`forskrift/2013-06-19-718`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2013-06-19-718.html) |
-| 2026-11-30 | Forskrift om endring i forskrift om tilskudd til naturrestaurering | [`forskrift/2025-11-02-2228`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2025-11-02-2228.html) |
-| 2026-11-30 | Endr. i våpenforskrifta | [`forskrift/2021-05-07-1452`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2021-05-07-1452.html) |
+| 2026-12-01 | Endr. i naturgassforskriften | [`forskrift/2003-11-14-1342`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2003-11-14-1342.html) |
+| 2026-12-01 | Endr. i regnskapsførerforskriften | [`forskrift/2022-12-16-2270`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2022-12-16-2270.html) |
+| 2026-12-01 | Endr. i finansforetaksforskriften | [`forskrift/2016-12-09-1502`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2016-12-09-1502.html) |
+| 2026-12-01 | Endr. i CRR/CRD-forskriften og finansforetaksforskriften | [`forskrift/2014-08-22-1097`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2014-08-22-1097.html) [`forskrift/2016-12-09-1502`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2016-12-09-1502.html) |
+| 2026-12-01 | Endr. i brann- og redningsvesenforskriften | [`forskrift/2021-09-15-2755`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2021-09-15-2755.html) |
 <!-- RECENT_AMENDMENTS_END -->
 
 ## Read, search, and subscribe
