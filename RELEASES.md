@@ -6,6 +6,29 @@ No entries exist between 28 July and 2 November 2026: the summary step depended 
 
 <!-- ENTRIES -->
 
+## 2026-12-04
+
+*Oppsummering av endringene, generert fra publiseringens diff*
+
+5 nye dokumenter og 24 endrede dokumenter i denne publiseringen.
+
+Nye dokumenter:
+- forskrift/2026-11-18-2585: Forskrift om endring i forskrift til lov om felles regler for det indre marked for naturgass (naturgassforskriften) (Energidepartementet)
+- forskrift/2026-11-30-2590: Forskrift om endring i forskrift om finansforetak og finanskonsern (finansforetaksforskriften) (Finansdepartementet)
+- forskrift/2026-12-01-2593: Forskrift om regulering av fisket etter dyphavsarter i NEAFCs reguleringsområde i 2027 (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-01-2595: Forskrift om endring i innkrevingsforskriften (Finansdepartementet)
+- forskrift/2026-12-01-2596: Forskrift om endring i forskrift til lov om regnskapsførere (regnskapsførerforskriften) (Finansdepartementet)
+
+Endrede dokumenter etter endringskilde:
+- forskrift/2026-12-01-2595 endrer 1 dokument: forskrift/2025-07-01-1396 Innkrevingsforskriften
+- forskrift/2026-12-01-2594 endrer 1 dokument: forskrift/2025-09-11-1850 Opptaksforskrifta
+- forskrift/2026-12-01-2592 endrer 1 dokument: forskrift/2014-08-22-1097 CRR/CRD-forskriften
+- forskrift/2026-12-01-2591 endrer 1 dokument: forskrift/2021-09-15-2755 Brann- og redningsvesenforskriften
+- forskrift/2026-11-30-2589 endrer 1 dokument: forskrift/2015-08-25-999 Solvens II-forskriften
+- forskrift/2026-11-30-2588 endrer 1 dokument: forskrift/2016-12-09-1502 Finansforetaksforskriften
+- forskrift/2026-11-27-2587 endrer 1 dokument: forskrift/2025-12-19-2826 Forskrift om regulering av fisket etter torsk, hyse og sei nord for 62 grader nord i 2026
+- forskrift/2026-11-25-2586 endrer 17 dokumenter: forskrift/1984-01-31-227 Forskrift om brannsikring, flyttbare innretninger; forskrift/1987-06-15-507 Forskrift om sikkerhetstiltak m.m. på skip; forskrift/1987-06-30-580 Forskrift om vakthold på norske skip; forskrift/1999-09-06-1047 Forskrift om passasjerregistrering på skip; forskrift/2000-06-13-660 Forskrift om konstruksjon, utstyr og drift av fiskefartøy med lengde 15 meter eller mer; forskrift/2014-06-05-805 Forskrift om helseundersøkelse på skip; … og 11 til
+
 ## 2026-12-03
 
 *Oppsummering av endringene, generert fra publiseringens diff*

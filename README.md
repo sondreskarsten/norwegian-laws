@@ -11,25 +11,26 @@ The current reader reflects the consolidated sources selected for its last succe
 Recent parsed amendment acts, ordered by their source publication date and refreshed by the publishing workflow:
 
 <!-- AI_SUMMARY_START -->
-*Oppsummering av endringene, generert fra publiseringens diff · 2026-12-03*
+*Oppsummering av endringene, generert fra publiseringens diff · 2026-12-04*
 
-6 nye dokumenter og 6 endrede dokumenter i denne publiseringen.
+5 nye dokumenter og 24 endrede dokumenter i denne publiseringen.
 
 Nye dokumenter:
-- forskrift/2026-11-16-2551: Forskrift om endring i forskrift om elsertifikater (Energidepartementet)
-- forskrift/2026-11-18-2552: Forskrift om gebyr for behandling av private planforslag i Longyearbyen (Klima- og miljødepartementet)
-- forskrift/2026-11-25-2553: Forskrift om endring i forskrift om bygging av flyttbare innretninger, forskrift om risikoanalyse for flyttbare innretninger og forskrift om sikringstiltak mot brann og eksplosjon på flyttbare innretninger (Nærings- og fiskeridepartementet)
-- forskrift/2026-11-27-2556: Forskrift om justering av karbonpris ved import av varer til EØS (CBAM-forskriften) (Finansdepartementet\nKlima- og miljødepartementet)
-- forskrift/2026-11-27-2562: Overføring av forvaltningsansvaret for ansvarlig myndighets oppgaver etter artikkel 5 og 17 for autorisering av CBAM-deklaranter i forordning (EU) 2023/956 (CBAM-forordningen) fra Klima- og miljødepartementet til Finansdepartementet (Statsministerens kontor)
-- forskrift/2026-11-30-2560: Forskrift om midlertidig bruk av utenlandsregistrert motorvogn (midlertidigforskriften) (Finansdepartementet)
+- forskrift/2026-11-18-2585: Forskrift om endring i forskrift til lov om felles regler for det indre marked for naturgass (naturgassforskriften) (Energidepartementet)
+- forskrift/2026-11-30-2590: Forskrift om endring i forskrift om finansforetak og finanskonsern (finansforetaksforskriften) (Finansdepartementet)
+- forskrift/2026-12-01-2593: Forskrift om regulering av fisket etter dyphavsarter i NEAFCs reguleringsområde i 2027 (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-01-2595: Forskrift om endring i innkrevingsforskriften (Finansdepartementet)
+- forskrift/2026-12-01-2596: Forskrift om endring i forskrift til lov om regnskapsførere (regnskapsførerforskriften) (Finansdepartementet)
 
 Endrede dokumenter etter endringskilde:
-- forskrift/2026-11-30-2559 endrer 1 dokument: forskrift/2023-10-24-1699 Veglister 12/65 mobilkran m.m.
-- forskrift/2026-11-27-2558 endrer 1 dokument: forskrift/2021-05-07-1452 Våpenforskrifta
-- forskrift/2026-11-27-2557 endrer 1 dokument: forskrift/2014-08-22-1097 CRR/CRD-forskriften
-- forskrift/2026-11-26-2555 endrer 1 dokument: forskrift/2025-11-02-2228 Forskrift om tilskudd til naturrestaurering
-- forskrift/2026-11-26-2554 endrer 1 dokument: forskrift/2013-06-19-718 Eksportkontrollforskriften – ekf.
-- (endringskilde ikke oppgitt) endrer 1 dokument: lov/2026-02-06-3 Endringslov til verdipapirhandelloven mv.
+- forskrift/2026-12-01-2595 endrer 1 dokument: forskrift/2025-07-01-1396 Innkrevingsforskriften
+- forskrift/2026-12-01-2594 endrer 1 dokument: forskrift/2025-09-11-1850 Opptaksforskrifta
+- forskrift/2026-12-01-2592 endrer 1 dokument: forskrift/2014-08-22-1097 CRR/CRD-forskriften
+- forskrift/2026-12-01-2591 endrer 1 dokument: forskrift/2021-09-15-2755 Brann- og redningsvesenforskriften
+- forskrift/2026-11-30-2589 endrer 1 dokument: forskrift/2015-08-25-999 Solvens II-forskriften
+- forskrift/2026-11-30-2588 endrer 1 dokument: forskrift/2016-12-09-1502 Finansforetaksforskriften
+- forskrift/2026-11-27-2587 endrer 1 dokument: forskrift/2025-12-19-2826 Forskrift om regulering av fisket etter torsk, hyse og sei nord for 62 grader nord i 2026
+- forskrift/2026-11-25-2586 endrer 17 dokumenter: forskrift/1984-01-31-227 Forskrift om brannsikring, flyttbare innretninger; forskrift/1987-06-15-507 Forskrift om sikkerhetstiltak m.m. på skip; forskrift/1987-06-30-580 Forskrift om vakthold på norske skip; forskrift/1999-09-06-1047 Forskrift om passasjerregistrering på skip; forskrift/2000-06-13-660 Forskrift om konstruksjon, utstyr og drift av fiskefartøy med lengde 15 meter eller mer; forskrift/2014-06-05-805 Forskrift om helseundersøkelse på skip; … og 11 til
 <!-- AI_SUMMARY_END -->
 
 <!-- RECENT_AMENDMENTS_START -->
@@ -47,11 +48,11 @@ Endrede dokumenter etter endringskilde:
 
 | Date | Amendment | Targets |
 |---|---|---|
+| 2026-12-02 | Særavgiftsforskriften | [`forskrift/1975-12-16-1`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1975-12-16-1.html) [`forskrift/1986-07-02-1430`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1986-07-02-1430.html) [`forskrift/1986-07-04-1433`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1986-07-04-1433.html) … |
+| 2026-12-02 | Endr. i sivilforsvarsforskriften | [`forskrift/2022-02-14-253`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2022-02-14-253.html) |
+| 2026-12-02 | Forskrift om endring i forskrift om innsendelse og offentliggjøring… | [`forskrift/2007-12-06-1359`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2007-12-06-1359.html) |
+| 2026-12-02 | Endr. i dyreimportforskriften | [`forskrift/2022-04-06-633`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2022-04-06-633.html) |
 | 2026-12-01 | Endr. i naturgassforskriften | [`forskrift/2003-11-14-1342`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2003-11-14-1342.html) |
-| 2026-12-01 | Endr. i regnskapsførerforskriften | [`forskrift/2022-12-16-2270`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2022-12-16-2270.html) |
-| 2026-12-01 | Endr. i finansforetaksforskriften | [`forskrift/2016-12-09-1502`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2016-12-09-1502.html) |
-| 2026-12-01 | Endr. i CRR/CRD-forskriften og finansforetaksforskriften | [`forskrift/2014-08-22-1097`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2014-08-22-1097.html) [`forskrift/2016-12-09-1502`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2016-12-09-1502.html) |
-| 2026-12-01 | Endr. i brann- og redningsvesenforskriften | [`forskrift/2021-09-15-2755`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2021-09-15-2755.html) |
 <!-- RECENT_AMENDMENTS_END -->
 
 ## Read, search, and subscribe
