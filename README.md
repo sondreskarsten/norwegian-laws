@@ -11,26 +11,22 @@ The current reader reflects the consolidated sources selected for its last succe
 Recent parsed amendment acts, ordered by their source publication date and refreshed by the publishing workflow:
 
 <!-- AI_SUMMARY_START -->
-*Oppsummering av endringene, generert fra publiseringens diff · 2026-12-04*
+*Oppsummering av endringene, generert fra publiseringens diff · 2026-12-05*
 
-5 nye dokumenter og 24 endrede dokumenter i denne publiseringen.
+7 nye dokumenter og 3 endrede dokumenter i denne publiseringen.
 
 Nye dokumenter:
-- forskrift/2026-11-18-2585: Forskrift om endring i forskrift til lov om felles regler for det indre marked for naturgass (naturgassforskriften) (Energidepartementet)
-- forskrift/2026-11-30-2590: Forskrift om endring i forskrift om finansforetak og finanskonsern (finansforetaksforskriften) (Finansdepartementet)
-- forskrift/2026-12-01-2593: Forskrift om regulering av fisket etter dyphavsarter i NEAFCs reguleringsområde i 2027 (Nærings- og fiskeridepartementet)
-- forskrift/2026-12-01-2595: Forskrift om endring i innkrevingsforskriften (Finansdepartementet)
-- forskrift/2026-12-01-2596: Forskrift om endring i forskrift til lov om regnskapsførere (regnskapsførerforskriften) (Finansdepartementet)
+- forskrift/2026-11-24-2612: Forskrift om endring i forskrift om innsendelse og offentliggjøring i forbindelse med flaggepliktig verdipapirhandel, samt delegering av myndighet til å unnta fra språkkrav etter verdipapirhandelloven (Finansdepartementet)
+- forskrift/2026-11-27-2618: Forskrift om avlsfremmende tiltak på honningbier (biavlsforskriften) (Landbruks- og matdepartementet)
+- forskrift/2026-11-30-2613: Forskrift til særavgiftsloven (særavgiftsforskriften) (Finansdepartementet)
+- forskrift/2026-11-30-2619: Forskrift om vekter og dimensjoner ved kjøring på offentlig veg (vekt- og dimensjonsforskriften) (Samferdselsdepartementet)
+- forskrift/2026-12-01-2615: Forskrift om regulering av fisket etter hestmakrell i 2027 (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-01-2616: Forskrift om regulering av fisket etter tobis i 2027 (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-02-2617: Forskrift om endring i forskrift om sivilforsvar (Justis- og beredskapsdepartementet)
 
 Endrede dokumenter etter endringskilde:
-- forskrift/2026-12-01-2595 endrer 1 dokument: forskrift/2025-07-01-1396 Innkrevingsforskriften
-- forskrift/2026-12-01-2594 endrer 1 dokument: forskrift/2025-09-11-1850 Opptaksforskrifta
-- forskrift/2026-12-01-2592 endrer 1 dokument: forskrift/2014-08-22-1097 CRR/CRD-forskriften
-- forskrift/2026-12-01-2591 endrer 1 dokument: forskrift/2021-09-15-2755 Brann- og redningsvesenforskriften
-- forskrift/2026-11-30-2589 endrer 1 dokument: forskrift/2015-08-25-999 Solvens II-forskriften
-- forskrift/2026-11-30-2588 endrer 1 dokument: forskrift/2016-12-09-1502 Finansforetaksforskriften
-- forskrift/2026-11-27-2587 endrer 1 dokument: forskrift/2025-12-19-2826 Forskrift om regulering av fisket etter torsk, hyse og sei nord for 62 grader nord i 2026
-- forskrift/2026-11-25-2586 endrer 17 dokumenter: forskrift/1984-01-31-227 Forskrift om brannsikring, flyttbare innretninger; forskrift/1987-06-15-507 Forskrift om sikkerhetstiltak m.m. på skip; forskrift/1987-06-30-580 Forskrift om vakthold på norske skip; forskrift/1999-09-06-1047 Forskrift om passasjerregistrering på skip; forskrift/2000-06-13-660 Forskrift om konstruksjon, utstyr og drift av fiskefartøy med lengde 15 meter eller mer; forskrift/2014-06-05-805 Forskrift om helseundersøkelse på skip; … og 11 til
+- forskrift/2026-11-15-2361 endrer 1 dokument: forskrift/2022-04-06-633 Dyreimportforskriften
+- (endringskilde ikke oppgitt) endrer 2 dokumenter: forskrift/2015-12-16-1685 Forskrift om endring av motorvogners avgiftsmessige status; forskrift/2015-12-16-1686 Forskrift om godkjenning av denaturering av etanolholdige preparater
 <!-- AI_SUMMARY_END -->
 
 <!-- RECENT_AMENDMENTS_START -->
@@ -48,11 +44,11 @@ Endrede dokumenter etter endringskilde:
 
 | Date | Amendment | Targets |
 |---|---|---|
+| 2026-12-03 | Biavlsforskriften | [`forskrift/2001-04-18-426`](https://lovdata.no/dokument/SFO/forskrift/2001-04-18-426) |
+| 2026-12-03 | Endr. i CRR/CRD-forskriften | [`forskrift/2014-08-22-1097`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2014-08-22-1097.html) |
+| 2026-12-03 | Endr. i innkrevingsforskriften | [`forskrift/2025-07-01-1396`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2025-07-01-1396.html) |
+| 2026-12-03 | Vedtak om endring i kampaktivitetslisten | [`forskrift/2016-12-22-1924`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2016-12-22-1924.html) |
 | 2026-12-02 | Særavgiftsforskriften | [`forskrift/1975-12-16-1`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1975-12-16-1.html) [`forskrift/1986-07-02-1430`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1986-07-02-1430.html) [`forskrift/1986-07-04-1433`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1986-07-04-1433.html) … |
-| 2026-12-02 | Endr. i sivilforsvarsforskriften | [`forskrift/2022-02-14-253`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2022-02-14-253.html) |
-| 2026-12-02 | Forskrift om endring i forskrift om innsendelse og offentliggjøring… | [`forskrift/2007-12-06-1359`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2007-12-06-1359.html) |
-| 2026-12-02 | Endr. i dyreimportforskriften | [`forskrift/2022-04-06-633`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2022-04-06-633.html) |
-| 2026-12-01 | Endr. i naturgassforskriften | [`forskrift/2003-11-14-1342`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2003-11-14-1342.html) |
 <!-- RECENT_AMENDMENTS_END -->
 
 ## Read, search, and subscribe

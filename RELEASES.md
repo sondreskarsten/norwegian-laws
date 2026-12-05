@@ -6,6 +6,25 @@ No entries exist between 28 July and 2 November 2026: the summary step depended 
 
 <!-- ENTRIES -->
 
+## 2026-12-05
+
+*Oppsummering av endringene, generert fra publiseringens diff*
+
+7 nye dokumenter og 3 endrede dokumenter i denne publiseringen.
+
+Nye dokumenter:
+- forskrift/2026-11-24-2612: Forskrift om endring i forskrift om innsendelse og offentliggjøring i forbindelse med flaggepliktig verdipapirhandel, samt delegering av myndighet til å unnta fra språkkrav etter verdipapirhandelloven (Finansdepartementet)
+- forskrift/2026-11-27-2618: Forskrift om avlsfremmende tiltak på honningbier (biavlsforskriften) (Landbruks- og matdepartementet)
+- forskrift/2026-11-30-2613: Forskrift til særavgiftsloven (særavgiftsforskriften) (Finansdepartementet)
+- forskrift/2026-11-30-2619: Forskrift om vekter og dimensjoner ved kjøring på offentlig veg (vekt- og dimensjonsforskriften) (Samferdselsdepartementet)
+- forskrift/2026-12-01-2615: Forskrift om regulering av fisket etter hestmakrell i 2027 (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-01-2616: Forskrift om regulering av fisket etter tobis i 2027 (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-02-2617: Forskrift om endring i forskrift om sivilforsvar (Justis- og beredskapsdepartementet)
+
+Endrede dokumenter etter endringskilde:
+- forskrift/2026-11-15-2361 endrer 1 dokument: forskrift/2022-04-06-633 Dyreimportforskriften
+- (endringskilde ikke oppgitt) endrer 2 dokumenter: forskrift/2015-12-16-1685 Forskrift om endring av motorvogners avgiftsmessige status; forskrift/2015-12-16-1686 Forskrift om godkjenning av denaturering av etanolholdige preparater
+
 ## 2026-12-04
 
 *Oppsummering av endringene, generert fra publiseringens diff*
