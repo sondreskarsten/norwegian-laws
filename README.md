@@ -11,22 +11,13 @@ The current reader reflects the consolidated sources selected for its last succe
 Recent parsed amendment acts, ordered by their source publication date and refreshed by the publishing workflow:
 
 <!-- AI_SUMMARY_START -->
-*Oppsummering av endringene, generert fra publiseringens diff · 2026-12-05*
+*Oppsummering av endringene, generert fra publiseringens diff · 2026-12-06*
 
-7 nye dokumenter og 3 endrede dokumenter i denne publiseringen.
-
-Nye dokumenter:
-- forskrift/2026-11-24-2612: Forskrift om endring i forskrift om innsendelse og offentliggjøring i forbindelse med flaggepliktig verdipapirhandel, samt delegering av myndighet til å unnta fra språkkrav etter verdipapirhandelloven (Finansdepartementet)
-- forskrift/2026-11-27-2618: Forskrift om avlsfremmende tiltak på honningbier (biavlsforskriften) (Landbruks- og matdepartementet)
-- forskrift/2026-11-30-2613: Forskrift til særavgiftsloven (særavgiftsforskriften) (Finansdepartementet)
-- forskrift/2026-11-30-2619: Forskrift om vekter og dimensjoner ved kjøring på offentlig veg (vekt- og dimensjonsforskriften) (Samferdselsdepartementet)
-- forskrift/2026-12-01-2615: Forskrift om regulering av fisket etter hestmakrell i 2027 (Nærings- og fiskeridepartementet)
-- forskrift/2026-12-01-2616: Forskrift om regulering av fisket etter tobis i 2027 (Nærings- og fiskeridepartementet)
-- forskrift/2026-12-02-2617: Forskrift om endring i forskrift om sivilforsvar (Justis- og beredskapsdepartementet)
+2 endrede dokumenter i denne publiseringen.
 
 Endrede dokumenter etter endringskilde:
-- forskrift/2026-11-15-2361 endrer 1 dokument: forskrift/2022-04-06-633 Dyreimportforskriften
-- (endringskilde ikke oppgitt) endrer 2 dokumenter: forskrift/2015-12-16-1685 Forskrift om endring av motorvogners avgiftsmessige status; forskrift/2015-12-16-1686 Forskrift om godkjenning av denaturering av etanolholdige preparater
+- forskrift/2026-12-02-2621 endrer 1 dokument: forskrift/2014-08-22-1097 CRR/CRD-forskriften
+- forskrift/2026-12-02-2620 endrer 1 dokument: forskrift/2025-07-01-1396 Innkrevingsforskriften
 <!-- AI_SUMMARY_END -->
 
 <!-- RECENT_AMENDMENTS_START -->
@@ -44,11 +35,11 @@ Endrede dokumenter etter endringskilde:
 
 | Date | Amendment | Targets |
 |---|---|---|
-| 2026-12-03 | Biavlsforskriften | [`forskrift/2001-04-18-426`](https://lovdata.no/dokument/SFO/forskrift/2001-04-18-426) |
-| 2026-12-03 | Endr. i CRR/CRD-forskriften | [`forskrift/2014-08-22-1097`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2014-08-22-1097.html) |
-| 2026-12-03 | Endr. i innkrevingsforskriften | [`forskrift/2025-07-01-1396`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2025-07-01-1396.html) |
-| 2026-12-03 | Vedtak om endring i kampaktivitetslisten | [`forskrift/2016-12-22-1924`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2016-12-22-1924.html) |
-| 2026-12-02 | Særavgiftsforskriften | [`forskrift/1975-12-16-1`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1975-12-16-1.html) [`forskrift/1986-07-02-1430`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1986-07-02-1430.html) [`forskrift/1986-07-04-1433`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1986-07-04-1433.html) … |
+| 2026-12-04 | Forskrift om endring i forskrift om brukerfinansiering av Parkering… | [`forskrift/2016-12-20-1787`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2016-12-20-1787.html) |
+| 2026-12-04 | Forskrift om endring i forskrift om bruk av kjøretøy | [`forskrift/1990-01-25-92`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1990-01-25-92.html) |
+| 2026-12-04 | Endr. i CRR/CRD-forskriften | [`forskrift/2014-08-22-1097`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2014-08-22-1097.html) |
+| 2026-12-04 | Forskrift om medlemspremie i pensjonstrygden for fiskere for 2027 | [`forskrift/2025-11-28-2354`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2025-11-28-2354.html) |
+| 2026-12-04 | Endr. i eForvaltningsforskriften | [`forskrift/2004-06-25-988`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2004-06-25-988.html) |
 <!-- RECENT_AMENDMENTS_END -->
 
 ## Read, search, and subscribe

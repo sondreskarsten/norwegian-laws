@@ -6,6 +6,16 @@ No entries exist between 28 July and 2 November 2026: the summary step depended 
 
 <!-- ENTRIES -->
 
+## 2026-12-06
+
+*Oppsummering av endringene, generert fra publiseringens diff*
+
+2 endrede dokumenter i denne publiseringen.
+
+Endrede dokumenter etter endringskilde:
+- forskrift/2026-12-02-2621 endrer 1 dokument: forskrift/2014-08-22-1097 CRR/CRD-forskriften
+- forskrift/2026-12-02-2620 endrer 1 dokument: forskrift/2025-07-01-1396 Innkrevingsforskriften
+
 ## 2026-12-05
 
 *Oppsummering av endringene, generert fra publiseringens diff*
