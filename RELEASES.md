@@ -6,6 +6,24 @@ No entries exist between 28 July and 2 November 2026: the summary step depended 
 
 <!-- ENTRIES -->
 
+## 2026-12-09
+
+*Oppsummering av endringene, generert fra publiseringens diff*
+
+7 nye dokumenter og 1 endret dokument i denne publiseringen.
+
+Nye dokumenter:
+- forskrift/2026-03-13-2635: Forskrift om opptak, studier og eksamen ved Høyskolen for Ledelse og Teologi (Kunnskapsdepartementet)
+- forskrift/2026-09-17-2636: Forskrift om endring i forskrift om brukerfinansiering av Parkeringsklagenemnda (Samferdselsdepartementet)
+- forskrift/2026-11-30-2637: Forskrift om endring i forskrift om bruk av kjøretøy (Samferdselsdepartementet)
+- forskrift/2026-12-03-2638: Forskrift om endring i forskrift om kapitalkrav og gjennomføring av CRR/CRD-regelverket (IRB-gulv for risikovekting av eiendomslån) (Finansdepartementet)
+- forskrift/2026-12-04-2640: Forskrift om medlemspremie i pensjonstrygden for fiskere for 2027 (Arbeids- og inkluderingsdepartementet)
+- forskrift/2026-12-04-2641: Forskrift om endringer i forskrift om elektronisk kommunikasjon med og i forvaltningen (eForvaltningsforskriften) (Digitaliserings- og forvaltningsdepartementet)
+- forskrift/2026-12-04-2642: Forskrift om kommunal cruiseavgift (cruiseavgiftforskriften) (Nærings- og fiskeridepartementet)
+
+Endrede dokumenter etter endringskilde:
+- forskrift/2026-12-03-2639 endrer 1 dokument: forskrift/2016-12-22-1868 Drikkevannsforskriften
+
 ## 2026-12-06
 
 *Oppsummering av endringene, generert fra publiseringens diff*

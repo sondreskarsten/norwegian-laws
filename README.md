@@ -11,13 +11,21 @@ The current reader reflects the consolidated sources selected for its last succe
 Recent parsed amendment acts, ordered by their source publication date and refreshed by the publishing workflow:
 
 <!-- AI_SUMMARY_START -->
-*Oppsummering av endringene, generert fra publiseringens diff · 2026-12-06*
+*Oppsummering av endringene, generert fra publiseringens diff · 2026-12-09*
 
-2 endrede dokumenter i denne publiseringen.
+7 nye dokumenter og 1 endret dokument i denne publiseringen.
+
+Nye dokumenter:
+- forskrift/2026-03-13-2635: Forskrift om opptak, studier og eksamen ved Høyskolen for Ledelse og Teologi (Kunnskapsdepartementet)
+- forskrift/2026-09-17-2636: Forskrift om endring i forskrift om brukerfinansiering av Parkeringsklagenemnda (Samferdselsdepartementet)
+- forskrift/2026-11-30-2637: Forskrift om endring i forskrift om bruk av kjøretøy (Samferdselsdepartementet)
+- forskrift/2026-12-03-2638: Forskrift om endring i forskrift om kapitalkrav og gjennomføring av CRR/CRD-regelverket (IRB-gulv for risikovekting av eiendomslån) (Finansdepartementet)
+- forskrift/2026-12-04-2640: Forskrift om medlemspremie i pensjonstrygden for fiskere for 2027 (Arbeids- og inkluderingsdepartementet)
+- forskrift/2026-12-04-2641: Forskrift om endringer i forskrift om elektronisk kommunikasjon med og i forvaltningen (eForvaltningsforskriften) (Digitaliserings- og forvaltningsdepartementet)
+- forskrift/2026-12-04-2642: Forskrift om kommunal cruiseavgift (cruiseavgiftforskriften) (Nærings- og fiskeridepartementet)
 
 Endrede dokumenter etter endringskilde:
-- forskrift/2026-12-02-2621 endrer 1 dokument: forskrift/2014-08-22-1097 CRR/CRD-forskriften
-- forskrift/2026-12-02-2620 endrer 1 dokument: forskrift/2025-07-01-1396 Innkrevingsforskriften
+- forskrift/2026-12-03-2639 endrer 1 dokument: forskrift/2016-12-22-1868 Drikkevannsforskriften
 <!-- AI_SUMMARY_END -->
 
 <!-- RECENT_AMENDMENTS_START -->
@@ -35,11 +43,11 @@ Endrede dokumenter etter endringskilde:
 
 | Date | Amendment | Targets |
 |---|---|---|
-| 2026-12-04 | Forskrift om endring i forskrift om brukerfinansiering av Parkering… | [`forskrift/2016-12-20-1787`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2016-12-20-1787.html) |
-| 2026-12-04 | Forskrift om endring i forskrift om bruk av kjøretøy | [`forskrift/1990-01-25-92`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1990-01-25-92.html) |
-| 2026-12-04 | Endr. i CRR/CRD-forskriften | [`forskrift/2014-08-22-1097`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2014-08-22-1097.html) |
-| 2026-12-04 | Forskrift om medlemspremie i pensjonstrygden for fiskere for 2027 | [`forskrift/2025-11-28-2354`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2025-11-28-2354.html) |
-| 2026-12-04 | Endr. i eForvaltningsforskriften | [`forskrift/2004-06-25-988`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2004-06-25-988.html) |
+| 2026-12-07 | Forskrift om endring i forskrift om uføretrygd fra folketrygden | [`forskrift/2014-12-05-1602`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2014-12-05-1602.html) |
+| 2026-12-07 | Forskrift om endring i forskrift om fastsettelse av utleggstrekk og… | [`forskrift/2025-07-09-1507`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2025-07-09-1507.html) |
+| 2026-12-07 | Forskrift om endring i stykkprisforskriften og salærforskriften | [`forskrift/1997-12-03-1441`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1997-12-03-1441.html) [`forskrift/2005-12-12-1442`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2005-12-12-1442.html) |
+| 2026-12-07 | Forskrift om endring i midlertidig forskrift om fastsettelse av pri… | [`forskrift/2020-05-20-1030`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2020-05-20-1030.html) |
+| 2026-12-07 | Endr. i finansforetaksforskriften | [`forskrift/2016-12-09-1502`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2016-12-09-1502.html) |
 <!-- RECENT_AMENDMENTS_END -->
 
 ## Read, search, and subscribe
