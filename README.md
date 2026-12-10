@@ -11,21 +11,24 @@ The current reader reflects the consolidated sources selected for its last succe
 Recent parsed amendment acts, ordered by their source publication date and refreshed by the publishing workflow:
 
 <!-- AI_SUMMARY_START -->
-*Oppsummering av endringene, generert fra publiseringens diff · 2026-12-09*
+*Oppsummering av endringene, generert fra publiseringens diff · 2026-12-10*
 
-7 nye dokumenter og 1 endret dokument i denne publiseringen.
+5 nye dokumenter og 9 endrede dokumenter i denne publiseringen.
 
 Nye dokumenter:
-- forskrift/2026-03-13-2635: Forskrift om opptak, studier og eksamen ved Høyskolen for Ledelse og Teologi (Kunnskapsdepartementet)
-- forskrift/2026-09-17-2636: Forskrift om endring i forskrift om brukerfinansiering av Parkeringsklagenemnda (Samferdselsdepartementet)
-- forskrift/2026-11-30-2637: Forskrift om endring i forskrift om bruk av kjøretøy (Samferdselsdepartementet)
-- forskrift/2026-12-03-2638: Forskrift om endring i forskrift om kapitalkrav og gjennomføring av CRR/CRD-regelverket (IRB-gulv for risikovekting av eiendomslån) (Finansdepartementet)
-- forskrift/2026-12-04-2640: Forskrift om medlemspremie i pensjonstrygden for fiskere for 2027 (Arbeids- og inkluderingsdepartementet)
-- forskrift/2026-12-04-2641: Forskrift om endringer i forskrift om elektronisk kommunikasjon med og i forvaltningen (eForvaltningsforskriften) (Digitaliserings- og forvaltningsdepartementet)
-- forskrift/2026-12-04-2642: Forskrift om kommunal cruiseavgift (cruiseavgiftforskriften) (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-03-2672: Forskrift om regulering av fisket for fartøy som fører grønlandsk flagg i Norges økonomiske sone i 2027 (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-04-2675: Forskrift om endring i forskrift om uføretrygd fra folketrygden (Arbeids- og inkluderingsdepartementet)
+- forskrift/2026-12-04-2678: Forskrift om endring i forskrift om fastsettelse av utleggstrekk og fordeling av trekkbeløp (Justis- og beredskapsdepartementet)
+- forskrift/2026-12-07-2679: Forskrift om endring i stykkprisforskriften og salærforskriften (Justis- og beredskapsdepartementet)
+- forskrift/2026-12-07-2681: Overgangsregler til lov 19. juni 2026 nr. 48 om endringer i konkursloven mv. (rekonstruksjonsforhandling) (Justis- og beredskapsdepartementet)
 
 Endrede dokumenter etter endringskilde:
-- forskrift/2026-12-03-2639 endrer 1 dokument: forskrift/2016-12-22-1868 Drikkevannsforskriften
+- forskrift/2026-12-07-2680 endrer 1 dokument: forskrift/2020-05-20-1030 Midl. forskrift om fastsettelse av pris ved pliktig tilbud
+- forskrift/2026-12-04-2677 endrer 1 dokument: forskrift/2003-01-15-123 Forskrift om fastsetjing av fostringstilskot
+- forskrift/2026-12-04-2676 endrer 1 dokument: forskrift/2003-02-06-125 Forskrift om inntektsprøving av forskott
+- forskrift/2026-12-04-2674 endrer 1 dokument: forskrift/2025-07-09-1509 Forskrift om elektronisk kommunikasjon med alminnelig namsmann og Innkrevingsmyndigheten
+- forskrift/2026-12-04-2673 endrer 1 dokument: forskrift/2016-12-09-1502 Finansforetaksforskriften
+- (endringskilde ikke oppgitt) endrer 4 dokumenter: forskrift/2007-01-11-40 Forskrift om konsesjon for landingsplasser (BSL E 1-1).; forskrift/2019-11-13-2285 Forskrift om trafikkflyger fagskoleutdanning CAE Oslo Aviation Academy; forskrift/2022-03-08-346 Forskrift om beskyttelse av Prosciutto di San Daniele som opprinnelsesbetegnelse; forskrift/2025-07-09-1507 Forskrift om fastsettelse av utleggstrekk og fordeling av trekkbeløp
 <!-- AI_SUMMARY_END -->
 
 <!-- RECENT_AMENDMENTS_START -->
@@ -43,11 +46,11 @@ Endrede dokumenter etter endringskilde:
 
 | Date | Amendment | Targets |
 |---|---|---|
-| 2026-12-07 | Forskrift om endring i forskrift om uføretrygd fra folketrygden | [`forskrift/2014-12-05-1602`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2014-12-05-1602.html) |
-| 2026-12-07 | Forskrift om endring i forskrift om fastsettelse av utleggstrekk og… | [`forskrift/2025-07-09-1507`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2025-07-09-1507.html) |
-| 2026-12-07 | Forskrift om endring i stykkprisforskriften og salærforskriften | [`forskrift/1997-12-03-1441`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1997-12-03-1441.html) [`forskrift/2005-12-12-1442`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2005-12-12-1442.html) |
-| 2026-12-07 | Forskrift om endring i midlertidig forskrift om fastsettelse av pri… | [`forskrift/2020-05-20-1030`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2020-05-20-1030.html) |
-| 2026-12-07 | Endr. i finansforetaksforskriften | [`forskrift/2016-12-09-1502`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2016-12-09-1502.html) |
+| 2026-12-08 | Endr. i FSFIN Forskrift til skatteloven | [`forskrift/1999-11-19-1158`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1999-11-19-1158.html) |
+| 2026-12-08 | Endr. i verdipapirforskriften og finansforetaksforskriften | [`forskrift/2016-12-09-1502`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2016-12-09-1502.html) [`forskrift/2007-06-29-876`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2007-06-29-876.html) |
+| 2026-12-08 | Endr. i CRR/CRD-forskriften | [`forskrift/2014-08-22-1097`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2014-08-22-1097.html) |
+| 2026-12-08 | Endr. i avfallsforskriften | [`forskrift/2004-06-01-930`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2004-06-01-930.html) |
+| 2026-12-08 | Forskrift om endring i forskrift om posisjonsrapportering og elektr… | [`forskrift/2009-12-21-1743`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2009-12-21-1743.html) |
 <!-- RECENT_AMENDMENTS_END -->
 
 ## Read, search, and subscribe

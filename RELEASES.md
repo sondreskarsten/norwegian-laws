@@ -6,6 +6,27 @@ No entries exist between 28 July and 2 November 2026: the summary step depended 
 
 <!-- ENTRIES -->
 
+## 2026-12-10
+
+*Oppsummering av endringene, generert fra publiseringens diff*
+
+5 nye dokumenter og 9 endrede dokumenter i denne publiseringen.
+
+Nye dokumenter:
+- forskrift/2026-12-03-2672: Forskrift om regulering av fisket for fartøy som fører grønlandsk flagg i Norges økonomiske sone i 2027 (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-04-2675: Forskrift om endring i forskrift om uføretrygd fra folketrygden (Arbeids- og inkluderingsdepartementet)
+- forskrift/2026-12-04-2678: Forskrift om endring i forskrift om fastsettelse av utleggstrekk og fordeling av trekkbeløp (Justis- og beredskapsdepartementet)
+- forskrift/2026-12-07-2679: Forskrift om endring i stykkprisforskriften og salærforskriften (Justis- og beredskapsdepartementet)
+- forskrift/2026-12-07-2681: Overgangsregler til lov 19. juni 2026 nr. 48 om endringer i konkursloven mv. (rekonstruksjonsforhandling) (Justis- og beredskapsdepartementet)
+
+Endrede dokumenter etter endringskilde:
+- forskrift/2026-12-07-2680 endrer 1 dokument: forskrift/2020-05-20-1030 Midl. forskrift om fastsettelse av pris ved pliktig tilbud
+- forskrift/2026-12-04-2677 endrer 1 dokument: forskrift/2003-01-15-123 Forskrift om fastsetjing av fostringstilskot
+- forskrift/2026-12-04-2676 endrer 1 dokument: forskrift/2003-02-06-125 Forskrift om inntektsprøving av forskott
+- forskrift/2026-12-04-2674 endrer 1 dokument: forskrift/2025-07-09-1509 Forskrift om elektronisk kommunikasjon med alminnelig namsmann og Innkrevingsmyndigheten
+- forskrift/2026-12-04-2673 endrer 1 dokument: forskrift/2016-12-09-1502 Finansforetaksforskriften
+- (endringskilde ikke oppgitt) endrer 4 dokumenter: forskrift/2007-01-11-40 Forskrift om konsesjon for landingsplasser (BSL E 1-1).; forskrift/2019-11-13-2285 Forskrift om trafikkflyger fagskoleutdanning CAE Oslo Aviation Academy; forskrift/2022-03-08-346 Forskrift om beskyttelse av Prosciutto di San Daniele som opprinnelsesbetegnelse; forskrift/2025-07-09-1507 Forskrift om fastsettelse av utleggstrekk og fordeling av trekkbeløp
+
 ## 2026-12-09
 
 *Oppsummering av endringene, generert fra publiseringens diff*
