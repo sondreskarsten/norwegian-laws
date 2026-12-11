@@ -6,6 +6,21 @@ No entries exist between 28 July and 2 November 2026: the summary step depended 
 
 <!-- ENTRIES -->
 
+## 2026-12-11
+
+*Oppsummering av endringene, generert fra publiseringens diff*
+
+7 nye dokumenter i denne publiseringen.
+
+Nye dokumenter:
+- forskrift/2026-12-06-2703: Forskrift om endring i forskrift om offentlige anskaffelser (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-06-2704: Forskrift om endring i forskrift om innkjøpsregler i forsyningssektorene (forsyningsforskriften) (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-07-2688: Forskrift om endring i forskrift til skatteloven (Finansdepartementet)
+- forskrift/2026-12-07-2689: Forskrift om endring i verdipapirforskriften og finansforetaksforskriften (Finansdepartementet)
+- forskrift/2026-12-08-2690: Forskrift om endring i forskrift om kapitalkrav og gjennomføring av CRR/CRD-regelverket (Finansdepartementet)
+- forskrift/2026-12-08-2691: Forskrift om endring i avfallsforskriften kapittel 1, 4, 5, 6, 7, 7A, 7B og 14 (indeksregulering av gebyrsatser) (Klima- og miljødepartementet)
+- forskrift/2026-12-08-2692: Forskrift om endring i forskrift om posisjonsrapportering og elektronisk rapportering for norske fiske- og fangstfartøy (Nærings- og fiskeridepartementet)
+
 ## 2026-12-10
 
 *Oppsummering av endringene, generert fra publiseringens diff*
