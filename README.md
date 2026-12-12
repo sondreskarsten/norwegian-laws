@@ -11,18 +11,15 @@ The current reader reflects the consolidated sources selected for its last succe
 Recent parsed amendment acts, ordered by their source publication date and refreshed by the publishing workflow:
 
 <!-- AI_SUMMARY_START -->
-*Oppsummering av endringene, generert fra publiseringens diff · 2026-12-11*
+*Oppsummering av endringene, generert fra publiseringens diff · 2026-12-12*
 
-7 nye dokumenter i denne publiseringen.
+4 endrede dokumenter i denne publiseringen.
 
-Nye dokumenter:
-- forskrift/2026-12-06-2703: Forskrift om endring i forskrift om offentlige anskaffelser (Nærings- og fiskeridepartementet)
-- forskrift/2026-12-06-2704: Forskrift om endring i forskrift om innkjøpsregler i forsyningssektorene (forsyningsforskriften) (Nærings- og fiskeridepartementet)
-- forskrift/2026-12-07-2688: Forskrift om endring i forskrift til skatteloven (Finansdepartementet)
-- forskrift/2026-12-07-2689: Forskrift om endring i verdipapirforskriften og finansforetaksforskriften (Finansdepartementet)
-- forskrift/2026-12-08-2690: Forskrift om endring i forskrift om kapitalkrav og gjennomføring av CRR/CRD-regelverket (Finansdepartementet)
-- forskrift/2026-12-08-2691: Forskrift om endring i avfallsforskriften kapittel 1, 4, 5, 6, 7, 7A, 7B og 14 (indeksregulering av gebyrsatser) (Klima- og miljødepartementet)
-- forskrift/2026-12-08-2692: Forskrift om endring i forskrift om posisjonsrapportering og elektronisk rapportering for norske fiske- og fangstfartøy (Nærings- og fiskeridepartementet)
+Endrede dokumenter etter endringskilde:
+- forskrift/2026-12-08-2707 endrer 1 dokument: forskrift/2025-12-19-2806 Forskrift om forbud mot fiske i gyteområder for torsk i Norges økonomiske sone sør for 62° i 2026
+- forskrift/2026-12-08-2706 endrer 1 dokument: forskrift/2026-03-27-526 Forskrift om tobakksvarer og relaterte produkter
+- forskrift/2026-12-08-2705 endrer 1 dokument: forskrift/2009-12-22-1804 Forskrift om beregning av arbeidsgiverandel m.m.
+- (endringskilde ikke oppgitt) endrer 1 dokument: forskrift/2025-12-16-3020 Forskrift om høyere yrkesfaglig utdanning ved Nordland fagskole
 <!-- AI_SUMMARY_END -->
 
 <!-- RECENT_AMENDMENTS_START -->
@@ -40,11 +37,11 @@ Nye dokumenter:
 
 | Date | Amendment | Targets |
 |---|---|---|
-| 2026-12-09 | Endr. i anskaffelsesforskriften | [`forskrift/2016-08-12-974`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2016-08-12-974.html) |
-| 2026-12-09 | Endr. i forsyningsforskriften | [`forskrift/2016-08-12-975`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2016-08-12-975.html) |
-| 2026-12-09 | Forskrift om endring i forskrift om beregning av arbeidsgiverandel … | [`forskrift/2009-12-22-1804`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2009-12-22-1804.html) |
-| 2026-12-09 | Forskrift om endring i forskrift om tobakksvarer og relaterte produ… | [`forskrift/2026-03-27-526`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2026-03-27-526.html) |
-| 2026-12-09 | Forskrift om endring i forskrift om forbud mot fiske i gyteområder … | [`forskrift/2025-12-19-2806`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2025-12-19-2806.html) |
+| 2026-12-10 | Forskrift om endring i forskrift om sikring av havneanlegg | [`forskrift/2013-05-29-538`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2013-05-29-538.html) |
+| 2026-12-10 | Endr. i sikkerhetsforskriften (skip mv.) | [`forskrift/2004-06-22-972`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2004-06-22-972.html) |
+| 2026-12-10 | Forskrift for graden philosophiae doctor i kunstnerisk utviklingsar… | [`forskrift/2018-02-06-177`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2018-02-06-177.html) |
+| 2026-12-10 | Endr. i alkoholforskriften | [`forskrift/2005-06-08-538`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2005-06-08-538.html) |
+| 2026-12-10 | Forskrift om endring i forskrift om registrerings- og bevillingsord… | [`forskrift/2017-09-21-1446`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2017-09-21-1446.html) |
 <!-- RECENT_AMENDMENTS_END -->
 
 ## Read, search, and subscribe

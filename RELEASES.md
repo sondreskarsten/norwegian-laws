@@ -6,6 +6,18 @@ No entries exist between 28 July and 2 November 2026: the summary step depended 
 
 <!-- ENTRIES -->
 
+## 2026-12-12
+
+*Oppsummering av endringene, generert fra publiseringens diff*
+
+4 endrede dokumenter i denne publiseringen.
+
+Endrede dokumenter etter endringskilde:
+- forskrift/2026-12-08-2707 endrer 1 dokument: forskrift/2025-12-19-2806 Forskrift om forbud mot fiske i gyteområder for torsk i Norges økonomiske sone sør for 62° i 2026
+- forskrift/2026-12-08-2706 endrer 1 dokument: forskrift/2026-03-27-526 Forskrift om tobakksvarer og relaterte produkter
+- forskrift/2026-12-08-2705 endrer 1 dokument: forskrift/2009-12-22-1804 Forskrift om beregning av arbeidsgiverandel m.m.
+- (endringskilde ikke oppgitt) endrer 1 dokument: forskrift/2025-12-16-3020 Forskrift om høyere yrkesfaglig utdanning ved Nordland fagskole
+
 ## 2026-12-11
 
 *Oppsummering av endringene, generert fra publiseringens diff*
