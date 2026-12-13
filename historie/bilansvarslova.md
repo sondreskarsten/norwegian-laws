@@ -54,6 +54,13 @@ refid: "lov/1961-02-03"
 > Departementet kan gje nærare føresegner om skadebotordninga etter denne paragrafen i forskrift.
 >
 
+### 2027-01-01 — forskrift/2026-12-11-2763
+
+*Ikraftsetting av lov 20. juni 2025 nr. 80 om endringer i bilansvarslova (gjennomføring av endringsdirektiv til motorvognforsikringsdirektivet i norsk rett). Loven trer i kraft 1. januar 2027.*
+
+> Ikraftsetting av lov 20. juni 2025 nr. 80 om endringer i bilansvarslova (gjennomføring av endringsdirektiv til motorvognforsikringsdirektivet i norsk rett). Loven trer i kraft 1. januar 2027.
+>
+
 ## § 10
 
 ### 2001-06-15 — lov/2001-06-15-61

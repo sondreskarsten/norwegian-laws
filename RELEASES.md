@@ -6,6 +6,31 @@ No entries exist between 28 July and 2 November 2026: the summary step depended 
 
 <!-- ENTRIES -->
 
+## 2026-12-13
+
+*Oppsummering av endringene, generert fra publiseringens diff*
+
+12 nye dokumenter og 4 endrede dokumenter i denne publiseringen.
+
+Nye dokumenter:
+- forskrift/2026-12-04-2717: Delegering av forskriftskompetanse etter CBAM-loven fra Klima- og miljødepartementet til Tolletaten (Klima- og miljødepartementet)
+- forskrift/2026-12-06-2718: Forskrift om endring i forskrift om sikring av havneanlegg (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-06-2719: Forskrift om endring i forskrift om sikkerhet, pirat- og terrorberedskapstiltak og bruk av maktmidler om bord på skip og flyttbare boreinnretninger (sikkerhetsforskriften) (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-07-2720: Forskrift om regulering av fisket etter øyepål i 2027 (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-07-2721: Forskrift for graden philosophiae doctor i kunstnerisk utviklingsarbeid (ph.d. i kunstnerisk utviklingsarbeid) ved Kunsthøgskolen i Oslo (Kunnskapsdepartementet)
+- forskrift/2026-12-09-2722: Forskrift om regulering av fisket etter rognkjeks i 2027 (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-09-2724: Forskrift om regulering av fisket for fartøy som fører færøysk flagg i Norges økonomiske sone og i fiskerisonen ved Jan Mayen i 2027 (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-09-2725: Forskrift om endring i forskrift om omsetning av alkoholholdig drikk mv. (Helse- og omsorgsdepartementet)
+- forskrift/2026-12-09-2726: Forskrift om endring i forskrift om registrerings- og bevillingsordning for tobakksvarer mv. (Helse- og omsorgsdepartementet)
+- forskrift/2026-12-09-2727: Forskrift om endring i forskrift om stønad til dekning av utgifter til viktige legemidler mv. (blåreseptforskriften) (Helse- og omsorgsdepartementet)
+- forskrift/2026-12-10-2729: Forskrift om endring i utlendingsforskriften (utvikling og testing av informasjonssystemer i utlendingsforvaltningen, herunder systemer basert på kunstig intelligens) (Justis- og beredskapsdepartementet)
+- lov/2026-12-11-78: Lov om endringer i tobakksskadeloven (endringer i gebyr- og avgiftssystemet og høyere strafferammer) (Helse- og omsorgsdepartementet)
+
+Endrede dokumenter etter endringskilde:
+- lov/2026-12-11-78 endrer 1 dokument: lov/2017-02-10-5 Endringslov til tobakksskadeloven
+- forskrift/2026-12-09-2723 endrer 1 dokument: forskrift/1999-11-22-1160 FSSD Skattedirektoratets skatteforskrift
+- (endringskilde ikke oppgitt) endrer 2 dokumenter: lov/1973-03-09-14 Tobakksskadeloven – tobskl; lov/2025-06-20-80 Endringslov til bilansvarslova
+
 ## 2026-12-12
 
 *Oppsummering av endringene, generert fra publiseringens diff*

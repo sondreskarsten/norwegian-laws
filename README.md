@@ -11,15 +11,28 @@ The current reader reflects the consolidated sources selected for its last succe
 Recent parsed amendment acts, ordered by their source publication date and refreshed by the publishing workflow:
 
 <!-- AI_SUMMARY_START -->
-*Oppsummering av endringene, generert fra publiseringens diff · 2026-12-12*
+*Oppsummering av endringene, generert fra publiseringens diff · 2026-12-13*
 
-4 endrede dokumenter i denne publiseringen.
+12 nye dokumenter og 4 endrede dokumenter i denne publiseringen.
+
+Nye dokumenter:
+- forskrift/2026-12-04-2717: Delegering av forskriftskompetanse etter CBAM-loven fra Klima- og miljødepartementet til Tolletaten (Klima- og miljødepartementet)
+- forskrift/2026-12-06-2718: Forskrift om endring i forskrift om sikring av havneanlegg (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-06-2719: Forskrift om endring i forskrift om sikkerhet, pirat- og terrorberedskapstiltak og bruk av maktmidler om bord på skip og flyttbare boreinnretninger (sikkerhetsforskriften) (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-07-2720: Forskrift om regulering av fisket etter øyepål i 2027 (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-07-2721: Forskrift for graden philosophiae doctor i kunstnerisk utviklingsarbeid (ph.d. i kunstnerisk utviklingsarbeid) ved Kunsthøgskolen i Oslo (Kunnskapsdepartementet)
+- forskrift/2026-12-09-2722: Forskrift om regulering av fisket etter rognkjeks i 2027 (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-09-2724: Forskrift om regulering av fisket for fartøy som fører færøysk flagg i Norges økonomiske sone og i fiskerisonen ved Jan Mayen i 2027 (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-09-2725: Forskrift om endring i forskrift om omsetning av alkoholholdig drikk mv. (Helse- og omsorgsdepartementet)
+- forskrift/2026-12-09-2726: Forskrift om endring i forskrift om registrerings- og bevillingsordning for tobakksvarer mv. (Helse- og omsorgsdepartementet)
+- forskrift/2026-12-09-2727: Forskrift om endring i forskrift om stønad til dekning av utgifter til viktige legemidler mv. (blåreseptforskriften) (Helse- og omsorgsdepartementet)
+- forskrift/2026-12-10-2729: Forskrift om endring i utlendingsforskriften (utvikling og testing av informasjonssystemer i utlendingsforvaltningen, herunder systemer basert på kunstig intelligens) (Justis- og beredskapsdepartementet)
+- lov/2026-12-11-78: Lov om endringer i tobakksskadeloven (endringer i gebyr- og avgiftssystemet og høyere strafferammer) (Helse- og omsorgsdepartementet)
 
 Endrede dokumenter etter endringskilde:
-- forskrift/2026-12-08-2707 endrer 1 dokument: forskrift/2025-12-19-2806 Forskrift om forbud mot fiske i gyteområder for torsk i Norges økonomiske sone sør for 62° i 2026
-- forskrift/2026-12-08-2706 endrer 1 dokument: forskrift/2026-03-27-526 Forskrift om tobakksvarer og relaterte produkter
-- forskrift/2026-12-08-2705 endrer 1 dokument: forskrift/2009-12-22-1804 Forskrift om beregning av arbeidsgiverandel m.m.
-- (endringskilde ikke oppgitt) endrer 1 dokument: forskrift/2025-12-16-3020 Forskrift om høyere yrkesfaglig utdanning ved Nordland fagskole
+- lov/2026-12-11-78 endrer 1 dokument: lov/2017-02-10-5 Endringslov til tobakksskadeloven
+- forskrift/2026-12-09-2723 endrer 1 dokument: forskrift/1999-11-22-1160 FSSD Skattedirektoratets skatteforskrift
+- (endringskilde ikke oppgitt) endrer 2 dokumenter: lov/1973-03-09-14 Tobakksskadeloven – tobskl; lov/2025-06-20-80 Endringslov til bilansvarslova
 <!-- AI_SUMMARY_END -->
 
 <!-- RECENT_AMENDMENTS_START -->
@@ -27,21 +40,21 @@ Endrede dokumenter etter endringskilde:
 
 | Date | Amendment | Targets |
 |---|---|---|
+| 2026-12-11 | Endringslov til tobakksskadeloven | [`lov/1973-03-09-14`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-1973-03-09-14.html) [`lov/2017-02-10-5`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-2017-02-10-5.html) |
 | 2026-06-23 | Endringslov til endringslov til merverdiavgiftsloven | [`lov/2009-06-19-58`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-2009-06-19-58.html) [`lov/2025-12-22-121`](https://lovdata.no/dokument/NLO/lov/2025-12-22-121) |
 | 2026-06-23 | Endringslov til utleveringsloven | [`lov/1975-06-13-39`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-1975-06-13-39.html) |
 | 2026-06-23 | Endringslov til folketrygdloven | [`lov/1997-02-28-19`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-1997-02-28-19.html) |
 | 2026-06-23 | Endringslov til folketrygdloven | [`lov/1997-02-28-19`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-1997-02-28-19.html) |
-| 2026-06-23 | Endringslov til skatteloven | [`lov/1999-03-26-14`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-1999-03-26-14.html) |
 
 **Forskrifter:**
 
 | Date | Amendment | Targets |
 |---|---|---|
-| 2026-12-10 | Forskrift om endring i forskrift om sikring av havneanlegg | [`forskrift/2013-05-29-538`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2013-05-29-538.html) |
-| 2026-12-10 | Endr. i sikkerhetsforskriften (skip mv.) | [`forskrift/2004-06-22-972`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2004-06-22-972.html) |
-| 2026-12-10 | Forskrift for graden philosophiae doctor i kunstnerisk utviklingsar… | [`forskrift/2018-02-06-177`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2018-02-06-177.html) |
-| 2026-12-10 | Endr. i alkoholforskriften | [`forskrift/2005-06-08-538`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2005-06-08-538.html) |
-| 2026-12-10 | Forskrift om endring i forskrift om registrerings- og bevillingsord… | [`forskrift/2017-09-21-1446`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2017-09-21-1446.html) |
+| 2026-12-11 | Forskrift om endring i forskrift om gebyr på uforsikret motorvogn mv. | [`forskrift/2018-02-14-230`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2018-02-14-230.html) |
+| 2026-12-11 | Forskrift om studier og eksamen ved Universitetet i Agder | [`forskrift/2005-06-22-833`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2005-06-22-833.html) |
+| 2026-12-11 | Forskrift om endring i forskrift om trafikktrygd m.v. | [`forskrift/1974-04-01-3`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1974-04-01-3.html) |
+| 2026-12-11 | Endr. i opptaksforskrifta | [`forskrift/2025-09-11-1850`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2025-09-11-1850.html) |
+| 2026-12-11 | Endr. i forurensningsforskriften | [`forskrift/2004-06-01-931`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2004-06-01-931.html) |
 <!-- RECENT_AMENDMENTS_END -->
 
 ## Read, search, and subscribe
