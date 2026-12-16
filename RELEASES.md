@@ -6,6 +6,37 @@ No entries exist between 28 July and 2 November 2026: the summary step depended 
 
 <!-- ENTRIES -->
 
+## 2026-12-16
+
+*Oppsummering av endringene, generert fra publiseringens diff*
+
+17 nye dokumenter og 4 endrede dokumenter i denne publiseringen.
+
+Nye dokumenter:
+- forskrift/2026-09-11-2749: Forskrift om endring i forskrift om gebyr på uforsikret motorvogn mv. (Samferdselsdepartementet)
+- forskrift/2026-10-26-2764: Forskrift om opptak for Forsvarets høgskole (opptaksforskrift for FHS) (Kunnskapsdepartementet)
+- forskrift/2026-10-26-2765: Forskrift om studier og vurdering ved Forsvarets høgskole (studieforskrift for FHS) (Kunnskapsdepartementet)
+- forskrift/2026-11-18-2750: Forskrift om studier og eksamen ved Universitetet i Agder (Kunnskapsdepartementet)
+- forskrift/2026-12-02-2751: Forskrift om endring i forskrift om trafikktrygd m.v. (Samferdselsdepartementet)
+- forskrift/2026-12-07-2752: Forskrift om endring i forskrift om opptak til høgare utdanning (Kunnskapsdepartementet)
+- forskrift/2026-12-07-2753: Forskrift om endring i forurensningsforskriften kapittel 39 (indeksregulering av gebyrsatser) (Klima- og miljødepartementet)
+- forskrift/2026-12-08-2754: Forskrift om løfteinnretninger, løst løfteutstyr og løfteoperasjoner på skip (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-08-2766: Forskrift om endring i produktgebyrforskriften (indeksregulering av gebyrsatser) (Klima- og miljødepartementet)
+- forskrift/2026-12-08-2767: Forskrift om delvis allmenngjøring av Overenskomsten for jordbruks- og gartnerinæringene (Arbeids- og inkluderingsdepartementet)
+- forskrift/2026-12-09-2755: Forskrift om taksering av formues-, inntekts og fradragsposter mv. som må fastsettes ved skjønn til bruk ved fastsettingen for 2026 (Finansdepartementet)
+- forskrift/2026-12-10-2758: Forskrift om opptak til bachelor – politiutdanning ved Politihøgskolen (Justis- og beredskapsdepartementet)
+- forskrift/2026-12-10-2759: Forskrift om endring i forskrift om studium og eksamen ved Høgskulen på Vestlandet (Kunnskapsdepartementet)
+- forskrift/2026-12-10-2760: Forskrift om endring i forskrift om gjenvinning og behandling av avfall (avfallsforskriften) (Klima- og miljødepartementet)
+- forskrift/2026-12-10-2761: Forskrift om endring i forskrift om kvoteordningen for melk (Landbruks- og matdepartementet)
+- forskrift/2026-12-11-2731: Forskrift om endring i forskrift 21. oktober 1927 nr. 9733 angående bruk av statsflagget og handelsflagget (Utenriksdepartementet)
+- forskrift/2026-12-11-2732: Forskrift om endring i forskrift 6. desember 1996 nr. 1127 om systematisk helse-, miljø- og sikkerhetsarbeid i virksomheter (internkontrollforskriften) (Arbeids- og inkluderingsdepartementet)
+
+Endrede dokumenter etter endringskilde:
+- forskrift/2026-12-11-2762 endrer 1 dokument: forskrift/2012-05-30-512 Forskrift om legemiddelrester i næringsmidler fra dyr
+- forskrift/2026-12-09-2757 endrer 1 dokument: forskrift/2016-12-12-1567 Forskrift om tilskudd til frøavl
+- forskrift/2026-12-09-2756 endrer 1 dokument: forskrift/2021-08-26-2617 Forskrift om offentlig kontroll – lister over tredjestater det er tillatt å innføre visse dyr og varer fra forordning (EU) 2021/405
+- (endringskilde ikke oppgitt) endrer 1 dokument: lov/2026-12-11-78 Endringslov til tobakksskadeloven
+
 ## 2026-12-13
 
 *Oppsummering av endringene, generert fra publiseringens diff*
