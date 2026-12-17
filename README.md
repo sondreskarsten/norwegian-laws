@@ -56,11 +56,11 @@ Endrede dokumenter etter endringskilde:
 
 | Date | Amendment | Targets |
 |---|---|---|
-| 2026-12-14 | Opptaksforskrift for FHS | [`forskrift/2023-02-14-198`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2023-02-14-198.html) |
-| 2026-12-14 | Studieforskrift for FHS | [`forskrift/2023-02-14-198`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2023-02-14-198.html) |
-| 2026-12-14 | Endr. i produktgebyrforskriften | [`forskrift/2024-04-17-649`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2024-04-17-649.html) |
-| 2026-12-14 | Forskrift om delvis allmenngjøring av Overenskomsten for jordbruks-… | [`forskrift/2024-10-21-2533`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2024-10-21-2533.html) |
-| 2026-12-14 | Kunngjøring av endring i vedlegg til sanksjonsforskrift Belarus | [`forskrift/2006-09-08-1041`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2006-09-08-1041.html) [`forskrift/2026-09-14-1810`](https://lovdata.no/dokument/SFO/forskrift/2026-09-14-1810) |
+| 2026-12-15 | Endr. i rettsgebyrforskriften | [`forskrift/1983-02-15-86`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1983-02-15-86.html) |
+| 2026-12-15 | Endr. i utlendingsforskriften | [`forskrift/2009-10-15-1286`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2009-10-15-1286.html) |
+| 2026-12-15 | Forskrift om høyere yrkesfaglig utdanning ved Norges grønne fagskol… | [`forskrift/2024-06-12-1347`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2024-06-12-1347.html) |
+| 2026-12-15 | Endr. i økodesignforskriften | [`forskrift/2011-02-23-190`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2011-02-23-190.html) |
+| 2026-12-15 | Endr. i nettinntektsforskriften | [`forskrift/2025-01-14-50`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2025-01-14-50.html) |
 <!-- RECENT_AMENDMENTS_END -->
 
 ## Read, search, and subscribe
