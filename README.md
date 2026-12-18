@@ -11,34 +11,46 @@ The current reader reflects the consolidated sources selected for its last succe
 Recent parsed amendment acts, ordered by their source publication date and refreshed by the publishing workflow:
 
 <!-- AI_SUMMARY_START -->
-*Oppsummering av endringene, generert fra publiseringens diff · 2026-12-16*
+*Oppsummering av endringene, generert fra publiseringens diff · 2026-12-18*
 
-17 nye dokumenter og 4 endrede dokumenter i denne publiseringen.
+26 nye dokumenter og 10 endrede dokumenter i denne publiseringen.
 
 Nye dokumenter:
-- forskrift/2026-09-11-2749: Forskrift om endring i forskrift om gebyr på uforsikret motorvogn mv. (Samferdselsdepartementet)
-- forskrift/2026-10-26-2764: Forskrift om opptak for Forsvarets høgskole (opptaksforskrift for FHS) (Kunnskapsdepartementet)
-- forskrift/2026-10-26-2765: Forskrift om studier og vurdering ved Forsvarets høgskole (studieforskrift for FHS) (Kunnskapsdepartementet)
-- forskrift/2026-11-18-2750: Forskrift om studier og eksamen ved Universitetet i Agder (Kunnskapsdepartementet)
-- forskrift/2026-12-02-2751: Forskrift om endring i forskrift om trafikktrygd m.v. (Samferdselsdepartementet)
-- forskrift/2026-12-07-2752: Forskrift om endring i forskrift om opptak til høgare utdanning (Kunnskapsdepartementet)
-- forskrift/2026-12-07-2753: Forskrift om endring i forurensningsforskriften kapittel 39 (indeksregulering av gebyrsatser) (Klima- og miljødepartementet)
-- forskrift/2026-12-08-2754: Forskrift om løfteinnretninger, løst løfteutstyr og løfteoperasjoner på skip (Nærings- og fiskeridepartementet)
-- forskrift/2026-12-08-2766: Forskrift om endring i produktgebyrforskriften (indeksregulering av gebyrsatser) (Klima- og miljødepartementet)
-- forskrift/2026-12-08-2767: Forskrift om delvis allmenngjøring av Overenskomsten for jordbruks- og gartnerinæringene (Arbeids- og inkluderingsdepartementet)
-- forskrift/2026-12-09-2755: Forskrift om taksering av formues-, inntekts og fradragsposter mv. som må fastsettes ved skjønn til bruk ved fastsettingen for 2026 (Finansdepartementet)
-- forskrift/2026-12-10-2758: Forskrift om opptak til bachelor – politiutdanning ved Politihøgskolen (Justis- og beredskapsdepartementet)
-- forskrift/2026-12-10-2759: Forskrift om endring i forskrift om studium og eksamen ved Høgskulen på Vestlandet (Kunnskapsdepartementet)
-- forskrift/2026-12-10-2760: Forskrift om endring i forskrift om gjenvinning og behandling av avfall (avfallsforskriften) (Klima- og miljødepartementet)
-- forskrift/2026-12-10-2761: Forskrift om endring i forskrift om kvoteordningen for melk (Landbruks- og matdepartementet)
-- forskrift/2026-12-11-2731: Forskrift om endring i forskrift 21. oktober 1927 nr. 9733 angående bruk av statsflagget og handelsflagget (Utenriksdepartementet)
-- forskrift/2026-12-11-2732: Forskrift om endring i forskrift 6. desember 1996 nr. 1127 om systematisk helse-, miljø- og sikkerhetsarbeid i virksomheter (internkontrollforskriften) (Arbeids- og inkluderingsdepartementet)
+- forskrift/2026-11-18-2783: Forskrift for graden philosophiae doctor (ph.d.) i kunstnerisk utviklingsarbeid ved Universitetet i Agder (Kunnskapsdepartementet)
+- forskrift/2026-11-18-2798: Forskrift om graden philosophiae doctor (ph.d.) ved Universitetet i Agder (Kunnskapsdepartementet)
+- forskrift/2026-11-18-2799: Forskrift om graden doctor philosophiae (dr.philos.) ved Universitetet i Agder (Kunnskapsdepartementet)
+- forskrift/2026-11-18-2851: Forskrift om opptak til studier og emner ved Universitetet i Agder (Kunnskapsdepartementet)
+- forskrift/2026-12-10-2853: Forskrift om endring i forskrifter på finansmarkedsområdet (Finansdepartementet)
+- forskrift/2026-12-11-2789: Forskrift om høyere yrkesfaglig utdanning ved Norges grønne fagskole – Vea (Kunnskapsdepartementet)
+- forskrift/2026-12-11-2790: Forskrift om endring i forskrift om miljøvennlig utforming av energirelaterte produkter (Energidepartementet\nKlima- og miljødepartementet)
+- forskrift/2026-12-11-2791: Forskrift om endring i forskrift om strømnettselskapenes inntekter (nettinntektsforskriften) (Energidepartementet)
+- forskrift/2026-12-13-2854: Forskrift om endring i forskrift til universitets- og høyskoleloven (universitets- og høyskoleforskriften) (Kunnskapsdepartementet)
+- forskrift/2026-12-14-2792: Forskrift om endring i forskrift om kringkasting og audiovisuelle bestillingstjenester mv. (kringkastingsforskriften) (Kultur- og likestillingsdepartementet)
+- forskrift/2026-12-14-2793: Forskrift om norsk farmakopé (Helse- og omsorgsdepartementet)
+- forskrift/2026-12-14-2794: Forskrift om endring i forskrift om avgiftssatser for bruk av lufthavner drevet av Avinor AS (Samferdselsdepartementet)
+- forskrift/2026-12-14-2795: Forskrift om takseringsregler til bruk ved beskatningen av utenlandske artister for inntektsåret 2027 som skattlegges etter lov 13. desember 1996 nr. 87 om skatt på honorar til utenlandske artister (Finansdepartementet)
+- forskrift/2026-12-14-2796: Forskrift om endring i rettsgebyrforskriften (Justis- og beredskapsdepartementet)
+- forskrift/2026-12-14-2797: Forskrift om endring i forskrift om strålevern og bruk av stråling (Helse- og omsorgsdepartementet)
+- forskrift/2026-12-14-2802: Forskrift om regulering av fisket etter bunnfisk i Færøyenes fiskerisone i 2027 (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-14-2803: Forskrift om takseringsregler til bruk ved beskatning ved trekk i lønn mv. (lønnstrekkordningen) av personer som skattlegges på Svalbard i inntektsåret 2027 etter lov 29. november 1996 nr. 68 om skatt til Svalbard (Finansdepartementet)
+- forskrift/2026-12-14-2804: Forskrift om regulering av fisket med fartøy som fører svensk flagg i Norges økonomiske sone sør for 62° N i 2027 (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-14-2805: Forskrift om regulering av fisket etter blåkveite nord for 62° N i 2027 (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-14-2806: Forskrift om endring i økonomiforskrift til privatskolelova, forskrift til privatskolelova kapittel 6A og forskrift til folkehøgskoleloven (folkehøgskoleforskriften) (Kunnskapsdepartementet)
+- forskrift/2026-12-14-2807: Forskrift om endring i utlendingsforskriften (innreisevisum) (Justis- og beredskapsdepartementet)
+- forskrift/2026-12-14-2808: Forskrift om tilskot til utvikling av pedagogisk barnehagemateriell og læremiddel utan marknadsgrunnlag (Kunnskapsdepartementet)
+- forskrift/2026-12-15-2809: Forskrift om endring i forskrift om inn- og utførsel av varer (vareførselsforskriften) (Finansdepartementet)
+- forskrift/2026-12-15-2810: Forskrift om endring av forskrift om tollavgift (tollavgiftsforskriften) (Finansdepartementet)
+- forskrift/2026-12-15-2812: Forskrift om regulering av fisket med fartøy som fører flagg fra medlemsstater i Den europeiske union (EU) i Norges økonomiske sone og i fiskerisonen ved Jan Mayen i 2027 (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-15-2813: Forskrift om endring i forskrift om godkjenning av bil og tilhenger til bil (Samferdselsdepartementet)
 
 Endrede dokumenter etter endringskilde:
-- forskrift/2026-12-11-2762 endrer 1 dokument: forskrift/2012-05-30-512 Forskrift om legemiddelrester i næringsmidler fra dyr
-- forskrift/2026-12-09-2757 endrer 1 dokument: forskrift/2016-12-12-1567 Forskrift om tilskudd til frøavl
-- forskrift/2026-12-09-2756 endrer 1 dokument: forskrift/2021-08-26-2617 Forskrift om offentlig kontroll – lister over tredjestater det er tillatt å innføre visse dyr og varer fra forordning (EU) 2021/405
-- (endringskilde ikke oppgitt) endrer 1 dokument: lov/2026-12-11-78 Endringslov til tobakksskadeloven
+- forskrift/2026-12-14-2801 endrer 1 dokument: forskrift/2022-05-19-902 Forskrift om offentlige kontrollprogrammer for rester av plantevernmidler i næringsmidler og fôrvarer
+- forskrift/2026-12-11-2788 endrer 1 dokument: forskrift/2022-06-11-1171 Økologiforskriften
+- forskrift/2026-12-11-2787 endrer 1 dokument: forskrift/2000-01-05-4 Forskrift om aldersgrense for sykepleiere
+- forskrift/2026-12-11-2786 endrer 1 dokument: forskrift/2022-04-06-633 Dyreimportforskriften
+- forskrift/2026-12-11-2785 endrer 3 dokumenter: forskrift/2022-04-06-631 Dyrehelseforskriften; forskrift/2022-04-06-632 Dyrehelseovervåkningsforskriften; forskrift/2022-04-06-634 Dyresykdomsbekjempelsesforskriften
+- forskrift/2026-10-01-1998 endrer 1 dokument: forskrift/2005-04-12-319 Forskrift om tilsetningsstoffer i forvarer
+- (endringskilde ikke oppgitt) endrer 2 dokumenter: forskrift/2024-06-12-1347 Forskrift om høyere yrkesfaglig utdanning ved Norges grønne fagskole – Vea; forskrift/2025-08-21-1693 Folkehøgskoleforskriften
 <!-- AI_SUMMARY_END -->
 
 <!-- RECENT_AMENDMENTS_START -->
@@ -56,11 +68,11 @@ Endrede dokumenter etter endringskilde:
 
 | Date | Amendment | Targets |
 |---|---|---|
-| 2026-12-15 | Endr. i rettsgebyrforskriften | [`forskrift/1983-02-15-86`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1983-02-15-86.html) |
-| 2026-12-15 | Endr. i utlendingsforskriften | [`forskrift/2009-10-15-1286`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2009-10-15-1286.html) |
-| 2026-12-15 | Forskrift om høyere yrkesfaglig utdanning ved Norges grønne fagskol… | [`forskrift/2024-06-12-1347`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2024-06-12-1347.html) |
-| 2026-12-15 | Endr. i økodesignforskriften | [`forskrift/2011-02-23-190`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2011-02-23-190.html) |
-| 2026-12-15 | Endr. i nettinntektsforskriften | [`forskrift/2025-01-14-50`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2025-01-14-50.html) |
+| 2026-12-16 | Endr. i utlendingsforskriften | [`forskrift/2009-10-15-1286`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2009-10-15-1286.html) |
+| 2026-12-16 | Forskrift om endring i forskrift om kompensasjon for frivillig redu… | [`forskrift/2020-06-22-1397`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2020-06-22-1397.html) |
+| 2026-12-16 | Forskrift om opptak til studier og emner ved Universitetet i Agder | [`forskrift/2021-11-24-3370`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2021-11-24-3370.html) |
+| 2026-12-16 | Dokumentasjonsforskriften | [`forskrift/2015-04-09-418`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2015-04-09-418.html) |
+| 2026-12-16 | Forskrift om endring i forskrift om tildeling av mesterbrev | [`forskrift/2000-12-08-1280`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2000-12-08-1280.html) |
 <!-- RECENT_AMENDMENTS_END -->
 
 ## Read, search, and subscribe

@@ -6,6 +6,49 @@ No entries exist between 28 July and 2 November 2026: the summary step depended 
 
 <!-- ENTRIES -->
 
+## 2026-12-18
+
+*Oppsummering av endringene, generert fra publiseringens diff*
+
+26 nye dokumenter og 10 endrede dokumenter i denne publiseringen.
+
+Nye dokumenter:
+- forskrift/2026-11-18-2783: Forskrift for graden philosophiae doctor (ph.d.) i kunstnerisk utviklingsarbeid ved Universitetet i Agder (Kunnskapsdepartementet)
+- forskrift/2026-11-18-2798: Forskrift om graden philosophiae doctor (ph.d.) ved Universitetet i Agder (Kunnskapsdepartementet)
+- forskrift/2026-11-18-2799: Forskrift om graden doctor philosophiae (dr.philos.) ved Universitetet i Agder (Kunnskapsdepartementet)
+- forskrift/2026-11-18-2851: Forskrift om opptak til studier og emner ved Universitetet i Agder (Kunnskapsdepartementet)
+- forskrift/2026-12-10-2853: Forskrift om endring i forskrifter på finansmarkedsområdet (Finansdepartementet)
+- forskrift/2026-12-11-2789: Forskrift om høyere yrkesfaglig utdanning ved Norges grønne fagskole – Vea (Kunnskapsdepartementet)
+- forskrift/2026-12-11-2790: Forskrift om endring i forskrift om miljøvennlig utforming av energirelaterte produkter (Energidepartementet\nKlima- og miljødepartementet)
+- forskrift/2026-12-11-2791: Forskrift om endring i forskrift om strømnettselskapenes inntekter (nettinntektsforskriften) (Energidepartementet)
+- forskrift/2026-12-13-2854: Forskrift om endring i forskrift til universitets- og høyskoleloven (universitets- og høyskoleforskriften) (Kunnskapsdepartementet)
+- forskrift/2026-12-14-2792: Forskrift om endring i forskrift om kringkasting og audiovisuelle bestillingstjenester mv. (kringkastingsforskriften) (Kultur- og likestillingsdepartementet)
+- forskrift/2026-12-14-2793: Forskrift om norsk farmakopé (Helse- og omsorgsdepartementet)
+- forskrift/2026-12-14-2794: Forskrift om endring i forskrift om avgiftssatser for bruk av lufthavner drevet av Avinor AS (Samferdselsdepartementet)
+- forskrift/2026-12-14-2795: Forskrift om takseringsregler til bruk ved beskatningen av utenlandske artister for inntektsåret 2027 som skattlegges etter lov 13. desember 1996 nr. 87 om skatt på honorar til utenlandske artister (Finansdepartementet)
+- forskrift/2026-12-14-2796: Forskrift om endring i rettsgebyrforskriften (Justis- og beredskapsdepartementet)
+- forskrift/2026-12-14-2797: Forskrift om endring i forskrift om strålevern og bruk av stråling (Helse- og omsorgsdepartementet)
+- forskrift/2026-12-14-2802: Forskrift om regulering av fisket etter bunnfisk i Færøyenes fiskerisone i 2027 (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-14-2803: Forskrift om takseringsregler til bruk ved beskatning ved trekk i lønn mv. (lønnstrekkordningen) av personer som skattlegges på Svalbard i inntektsåret 2027 etter lov 29. november 1996 nr. 68 om skatt til Svalbard (Finansdepartementet)
+- forskrift/2026-12-14-2804: Forskrift om regulering av fisket med fartøy som fører svensk flagg i Norges økonomiske sone sør for 62° N i 2027 (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-14-2805: Forskrift om regulering av fisket etter blåkveite nord for 62° N i 2027 (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-14-2806: Forskrift om endring i økonomiforskrift til privatskolelova, forskrift til privatskolelova kapittel 6A og forskrift til folkehøgskoleloven (folkehøgskoleforskriften) (Kunnskapsdepartementet)
+- forskrift/2026-12-14-2807: Forskrift om endring i utlendingsforskriften (innreisevisum) (Justis- og beredskapsdepartementet)
+- forskrift/2026-12-14-2808: Forskrift om tilskot til utvikling av pedagogisk barnehagemateriell og læremiddel utan marknadsgrunnlag (Kunnskapsdepartementet)
+- forskrift/2026-12-15-2809: Forskrift om endring i forskrift om inn- og utførsel av varer (vareførselsforskriften) (Finansdepartementet)
+- forskrift/2026-12-15-2810: Forskrift om endring av forskrift om tollavgift (tollavgiftsforskriften) (Finansdepartementet)
+- forskrift/2026-12-15-2812: Forskrift om regulering av fisket med fartøy som fører flagg fra medlemsstater i Den europeiske union (EU) i Norges økonomiske sone og i fiskerisonen ved Jan Mayen i 2027 (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-15-2813: Forskrift om endring i forskrift om godkjenning av bil og tilhenger til bil (Samferdselsdepartementet)
+
+Endrede dokumenter etter endringskilde:
+- forskrift/2026-12-14-2801 endrer 1 dokument: forskrift/2022-05-19-902 Forskrift om offentlige kontrollprogrammer for rester av plantevernmidler i næringsmidler og fôrvarer
+- forskrift/2026-12-11-2788 endrer 1 dokument: forskrift/2022-06-11-1171 Økologiforskriften
+- forskrift/2026-12-11-2787 endrer 1 dokument: forskrift/2000-01-05-4 Forskrift om aldersgrense for sykepleiere
+- forskrift/2026-12-11-2786 endrer 1 dokument: forskrift/2022-04-06-633 Dyreimportforskriften
+- forskrift/2026-12-11-2785 endrer 3 dokumenter: forskrift/2022-04-06-631 Dyrehelseforskriften; forskrift/2022-04-06-632 Dyrehelseovervåkningsforskriften; forskrift/2022-04-06-634 Dyresykdomsbekjempelsesforskriften
+- forskrift/2026-10-01-1998 endrer 1 dokument: forskrift/2005-04-12-319 Forskrift om tilsetningsstoffer i forvarer
+- (endringskilde ikke oppgitt) endrer 2 dokumenter: forskrift/2024-06-12-1347 Forskrift om høyere yrkesfaglig utdanning ved Norges grønne fagskole – Vea; forskrift/2025-08-21-1693 Folkehøgskoleforskriften
+
 ## 2026-12-16
 
 *Oppsummering av endringene, generert fra publiseringens diff*
