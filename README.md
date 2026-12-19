@@ -11,46 +11,55 @@ The current reader reflects the consolidated sources selected for its last succe
 Recent parsed amendment acts, ordered by their source publication date and refreshed by the publishing workflow:
 
 <!-- AI_SUMMARY_START -->
-*Oppsummering av endringene, generert fra publiseringens diff · 2026-12-18*
+*Oppsummering av endringene, generert fra publiseringens diff · 2026-12-19*
 
-26 nye dokumenter og 10 endrede dokumenter i denne publiseringen.
+35 nye dokumenter og 13 endrede dokumenter i denne publiseringen.
 
 Nye dokumenter:
-- forskrift/2026-11-18-2783: Forskrift for graden philosophiae doctor (ph.d.) i kunstnerisk utviklingsarbeid ved Universitetet i Agder (Kunnskapsdepartementet)
-- forskrift/2026-11-18-2798: Forskrift om graden philosophiae doctor (ph.d.) ved Universitetet i Agder (Kunnskapsdepartementet)
-- forskrift/2026-11-18-2799: Forskrift om graden doctor philosophiae (dr.philos.) ved Universitetet i Agder (Kunnskapsdepartementet)
-- forskrift/2026-11-18-2851: Forskrift om opptak til studier og emner ved Universitetet i Agder (Kunnskapsdepartementet)
-- forskrift/2026-12-10-2853: Forskrift om endring i forskrifter på finansmarkedsområdet (Finansdepartementet)
-- forskrift/2026-12-11-2789: Forskrift om høyere yrkesfaglig utdanning ved Norges grønne fagskole – Vea (Kunnskapsdepartementet)
-- forskrift/2026-12-11-2790: Forskrift om endring i forskrift om miljøvennlig utforming av energirelaterte produkter (Energidepartementet\nKlima- og miljødepartementet)
-- forskrift/2026-12-11-2791: Forskrift om endring i forskrift om strømnettselskapenes inntekter (nettinntektsforskriften) (Energidepartementet)
-- forskrift/2026-12-13-2854: Forskrift om endring i forskrift til universitets- og høyskoleloven (universitets- og høyskoleforskriften) (Kunnskapsdepartementet)
-- forskrift/2026-12-14-2792: Forskrift om endring i forskrift om kringkasting og audiovisuelle bestillingstjenester mv. (kringkastingsforskriften) (Kultur- og likestillingsdepartementet)
-- forskrift/2026-12-14-2793: Forskrift om norsk farmakopé (Helse- og omsorgsdepartementet)
-- forskrift/2026-12-14-2794: Forskrift om endring i forskrift om avgiftssatser for bruk av lufthavner drevet av Avinor AS (Samferdselsdepartementet)
-- forskrift/2026-12-14-2795: Forskrift om takseringsregler til bruk ved beskatningen av utenlandske artister for inntektsåret 2027 som skattlegges etter lov 13. desember 1996 nr. 87 om skatt på honorar til utenlandske artister (Finansdepartementet)
-- forskrift/2026-12-14-2796: Forskrift om endring i rettsgebyrforskriften (Justis- og beredskapsdepartementet)
-- forskrift/2026-12-14-2797: Forskrift om endring i forskrift om strålevern og bruk av stråling (Helse- og omsorgsdepartementet)
-- forskrift/2026-12-14-2802: Forskrift om regulering av fisket etter bunnfisk i Færøyenes fiskerisone i 2027 (Nærings- og fiskeridepartementet)
-- forskrift/2026-12-14-2803: Forskrift om takseringsregler til bruk ved beskatning ved trekk i lønn mv. (lønnstrekkordningen) av personer som skattlegges på Svalbard i inntektsåret 2027 etter lov 29. november 1996 nr. 68 om skatt til Svalbard (Finansdepartementet)
-- forskrift/2026-12-14-2804: Forskrift om regulering av fisket med fartøy som fører svensk flagg i Norges økonomiske sone sør for 62° N i 2027 (Nærings- og fiskeridepartementet)
-- forskrift/2026-12-14-2805: Forskrift om regulering av fisket etter blåkveite nord for 62° N i 2027 (Nærings- og fiskeridepartementet)
-- forskrift/2026-12-14-2806: Forskrift om endring i økonomiforskrift til privatskolelova, forskrift til privatskolelova kapittel 6A og forskrift til folkehøgskoleloven (folkehøgskoleforskriften) (Kunnskapsdepartementet)
-- forskrift/2026-12-14-2807: Forskrift om endring i utlendingsforskriften (innreisevisum) (Justis- og beredskapsdepartementet)
-- forskrift/2026-12-14-2808: Forskrift om tilskot til utvikling av pedagogisk barnehagemateriell og læremiddel utan marknadsgrunnlag (Kunnskapsdepartementet)
-- forskrift/2026-12-15-2809: Forskrift om endring i forskrift om inn- og utførsel av varer (vareførselsforskriften) (Finansdepartementet)
-- forskrift/2026-12-15-2810: Forskrift om endring av forskrift om tollavgift (tollavgiftsforskriften) (Finansdepartementet)
-- forskrift/2026-12-15-2812: Forskrift om regulering av fisket med fartøy som fører flagg fra medlemsstater i Den europeiske union (EU) i Norges økonomiske sone og i fiskerisonen ved Jan Mayen i 2027 (Nærings- og fiskeridepartementet)
-- forskrift/2026-12-15-2813: Forskrift om endring i forskrift om godkjenning av bil og tilhenger til bil (Samferdselsdepartementet)
+- forskrift/2026-09-14-2907: Forskrift om endring i forskrift om prisnedskriving ved salg til spesialmarkeder (Landbruks- og matdepartementet)
+- forskrift/2026-11-09-2871: Forskrift om endring i forskrift om kompensasjon for frivillig redusert verpeperiode (Landbruks- og matdepartementet)
+- forskrift/2026-12-04-2872: Forskrift om dokumentasjon av opplæring eller utdanning i mesterfag (dokumentasjonsforskriften) (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-04-2873: Forskrift om endring i forskrift om tildeling av mesterbrev (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-14-2855: Forskrift om endring i produktforskriften (Klima- og miljødepartementet)
+- forskrift/2026-12-14-2856: Forskrift om endring i forskrift om vekter og dimensjoner ved kjøring på offentlig veg (Samferdselsdepartementet)
+- forskrift/2026-12-14-2874: Forskrift om Forsvarsdepartementets tilskudd til økt produksjonskapasitet i forsvarsindustrien (Forsvarsdepartementet)
+- forskrift/2026-12-15-2858: Forskrift om endring i forskrift om tariffer og rapporteringsplikt for omsetningskonsesjonærer (forskrift for omsetningskonsesjonærer) (Energidepartementet)
+- forskrift/2026-12-15-2860: Forskrift om endring i merverdiavgiftsforskriften (Finansdepartementet)
+- forskrift/2026-12-15-2861: Forskrift om forbud mot å fiske makrellstørje i 2027 (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-15-2862: Forskrift om endring i midlertidig forskrift om støtte som følge av ekstraordinære utgifter til elektrisk kraft for jordbruksforetak, veksthus og vanningslag (Energidepartementet\nLandbruks- og matdepartementet)
+- forskrift/2026-12-15-2863: Forskrift om regulering av fisket etter vassild og strømsild i 2027 (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-15-2864: Forskrift om forbud mot fisket etter lodde i Barentshavet i 2027 (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-15-2865: Forskrift om endring i forskrift om HMS-kort i virksomheter som transporterer andres varer med bil (Arbeids- og inkluderingsdepartementet)
+- forskrift/2026-12-15-2866: Forskrift om endring i forskrift om pasienters, ledsageres og pårørendes rett til dekning av utgifter ved reise til helsetjenester (pasientreiseforskriften) (Helse- og omsorgsdepartementet)
+- forskrift/2026-12-15-2867: Forskrift om endring i forskrift om fulltidsstudiene ved Norges Handelshøyskole, NHH (Kunnskapsdepartementet)
+- forskrift/2026-12-15-2868: Forskrift om endring i forskrift om Norgespris (Energidepartementet)
+- forskrift/2026-12-15-2875: Forskrift om regnskapsføring av pensjonsforhold i helseforetak og regionale helseforetak (Helse- og omsorgsdepartementet)
+- forskrift/2026-12-15-2876: Forskrift om endring i forskrift om godtgjørelse for å yte poliklinisk helsehjelp i spesialisthelsetjenesten (poliklinikkforskriften) (Helse- og omsorgsdepartementet)
+- forskrift/2026-12-15-2877: Forskrift om endring i forskrift om stønad til dekning av utgifter til undersøkelse og behandling i private medisinske laboratorie og røntgenvirksomheter (Helse- og omsorgsdepartementet)
+- forskrift/2026-12-15-2878: Forskrift om endring i forskrift om lån fra Husbanken (Kommunal- og distriktsdepartementet)
+- forskrift/2026-12-15-2879: Forskrift om endring i forskrift om byggesak (byggesaksforskriften) (Kommunal- og distriktsdepartementet)
+- forskrift/2026-12-15-2880: Forskrift om endring i forskrift om tekniske krav til byggverk (Byggteknisk forskrift) (Kommunal- og distriktsdepartementet)
+- forskrift/2026-12-15-2908: Forskrift om endring i forskrift om Norgespris og strømstønad til husholdninger som bruker fjernvarme (Energidepartementet)
+- forskrift/2026-12-15-2909: Forskrift om endring i forskrift om strømstønad (Energidepartementet)
+- forskrift/2026-12-16-2870: Forskrift om endring i forskrift om kapitalkrav og gjennomføring av CRR/CRD-regelverket (CRR/CRD-forskriften) (Finansdepartementet)
+- forskrift/2026-12-16-2882: Forskrift om endring i forskrift om egenandel for kommunale helse- og omsorgstjenester (Helse- og omsorgsdepartementet)
+- forskrift/2026-12-16-2883: Forskrift om endring i utlendingsforskriften (begrenset adgang til oppholdstillatelse for diplomater mv.) (Justis- og beredskapsdepartementet)
+- forskrift/2026-12-16-2884: Forskrift om endring i forskrift om godkjenning av bil og tilhenger til bil (Samferdselsdepartementet)
+- forskrift/2026-12-16-2910: Forskrift om endring i forskrift om losberedskapsavgift, losings- og farledsbevisavgift (losavgifter) (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-16-2911: Forskrift om regulering av fisket etter rødspette i Nordsjøen og Skagerrak i 2027 (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-16-2912: Forskrift om regulering av fisket med fartøy som fører britisk flagg i Norges økonomiske sone i 2027 (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-16-2913: Forskrift om endring i CBAM-forskriften (Klima- og miljødepartementet)
+- forskrift/2026-12-16-2914: Forskrift om satser for frakttilskudd til transport av kraftfôr (Landbruks- og matdepartementet)
+- forskrift/2026-12-16-2915: Forskrift om endring i forskrift om godkjenning for utdanningsstøtte i Norge (Kunnskapsdepartementet)
 
 Endrede dokumenter etter endringskilde:
-- forskrift/2026-12-14-2801 endrer 1 dokument: forskrift/2022-05-19-902 Forskrift om offentlige kontrollprogrammer for rester av plantevernmidler i næringsmidler og fôrvarer
-- forskrift/2026-12-11-2788 endrer 1 dokument: forskrift/2022-06-11-1171 Økologiforskriften
-- forskrift/2026-12-11-2787 endrer 1 dokument: forskrift/2000-01-05-4 Forskrift om aldersgrense for sykepleiere
-- forskrift/2026-12-11-2786 endrer 1 dokument: forskrift/2022-04-06-633 Dyreimportforskriften
-- forskrift/2026-12-11-2785 endrer 3 dokumenter: forskrift/2022-04-06-631 Dyrehelseforskriften; forskrift/2022-04-06-632 Dyrehelseovervåkningsforskriften; forskrift/2022-04-06-634 Dyresykdomsbekjempelsesforskriften
-- forskrift/2026-10-01-1998 endrer 1 dokument: forskrift/2005-04-12-319 Forskrift om tilsetningsstoffer i forvarer
-- (endringskilde ikke oppgitt) endrer 2 dokumenter: forskrift/2024-06-12-1347 Forskrift om høyere yrkesfaglig utdanning ved Norges grønne fagskole – Vea; forskrift/2025-08-21-1693 Folkehøgskoleforskriften
+- forskrift/2026-12-16-2869 endrer 1 dokument: forskrift/2026-12-09-2755 Forskrift om takseringsregler, 2026
+- forskrift/2026-12-15-2881 endrer 1 dokument: forskrift/2022-10-27-1806 Midlertidig forskrift om bruk av flaskehalsinntekter
+- forskrift/2026-12-15-2859 endrer 1 dokument: forskrift/2019-12-18-1900 Verdipapirsentralforskriften
+- forskrift/2026-12-15-2857 endrer 3 dokumenter: forskrift/1998-12-16-1240 Forskrift om årsregnskap for banker mv; forskrift/2015-12-18-1775 Forskrift om årsregnskap for skadeforsikringsforetak; forskrift/2015-12-18-1824 Forskrift om årsregnskap for livsforsikringsforetak
+- forskrift/2026-12-15-2811 endrer 1 dokument: forskrift/2025-07-01-1396 Innkrevingsforskriften
+- forskrift/2026-12-04-2852 endrer 1 dokument: forskrift/2000-12-08-1281 Forskrift om fag underlagt mesterbrevloven
+- (endringskilde ikke oppgitt) endrer 5 dokumenter: forskrift/2025-06-20-1152 Forskrift om HMS-kort i virksomheter som transporterer andres varer med bil; forskrift/2025-09-08-1790 Forskrift om Norgespris; forskrift/2025-12-12-2584 Forskrift om satser for frakttilskudd til transport av kraftfôr; forskrift/2026-11-27-2556 CBAM-forskriften; forskrift/2026-11-30-2619 Vekt- og dimensjonsforskriften
 <!-- AI_SUMMARY_END -->
 
 <!-- RECENT_AMENDMENTS_START -->
@@ -68,11 +77,11 @@ Endrede dokumenter etter endringskilde:
 
 | Date | Amendment | Targets |
 |---|---|---|
-| 2026-12-16 | Endr. i utlendingsforskriften | [`forskrift/2009-10-15-1286`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2009-10-15-1286.html) |
-| 2026-12-16 | Forskrift om endring i forskrift om kompensasjon for frivillig redu… | [`forskrift/2020-06-22-1397`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2020-06-22-1397.html) |
-| 2026-12-16 | Forskrift om opptak til studier og emner ved Universitetet i Agder | [`forskrift/2021-11-24-3370`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2021-11-24-3370.html) |
-| 2026-12-16 | Dokumentasjonsforskriften | [`forskrift/2015-04-09-418`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2015-04-09-418.html) |
-| 2026-12-16 | Forskrift om endring i forskrift om tildeling av mesterbrev | [`forskrift/2000-12-08-1280`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2000-12-08-1280.html) |
+| 2026-12-17 | Forskrift om endring i forskrift om prisnedskriving ved salg til sp… | [`forskrift/2020-06-22-1400`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2020-06-22-1400.html) |
+| 2026-12-17 | Forskrift om endring i forskrift om Norgespris og strømstønad til h… | [`forskrift/2025-09-08-1792`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2025-09-08-1792.html) |
+| 2026-12-17 | Forskrift om endring i forskrift om strømstønad | [`forskrift/2025-09-08-1791`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2025-09-08-1791.html) |
+| 2026-12-17 | Endr. i forskrift om losavgifter | [`forskrift/1994-12-23-1128`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1994-12-23-1128.html) |
+| 2026-12-17 | Endr. i CBAM-forskriften | [`forskrift/2026-11-27-2556`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2026-11-27-2556.html) |
 <!-- RECENT_AMENDMENTS_END -->
 
 ## Read, search, and subscribe
