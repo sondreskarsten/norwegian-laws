@@ -117,6 +117,34 @@ refid: "lov/2017-06-16-50"
 > innkrevingsloven § 21 som trer i kraft 1. januar 2027.
 >
 
+### 2026-12-18 — lov/2026-12-18-79
+
+*I følgende bestemmelser skal «fjerde ledd» endres til «tredje ledd»:*
+
+> § 2a første ledd bokstav a og f og tredje ledd bokstav a, b og c
+>
+> § 3 første ledd første punktum
+>
+> § 7 første ledd
+>
+> § 10 tredje ledd første punktum
+>
+> § 11 første ledd første og annet punktum, og annet ledd første punktum
+>
+> § 12 annet ledd
+>
+> § 14 første ledd første punktum og annet ledd første punktum
+>
+> § 15 annet ledd første og annet punktum.
+>
+
+### 2027-01-01 — forskrift/2026-12-18-2979
+
+*Loven trer i kraft 1. januar 2027.*
+
+> Loven trer i kraft 1. januar 2027.
+>
+
 ## § 1
 
 ### 2019-06-21 — lov/2019-06-21-57
@@ -146,6 +174,10 @@ refid: "lov/2017-06-16-50"
 
 > skipsarbeidsloven kapittel 10, med unntak av § 10-1 tredje ledd.
 >
+
+### 2026-12-18 — lov/2026-12-18-79
+
+*§ 1 tredje ledd oppheves. Nåværende fjerde og femte ledd blir tredje og fjerde ledd.*
 
 ## § 10
 
@@ -343,6 +375,13 @@ refid: "lov/2017-06-16-50"
 *§ 5 nytt fjerde ledd skal lyde:*
 
 > Ombudet skal følge opp aktivitets- og redegjørelsesplikten etter likestillings- og diskrimineringsloven §§ 24, 25, 26 og 26 a, samt rapporteringsplikten om likestilling og ikke-diskriminering etter regnskapsloven § 3-3 c. Ombudets oppfølging kan blant annet innebære at ombudet og arbeidsgiver utarbeider en felles tilnærming til hvordan aktivitetsplikten følges opp i virksomheten. Ombudet kan videre gjennomgå likestillingsredegjørelsene, analysere funnene og komme med et forslag til forbedringstiltak og styrket innsats på likestillingsarbeidet i virksomheten. Ombudet kan også gjennomføre oppfølgingsbesøk i virksomhetene.
+>
+
+### 2026-12-18 — lov/2026-12-18-79
+
+*§ 5 fjerde ledd første og annet punktum skal lyde:*
+
+> Ombudet skal følge opp aktivitets- og redegjørelsesplikten etter likestillings- og diskrimineringsloven §§ 24, 25, 26 og 26 a. Ombudets oppfølging kan blant annet innebære at ombudet og arbeidsgiver utarbeider en felles tilnærming til hvordan aktivitetsplikten følges opp i virksomheten.
 >
 
 ## § 6

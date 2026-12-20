@@ -6,6 +6,59 @@ No entries exist between 28 July and 2 November 2026: the summary step depended 
 
 <!-- ENTRIES -->
 
+## 2026-12-20
+
+*Oppsummering av endringene, generert fra publiseringens diff*
+
+46 nye dokumenter og 10 endrede dokumenter i denne publiseringen.
+
+Nye dokumenter:
+- forskrift/2026-12-14-2922: Stortingsvedtak om skatt av inntekt og formue mv. for inntektsåret 2027 (Stortingets skattevedtak) (Stortinget)
+- forskrift/2026-12-14-2923: Stortingsvedtak om fastsetting av avgifter mv. til folketrygden for 2027 (Stortinget)
+- forskrift/2026-12-14-2924: Stortingsvedtak om fastsetting av finansskatt på lønn for 2027 (Stortinget)
+- forskrift/2026-12-14-2925: Stortingsvedtak om produktavgift til folketrygden for fiskeri-, hval- og selfangstnæringene for 2027 (Stortinget)
+- forskrift/2026-12-14-2926: Stortingsvedtak om merverdiavgift for 2027 (Stortinget)
+- forskrift/2026-12-14-2927: Stortingsvedtak om avgift på tobakk mv. for 2027 (Stortinget)
+- forskrift/2026-12-14-2928: Stortingsvedtak om avgift på alkohol for 2027 (Stortinget)
+- forskrift/2026-12-14-2929: Stortingsvedtak om avgifter på drikkevareemballasje for 2027 (Stortinget)
+- forskrift/2026-12-14-2930: Stortingsvedtak om avgift på sukker mv. for 2027 (Stortinget)
+- forskrift/2026-12-14-2931: Stortingsvedtak om veibruksavgift på drivstoff for 2027 (Stortinget)
+- forskrift/2026-12-14-2932: Stortingsvedtak om svovelavgift for 2027 (Stortinget)
+- forskrift/2026-12-14-2933: Stortingsvedtak om avgift på smøreolje mv. for 2027 (Stortinget)
+- forskrift/2026-12-14-2934: Stortingsvedtak om avgift på HFK og PFK for 2027 (Stortinget)
+- forskrift/2026-12-14-2935: Stortingsvedtak om avgift på SF6 for 2027 (Stortinget)
+- forskrift/2026-12-14-2936: Stortingsvedtak om CO2-avgift på mineralske produkter for 2027 (Stortinget)
+- forskrift/2026-12-14-2937: Stortingsvedtak om CO2-avgift i petroleumsvirksomheten for 2027 (Stortinget)
+- forskrift/2026-12-14-2938: Stortingsvedtak om avgift på avfallsforbrenning for 2027 (Stortinget)
+- forskrift/2026-12-14-2939: Stortingsvedtak om flypassasjeravgift for 2027 (Stortinget)
+- forskrift/2026-12-14-2940: Stortingsvedtak om avgift på NOx for 2027 (Stortinget)
+- forskrift/2026-12-14-2941: Stortingsvedtak om avgift på elektrisk kraft for 2027 (Stortinget)
+- forskrift/2026-12-14-2942: Stortingsvedtak om avgift på vindkraft for 2027 (Stortinget)
+- forskrift/2026-12-14-2943: Stortingsvedtak om avgift på oppdrettsfisk for 2027 (Stortinget)
+- forskrift/2026-12-14-2944: Stortingsvedtak om avgift på viltlevende marine ressurser for 2027 (Stortinget)
+- forskrift/2026-12-14-2945: Stortingsvedtak om dokumentavgift for 2027 (Stortinget)
+- forskrift/2026-12-14-2946: Stortingsvedtak om engangsavgift på motorvogner mv. for 2027 (Stortinget)
+- forskrift/2026-12-14-2947: Stortingsvedtak om omregistreringsavgift for 2027 (Stortinget)
+- forskrift/2026-12-14-2948: Stortingsvedtak om avgift på tunge kjøretøy for 2027 (Stortinget)
+- forskrift/2026-12-14-2949: Stortingsvedtak om avgift på trafikkforsikringer for 2027 (Stortinget)
+- forskrift/2026-12-14-2950: Stortingsvedtak om miljøavgift på plantevernmidler for 2027 (Stortinget)
+- forskrift/2026-12-14-2951: Stortingsvedtak om vederlag knyttet til mineraler for 2027 (Stortinget)
+- forskrift/2026-12-14-2952: Stortingsvedtak om avgift på undersjøisk utnyttelse mv. av kalkstein for 2027 (Stortinget)
+- forskrift/2026-12-14-2953: Stortingsvedtak om frekvens- og nummeravgift for 2027 (Stortinget)
+- forskrift/2026-12-14-2954: Stortingsvedtak om tollavgift for 2027 (Stortinget)
+- lov/2026-12-18-79: Lov om endringer i regnskapsloven mv. (forenkling) (Finansdepartementet)
+- lov/2026-12-18-80: Lov om endringer i verdipapirfondloven (adgang til å inngå inntektsdelingsavtaler) (Finansdepartementet)
+- lov/2026-12-18-81: Lov om endringer i verdipapirhandelloven mv. (lettelser i prospekt- og verdipapirregelverket) (Finansdepartementet)
+- lov/2026-12-18-82: Lov om endringer i verdipapirhandelloven (europeiske grønne obligasjoner) (Finansdepartementet)
+- lov/2026-12-18-83: Lov om endringer i finansmarkedslovgivningen (etablering av felles europeisk tilgangspunkt) (Finansdepartementet)
+- lov/2026-12-18-84: Lov om endringer i skattebetalingsloven (Finansdepartementet)
+- lov/2026-12-18-85: Lov om endringer i skatteforvaltningsloven (Finansdepartementet)
+- … og 6 til
+
+Endrede dokumenter etter endringskilde:
+- forskrift/2026-12-15-2813 endrer 1 dokument: forskrift/2022-06-28-1233 Bilforskriften
+- (endringskilde ikke oppgitt) endrer 9 dokumenter: lov/2021-05-28-49 Lov om kollektiv forvaltning av opphavsrett mv.; lov/2021-12-22-161 Lov om offentliggjøring av bærekraftsinformasjon i finanssektoren mv.; lov/2024-06-21-40 PRIIPs-loven; lov/2025-05-27-20 Kryptoeiendelsloven; lov/2025-06-20-106 Foretaksregisterloven; lov/2025-06-20-95 Lov om behandling av personopplysninger i Norges idrettsforbund mv; … og 3 til
+
 ## 2026-12-19
 
 *Oppsummering av endringene, generert fra publiseringens diff*

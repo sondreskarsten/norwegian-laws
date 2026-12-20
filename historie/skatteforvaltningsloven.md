@@ -34,6 +34,17 @@ refid: "lov/2016-05-27-14"
 
 *§ 1-1 bokstav i oppheves.*
 
+### 2026-12-18 — lov/2026-12-18-85
+
+*§ 1-1 bokstav a skal lyde:*
+
+> skatt på formue og inntekt, tonnasjeskatt, naturressursskatt, grunnrenteskatt og særskatt etter skatteloven og trygdeavgift etter folketrygdloven kapittel 23 (formues- og inntektsskatt)
+>
+
+### 2026-12-18 — lov/2026-12-18-85
+
+*§ 1-1 bokstav e oppheves.*
+
 ## § 2-1
 
 ### 2016-12-20 — lov/2016-12-20-120
@@ -72,6 +83,15 @@ refid: "lov/2016-05-27-14"
 > § 2-2.Petroleumsskatt
 >
 > Oljeskattekontoret og Klagenemnda for petroleumsskatt er myndigheter for skatt på formue i og inntekt av virksomhet etter petroleumsskatteloven § 5. Skattemyndighetene som nevnt i § 2-1 er myndighet for skatt på annen formue og inntekt etter petroleumsskatteloven.
+>
+
+### 2026-12-18 — lov/2026-12-18-85
+
+*§ 2-2 skal lyde:*
+
+> § 2-2. Petroleumsskatt
+>
+> Oljeskattekontoret og Klagenemnda for petroleumsskatt er myndigheter for skatt på inntekt av virksomhet etter skatteloven § 20-3.
 >
 
 ## § 2-6
@@ -151,6 +171,15 @@ refid: "lov/2016-05-27-14"
 > § 3-4.Utlevering av opplysninger til finansforetak mv.
 >
 > Taushetsplikten etter § 3-1 er ikke til hinder for at opplysninger om fødselsnummer og d-nummer for personlig skattepliktig eller organisasjonsnummer for upersonlig skattepliktig, navn, adresse, skatteklasse, fastsatt nettoformue og nettoinntekt, skatter og avgifter kan gis til finansforetak (jf. finansforetaksloven), forsikringsvirksomhet (jf. forsikringsvirksomhetsloven) og kredittopplysningsvirksomhet. Med kredittopplysningsvirksomhet menes virksomhet som består i å gi meddelelse som belyser kredittverdighet og økonomisk vederheftighet. Disse virksomhetenes bruk av opplysningene skal følge reglene i personopplysningsloven.
+>
+
+## § 3-5
+
+### 2026-12-18 — lov/2026-12-18-85
+
+*§ 3-5 første ledd skal lyde:*
+
+> (1) Opplysninger som skattemyndighetene får om selskaper eller personer som er skattepliktige etter skatteloven § 2-3 første ledd bokstav o eller § 20-3, kan uten hinder av taushetsplikt gjøres tilgjengelig for annen offentlig myndighet i den utstrekning dette er nødvendig for arbeid med å anslå framtidige skatter og avgifter fra petroleumsvirksomheten på den norske kontinentalsokkelen i forbindelse med utarbeidelse av meldinger og proposisjoner til Stortinget.
 >
 
 ## § 3-6
@@ -296,6 +325,13 @@ refid: "lov/2016-05-27-14"
 *§ 6-1 tredje ledd nytt tredje punktum skal lyde:*
 
 > Fastsetting avgjort med bindende virkning i forhåndsuttalelse gitt etter annet ledd, kan ikke påklages.
+>
+
+### 2026-12-18 — lov/2026-12-18-85
+
+*§ 6-1 annet ledd skal lyde:*
+
+> (2) Oljeskattekontoret kan på anmodning gi bindende forhåndsuttalelse om hva som skal medregnes som skattepliktig inntekt etter skatteloven § 20-3 ved realisasjon av naturgass. Dette gjelder bare for transaksjoner mellom parter med interessefellesskap, jf. skatteloven § 13-1. Første punktum gjelder tilsvarende når skattepliktig etter skatteloven § 20-3 tar naturgass ut av petroleumsvirksomhet. Departementet kan bestemme at dette leddet ikke skal gjelde for enkelte typer naturgass.
 >
 
 ## § 7-2
@@ -691,6 +727,17 @@ refid: "lov/2016-05-27-14"
 > (5) Skattepliktig som bare har inntekt som skattlegges etter kapittel 20 i skatteloven (kildeskatteordning), er fritatt fra å levere skattemelding.
 >
 
+### 2026-12-18 — lov/2026-12-18-85
+
+*§ 8-2 første ledd bokstav c oppheves.*
+
+### 2026-12-18 — lov/2026-12-18-85
+
+*§ 8-2 femte ledd skal lyde:*
+
+> (5) Skattepliktig som bare har inntekt som skattlegges etter kapittel 21 i skatteloven (kildeskatteordning), er fritatt fra å levere skattemelding.
+>
+
 ## § 8-3
 
 ### 2017-06-21 — lov/2017-06-21-86
@@ -804,6 +851,15 @@ refid: "lov/2016-05-27-14"
 > (1) Arbeidsgivere som skal foreta lønnstrekk for skatt etter Svalbardskatteloven § 3-1, Jan Mayen-skatteloven § 1 og skatteloven kapittel 20 (kildeskatteordning), skal levere melding om foretatt lønnstrekk etter reglene i a-opplysningsloven.
 >
 
+## § 8-10
+
+### 2026-12-18 — lov/2026-12-18-85
+
+*§ 8-10 første ledd skal lyde:*
+
+> (1) Skattepliktig etter skatteloven § 20-3 skal gi opplysninger om avtale- og salgsvilkår for all realisasjon av naturgass som er skattepliktig etter skatteloven § 20-3.
+>
+
 ## § 8-11
 
 ### 2017-06-21 — lov/2017-06-21-86
@@ -818,6 +874,13 @@ refid: "lov/2016-05-27-14"
 *§ 8-11 tredje ledd siste punktum skal lyde:*
 
 > Første punktum gjelder heller ikke for skattepliktige etter petroleumsskatteloven § 5.
+>
+
+### 2026-12-18 — lov/2026-12-18-85
+
+*§ 8-11 tredje ledd tredje punktum skal lyde:*
+
+> Første punktum gjelder heller ikke for skattepliktige etter skatteloven § 20-3.
 >
 
 ## § 8-12
@@ -927,6 +990,20 @@ refid: "lov/2016-05-27-14"
 > (2) Skattemyndighetene fastsetter grunnlaget for engangsavgift på motorvogner mv., avgift på tunge kjøretøy og omregistreringsavgift.
 >
 
+### 2026-12-18 — lov/2026-12-18-85
+
+*§ 9-1 første ledd skal lyde:*
+
+> (1) Skattepliktige fastsetter grunnlaget for formues- og inntektsskatt, merverdiavgift, arbeidsgiveravgift, finansskatt på lønn, særavgifter, svalbardskatt etter Svalbardskatteloven § 3-2, merverdiavgiftskompensasjon og suppleringsskatt ved levering av skattemelding som nevnt i kapittel 8.
+>
+
+### 2026-12-18 — lov/2026-12-18-85
+
+*§ 9-1 tredje ledd skal lyde:*
+
+> (3) Trekkpliktige fastsetter grunnlaget for skatt av inntekt etter skatteloven kapittel 21 (kildeskatteordning), artistskatt, skatt av renter og vederlag for bruk av eller retten til å bruke immaterielle rettigheter og skip, fartøy, rigger mv., fly og helikopter etter skatteloven §§ 10-80 og 10-81, skatt av utbytte og uttak fra aksjesparekonto som er skattepliktig etter skatteloven § 10-13, og skatt som skal beregnes etter Svalbardskatteloven § 3-1, ved levering av melding om trekk som nevnt i § 8-8.
+>
+
 ## § 9-2
 
 ### 2016-12-20 — lov/2016-12-20-120
@@ -969,6 +1046,22 @@ refid: "lov/2016-05-27-14"
 *§ 9-2 første ledd skal lyde:*
 
 > (1) Skattepliktige beregner merverdiavgift, arbeidsgiveravgift, finansskatt på lønn, merverdiavgiftskompensasjon, suppleringsskatt og særavgifter unntatt dokumentavgift, engangsavgift på motorvogner mv., avgift på tunge kjøretøy og omregistreringsavgift av grunnlaget som er fastsatt etter § 9-1 første ledd.
+>
+
+### 2026-12-18 — lov/2026-12-18-85
+
+*§ 9-2 annet ledd skal lyde:*
+
+> (2) Trekkpliktige beregner skatt av inntekt etter skatteloven kapittel 21 (kildeskatteordning), artistskatt, skatt av renter og vederlag for bruk av eller retten til å bruke immaterielle rettigheter og skip, fartøy, rigger mv., fly og helikopter etter skatteloven §§ 10-80 og 10-81, skatt av utbytte som er skattepliktig etter skatteloven § 10-13, og skatt som skal beregnes etter Svalbardskatteloven § 3-1, av grunnlaget som er fastsatt etter § 9-1 tredje ledd.
+>
+
+## § 9-3
+
+### 2026-12-18 — lov/2026-12-18-85
+
+*§ 9-3 første ledd skal lyde:*
+
+> (1) Når beregningen av formues- og inntektsskatt og svalbardskatt etter Svalbardskatteloven § 3-2 er gjennomført, skal melding om skatteoppgjør snarest mulig sendes skattepliktig.
 >
 
 ## § 9-4
@@ -1022,6 +1115,13 @@ refid: "lov/2016-05-27-14"
 > Skattepliktige kan endre opplysninger i tidligere leverte skattemeldinger for formues- og inntektsskatt, svalbardskatt, petroleumsskatt, merverdiavgift, arbeidsgiveravgift, finansskatt på lønn og særavgifter unntatt dokumentavgift, engangsavgift på motorvogner mv., avgift på tunge kjøretøy og omregistreringsavgift ved levering av endringsmelding.
 >
 
+### 2026-12-18 — lov/2026-12-18-85
+
+*§ 9-4 første ledd skal lyde:*
+
+> (1) Skattepliktige kan endre opplysninger i tidligere leverte skattemeldinger for formues- og inntektsskatt, svalbardskatt, merverdiavgift, arbeidsgiveravgift, finansskatt på lønn og særavgifter ved levering av endringsmelding. Trekkpliktige etter skattebetalingsloven § 5-4 (kildeskatteordning), skattebetalingsloven § 5-4b, Svalbardskatteloven § 3-1, Jan Mayen-skatteloven og artistskatteloven kan på samme måte endre opplysninger i levert melding om trekk. Dette gjelder likevel ikke grunnlag som er fastsatt av skattemyndighetene, eller på områder hvor myndighetene har varslet om at fastsettingen er under kontroll. Skattepliktige etter skatteloven § 20-3 kan ikke endre opplysninger i tidligere leverte skattemeldinger etter første punktum. Første punktum gjelder ikke for krav om inntreden eller uttreden av rederiskatteordningen, jf. skatteloven §§ 8-10 til 8-20.
+>
+
 ## § 9-5
 
 ### 2019-12-20 — lov/2019-12-20-101
@@ -1058,6 +1158,13 @@ refid: "lov/2016-05-27-14"
 > Fristen for å søke refusjon av skatt etter skatteloven §§ 10-80 og 10-81 og kapittel 20 (kildeskatteordning), er tre år etter utløpet av året skatten er fastsatt for.
 >
 
+### 2026-12-18 — lov/2026-12-18-85
+
+*§ 9-6 annet ledd skal lyde:*
+
+> (2) Fristen for å søke refusjon er seks måneder etter utløpet av den trekkpliktiges frist for å fastsette skatten. Fristen for å søke refusjon av skatt på utbytte etter skatteloven § 10-13 er likevel fem år regnet fra utgangen av året da fristen for å fastsette skatten etter §§ 9-1 og 9-2, løp ut. Søknad om refusjon av skatt på utbytte etter skatteloven § 10-13 kan ikke fremmes før utløpet av perioden for den trekkpliktiges endringsadgang etter § 9-5. Fristen for å søke refusjon av skatt etter skatteloven §§ 10-80 og 10-81 og kapittel 21 (kildeskatteordning), er tre år etter utløpet av året skatten er fastsatt for.
+>
+
 ## § 9-7
 
 ### 2016-12-20 — lov/2016-12-20-120
@@ -1072,6 +1179,13 @@ refid: "lov/2016-05-27-14"
 *§ 9-7 tredje ledd skal lyde:*
 
 > (3) Skattelisten skal ikke inneholde opplysninger om avdøde personer, opplysninger om personer som er 17 år eller yngre ved skattleggingsperiodens utgang, opplysninger om personer med adresse som er sperret i henhold til bestemmelsene gitt i eller i medhold av folkeregisterloven, opplysninger om personer uten fast bopel og opplysninger om personer der opplysningene som inngår i skattelisten kan røpe et klientforhold. Tillegg i alminnelig inntekt etter skatteloven § 10-42 skal ikke medtas i nettoinntekten i skattelisten. Oppjustering av alminnelig inntekt etter skatteloven §§ 10-11, 10-31, 10-42 og 10-44 skal ikke medtas i nettoinntekten i skattelisten.
+>
+
+### 2026-12-18 — lov/2026-12-18-85
+
+*§ 9-7 første ledd første punktum skal lyde:*
+
+> Når fristen for å sende skatteoppgjør i § 9-3 tredje ledd er utløpt, utarbeides det en liste over alle skattepliktiges fastsatte formues- og inntektsskatt og svalbardskatt.
 >
 
 ## § 10-3
@@ -1252,6 +1366,17 @@ refid: "lov/2016-05-27-14"
 > som følge av en uttalelse fra Sivilombudet i en sak der den skattepliktige er part
 >
 
+## § 12-9
+
+### 2026-12-18 — lov/2026-12-18-85
+
+*§ 12-9 skal lyde:*
+
+> § 12-9. Fordeling av kompetanse mellom Oljeskattekontoret og andre skattemyndigheter
+>
+> Oljeskattekontoret avgjør med bindende virkning for andre skattemyndigheter enn Klagenemnda for petroleumsskatt hvilke inntektsposter som omfattes av skatteloven § 20-3, og hva som skal anses som skattepliktig inntekt og fradragsberettiget kostnad for finansielle poster som nevnt i skatteloven § 20-22 første til syvende ledd.
+>
+
 ## § 12-10
 
 ### 2018-06-22 — lov/2018-06-22-71
@@ -1298,6 +1423,31 @@ refid: "lov/2016-05-27-14"
 *§ 13-3 andre ledd første punktum skal lyde:*
 
 > Skatteklagenemnda er klageinstans ved klage over vedtak om fastsetting av formues- og inntektsskatt, Jan Mayen-skatt, artistskatt, merverdiavgift, petroleumsskatt som ikke er omfattet av fjerde ledd, finansskatt på lønn, arbeidsgiveravgift og suppleringsskatt.
+>
+
+### 2026-12-18 — lov/2026-12-18-85
+
+*§ 13-3 annet ledd første punktum skal lyde:*
+
+> Skatteklagenemnda er klageinstans ved klage over vedtak om fastsetting av formues- og inntektsskatt, Jan Mayen-skatt, artistskatt, merverdiavgift, finansskatt på lønn, arbeidsgiveravgift og suppleringsskatt.
+>
+
+### 2026-12-18 — lov/2026-12-18-85
+
+*§ 13-3 fjerde ledd skal lyde:*
+
+> (4) Klagenemnda for petroleumsskatt er klageinstans ved klage over vedtak om fastsetting av skatt på inntekt av virksomhet etter skatteloven § 20-3. Saker som skal avgjøres av Klagenemnda for petroleumsskatt, fremmes for nemnda av Oljeskattekontoret.
+>
+
+## § 13-8
+
+### 2026-12-18 — lov/2026-12-18-85
+
+*§ 13-8 skal lyde:*
+
+> § 13-8. Fordeling av kompetanse mellom Klagenemnda for petroleumsskatt og andre skattemyndigheter
+>
+> Klagenemnda for petroleumsskatt avgjør med bindende virkning for andre skattemyndigheter hvilke inntektsposter som omfattes av skatteloven § 20-3, og hva som skal anses som skattepliktig inntekt og fradragsberettiget kostnad for finansielle poster som nevnt i skatteloven § 20-22 første til syvende ledd.
 >
 
 ## § 13-9
@@ -1944,11 +2094,25 @@ refid: "lov/2016-05-27-14"
 
 *Gjeldende § 8-4 sjette ledd blir nytt syvende ledd.*
 
+### 2026-12-18 — lov/2026-12-18-85
+
+*Overskriften til § 8-2 skal lyde:*
+
+> § 8-2. Skattemelding for formues- og inntektsskatt og svalbardskatt
+>
+
 ### 2027-01-01 — forskrift/2026-10-30-2205
 
 *Ikraftsetting av lov 19. juni 2026 nr. 41 om særavgifter (særavgiftsloven). Loven trer i kraft 1. januar 2027.*
 
 > Ikraftsetting av lov 19. juni 2026 nr. 41 om særavgifter (særavgiftsloven). Loven trer i kraft 1. januar 2027.
+>
+
+### 2027-01-01 — forskrift/2026-12-18-2987
+
+*Loven trer i kraft 1. januar 2027.*
+
+> Loven trer i kraft 1. januar 2027.
 >
 
 ## § 8

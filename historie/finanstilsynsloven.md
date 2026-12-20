@@ -106,3 +106,10 @@ refid: "lov/2024-06-21-41"
 
 > Ikraftsetting av lov 6. februar 2026 nr. 2 om folkefinansiering av næringsvirksomhet (folkefinansieringsloven). Loven trer i kraft 1. august 2026.
 >
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*I lov 21. juni 2024 nr. 41 om Finanstilsynet skal § 6-5 fjerde ledd lyde:*
+
+> (4) Departementet kan i forskrift gi nærmere regler om offentliggjøring etter denne paragrafen, herunder om tilgjengeliggjøring gjennom European Single Access Point (ESAP).
+>

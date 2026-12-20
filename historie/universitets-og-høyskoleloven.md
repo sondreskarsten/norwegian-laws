@@ -277,3 +277,17 @@ refid: "lov/2024-03-08-9"
 
 > Loven trer i kraft 1. august 2026.
 >
+
+### 2026-12-18 — lov/2026-12-18-79
+
+*I lov 8. mars 2024 nr. 9 om universiteter og høyskoler skal § 6-6 første ledd første punktum lyde:*
+
+> Regnskapslovens unntak for små foretak gjelder ikke for private universiteter og høyskoler.
+>
+
+### 2027-01-01 — forskrift/2026-12-18-2979
+
+*Loven trer i kraft 1. januar 2027.*
+
+> Loven trer i kraft 1. januar 2027.
+>

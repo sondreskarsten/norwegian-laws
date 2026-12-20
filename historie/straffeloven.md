@@ -780,6 +780,20 @@ refid: "lov/2005-05-20-28"
 > Ikraftsetting av lov 19. juni 2026 nr. 48 om endringer i konkursloven mv. (rekonstruksjonsforhandling). Loven trer i kraft 1. januar 2027.
 >
 
+### 2027-01-01 — forskrift/2026-12-18-2980
+
+*Loven trer i kraft 1. januar 2027.*
+
+> Loven trer i kraft 1. januar 2027.
+>
+
+### 2027-01-01 — forskrift/2026-12-18-2983
+
+*Loven trer i kraft 1. januar 2027.*
+
+> Loven trer i kraft 1. januar 2027.
+>
+
 ## § 10
 
 ### 2015-06-19 — lov/2015-06-19-65
@@ -4008,6 +4022,13 @@ refid: "lov/2005-05-20-28"
 *§ 74 annet ledd første punktum skal lyde:*
 
 > Er eieren eller rettighetshaveren ukjent eller uten kjent oppholdssted i Norge, kan inndragning av beslaglagt utbytte eller ting foretas i sak mot lovbryteren eller den som var besitter ved beslaget, såfremt det finnes rimelig av hensyn til eieren.
+>
+
+### 2026-12-18 — lov/2026-12-18-89
+
+*§ 74 nytt femte ledd skal lyde:*
+
+> Sak om selvstendig inndragning etter § 68 a reises etter reglene i straffeprosessloven kapittel 28.
 >
 
 ## § 76

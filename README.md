@@ -11,55 +11,56 @@ The current reader reflects the consolidated sources selected for its last succe
 Recent parsed amendment acts, ordered by their source publication date and refreshed by the publishing workflow:
 
 <!-- AI_SUMMARY_START -->
-*Oppsummering av endringene, generert fra publiseringens diff · 2026-12-19*
+*Oppsummering av endringene, generert fra publiseringens diff · 2026-12-20*
 
-35 nye dokumenter og 13 endrede dokumenter i denne publiseringen.
+46 nye dokumenter og 10 endrede dokumenter i denne publiseringen.
 
 Nye dokumenter:
-- forskrift/2026-09-14-2907: Forskrift om endring i forskrift om prisnedskriving ved salg til spesialmarkeder (Landbruks- og matdepartementet)
-- forskrift/2026-11-09-2871: Forskrift om endring i forskrift om kompensasjon for frivillig redusert verpeperiode (Landbruks- og matdepartementet)
-- forskrift/2026-12-04-2872: Forskrift om dokumentasjon av opplæring eller utdanning i mesterfag (dokumentasjonsforskriften) (Nærings- og fiskeridepartementet)
-- forskrift/2026-12-04-2873: Forskrift om endring i forskrift om tildeling av mesterbrev (Nærings- og fiskeridepartementet)
-- forskrift/2026-12-14-2855: Forskrift om endring i produktforskriften (Klima- og miljødepartementet)
-- forskrift/2026-12-14-2856: Forskrift om endring i forskrift om vekter og dimensjoner ved kjøring på offentlig veg (Samferdselsdepartementet)
-- forskrift/2026-12-14-2874: Forskrift om Forsvarsdepartementets tilskudd til økt produksjonskapasitet i forsvarsindustrien (Forsvarsdepartementet)
-- forskrift/2026-12-15-2858: Forskrift om endring i forskrift om tariffer og rapporteringsplikt for omsetningskonsesjonærer (forskrift for omsetningskonsesjonærer) (Energidepartementet)
-- forskrift/2026-12-15-2860: Forskrift om endring i merverdiavgiftsforskriften (Finansdepartementet)
-- forskrift/2026-12-15-2861: Forskrift om forbud mot å fiske makrellstørje i 2027 (Nærings- og fiskeridepartementet)
-- forskrift/2026-12-15-2862: Forskrift om endring i midlertidig forskrift om støtte som følge av ekstraordinære utgifter til elektrisk kraft for jordbruksforetak, veksthus og vanningslag (Energidepartementet\nLandbruks- og matdepartementet)
-- forskrift/2026-12-15-2863: Forskrift om regulering av fisket etter vassild og strømsild i 2027 (Nærings- og fiskeridepartementet)
-- forskrift/2026-12-15-2864: Forskrift om forbud mot fisket etter lodde i Barentshavet i 2027 (Nærings- og fiskeridepartementet)
-- forskrift/2026-12-15-2865: Forskrift om endring i forskrift om HMS-kort i virksomheter som transporterer andres varer med bil (Arbeids- og inkluderingsdepartementet)
-- forskrift/2026-12-15-2866: Forskrift om endring i forskrift om pasienters, ledsageres og pårørendes rett til dekning av utgifter ved reise til helsetjenester (pasientreiseforskriften) (Helse- og omsorgsdepartementet)
-- forskrift/2026-12-15-2867: Forskrift om endring i forskrift om fulltidsstudiene ved Norges Handelshøyskole, NHH (Kunnskapsdepartementet)
-- forskrift/2026-12-15-2868: Forskrift om endring i forskrift om Norgespris (Energidepartementet)
-- forskrift/2026-12-15-2875: Forskrift om regnskapsføring av pensjonsforhold i helseforetak og regionale helseforetak (Helse- og omsorgsdepartementet)
-- forskrift/2026-12-15-2876: Forskrift om endring i forskrift om godtgjørelse for å yte poliklinisk helsehjelp i spesialisthelsetjenesten (poliklinikkforskriften) (Helse- og omsorgsdepartementet)
-- forskrift/2026-12-15-2877: Forskrift om endring i forskrift om stønad til dekning av utgifter til undersøkelse og behandling i private medisinske laboratorie og røntgenvirksomheter (Helse- og omsorgsdepartementet)
-- forskrift/2026-12-15-2878: Forskrift om endring i forskrift om lån fra Husbanken (Kommunal- og distriktsdepartementet)
-- forskrift/2026-12-15-2879: Forskrift om endring i forskrift om byggesak (byggesaksforskriften) (Kommunal- og distriktsdepartementet)
-- forskrift/2026-12-15-2880: Forskrift om endring i forskrift om tekniske krav til byggverk (Byggteknisk forskrift) (Kommunal- og distriktsdepartementet)
-- forskrift/2026-12-15-2908: Forskrift om endring i forskrift om Norgespris og strømstønad til husholdninger som bruker fjernvarme (Energidepartementet)
-- forskrift/2026-12-15-2909: Forskrift om endring i forskrift om strømstønad (Energidepartementet)
-- forskrift/2026-12-16-2870: Forskrift om endring i forskrift om kapitalkrav og gjennomføring av CRR/CRD-regelverket (CRR/CRD-forskriften) (Finansdepartementet)
-- forskrift/2026-12-16-2882: Forskrift om endring i forskrift om egenandel for kommunale helse- og omsorgstjenester (Helse- og omsorgsdepartementet)
-- forskrift/2026-12-16-2883: Forskrift om endring i utlendingsforskriften (begrenset adgang til oppholdstillatelse for diplomater mv.) (Justis- og beredskapsdepartementet)
-- forskrift/2026-12-16-2884: Forskrift om endring i forskrift om godkjenning av bil og tilhenger til bil (Samferdselsdepartementet)
-- forskrift/2026-12-16-2910: Forskrift om endring i forskrift om losberedskapsavgift, losings- og farledsbevisavgift (losavgifter) (Nærings- og fiskeridepartementet)
-- forskrift/2026-12-16-2911: Forskrift om regulering av fisket etter rødspette i Nordsjøen og Skagerrak i 2027 (Nærings- og fiskeridepartementet)
-- forskrift/2026-12-16-2912: Forskrift om regulering av fisket med fartøy som fører britisk flagg i Norges økonomiske sone i 2027 (Nærings- og fiskeridepartementet)
-- forskrift/2026-12-16-2913: Forskrift om endring i CBAM-forskriften (Klima- og miljødepartementet)
-- forskrift/2026-12-16-2914: Forskrift om satser for frakttilskudd til transport av kraftfôr (Landbruks- og matdepartementet)
-- forskrift/2026-12-16-2915: Forskrift om endring i forskrift om godkjenning for utdanningsstøtte i Norge (Kunnskapsdepartementet)
+- forskrift/2026-12-14-2922: Stortingsvedtak om skatt av inntekt og formue mv. for inntektsåret 2027 (Stortingets skattevedtak) (Stortinget)
+- forskrift/2026-12-14-2923: Stortingsvedtak om fastsetting av avgifter mv. til folketrygden for 2027 (Stortinget)
+- forskrift/2026-12-14-2924: Stortingsvedtak om fastsetting av finansskatt på lønn for 2027 (Stortinget)
+- forskrift/2026-12-14-2925: Stortingsvedtak om produktavgift til folketrygden for fiskeri-, hval- og selfangstnæringene for 2027 (Stortinget)
+- forskrift/2026-12-14-2926: Stortingsvedtak om merverdiavgift for 2027 (Stortinget)
+- forskrift/2026-12-14-2927: Stortingsvedtak om avgift på tobakk mv. for 2027 (Stortinget)
+- forskrift/2026-12-14-2928: Stortingsvedtak om avgift på alkohol for 2027 (Stortinget)
+- forskrift/2026-12-14-2929: Stortingsvedtak om avgifter på drikkevareemballasje for 2027 (Stortinget)
+- forskrift/2026-12-14-2930: Stortingsvedtak om avgift på sukker mv. for 2027 (Stortinget)
+- forskrift/2026-12-14-2931: Stortingsvedtak om veibruksavgift på drivstoff for 2027 (Stortinget)
+- forskrift/2026-12-14-2932: Stortingsvedtak om svovelavgift for 2027 (Stortinget)
+- forskrift/2026-12-14-2933: Stortingsvedtak om avgift på smøreolje mv. for 2027 (Stortinget)
+- forskrift/2026-12-14-2934: Stortingsvedtak om avgift på HFK og PFK for 2027 (Stortinget)
+- forskrift/2026-12-14-2935: Stortingsvedtak om avgift på SF6 for 2027 (Stortinget)
+- forskrift/2026-12-14-2936: Stortingsvedtak om CO2-avgift på mineralske produkter for 2027 (Stortinget)
+- forskrift/2026-12-14-2937: Stortingsvedtak om CO2-avgift i petroleumsvirksomheten for 2027 (Stortinget)
+- forskrift/2026-12-14-2938: Stortingsvedtak om avgift på avfallsforbrenning for 2027 (Stortinget)
+- forskrift/2026-12-14-2939: Stortingsvedtak om flypassasjeravgift for 2027 (Stortinget)
+- forskrift/2026-12-14-2940: Stortingsvedtak om avgift på NOx for 2027 (Stortinget)
+- forskrift/2026-12-14-2941: Stortingsvedtak om avgift på elektrisk kraft for 2027 (Stortinget)
+- forskrift/2026-12-14-2942: Stortingsvedtak om avgift på vindkraft for 2027 (Stortinget)
+- forskrift/2026-12-14-2943: Stortingsvedtak om avgift på oppdrettsfisk for 2027 (Stortinget)
+- forskrift/2026-12-14-2944: Stortingsvedtak om avgift på viltlevende marine ressurser for 2027 (Stortinget)
+- forskrift/2026-12-14-2945: Stortingsvedtak om dokumentavgift for 2027 (Stortinget)
+- forskrift/2026-12-14-2946: Stortingsvedtak om engangsavgift på motorvogner mv. for 2027 (Stortinget)
+- forskrift/2026-12-14-2947: Stortingsvedtak om omregistreringsavgift for 2027 (Stortinget)
+- forskrift/2026-12-14-2948: Stortingsvedtak om avgift på tunge kjøretøy for 2027 (Stortinget)
+- forskrift/2026-12-14-2949: Stortingsvedtak om avgift på trafikkforsikringer for 2027 (Stortinget)
+- forskrift/2026-12-14-2950: Stortingsvedtak om miljøavgift på plantevernmidler for 2027 (Stortinget)
+- forskrift/2026-12-14-2951: Stortingsvedtak om vederlag knyttet til mineraler for 2027 (Stortinget)
+- forskrift/2026-12-14-2952: Stortingsvedtak om avgift på undersjøisk utnyttelse mv. av kalkstein for 2027 (Stortinget)
+- forskrift/2026-12-14-2953: Stortingsvedtak om frekvens- og nummeravgift for 2027 (Stortinget)
+- forskrift/2026-12-14-2954: Stortingsvedtak om tollavgift for 2027 (Stortinget)
+- lov/2026-12-18-79: Lov om endringer i regnskapsloven mv. (forenkling) (Finansdepartementet)
+- lov/2026-12-18-80: Lov om endringer i verdipapirfondloven (adgang til å inngå inntektsdelingsavtaler) (Finansdepartementet)
+- lov/2026-12-18-81: Lov om endringer i verdipapirhandelloven mv. (lettelser i prospekt- og verdipapirregelverket) (Finansdepartementet)
+- lov/2026-12-18-82: Lov om endringer i verdipapirhandelloven (europeiske grønne obligasjoner) (Finansdepartementet)
+- lov/2026-12-18-83: Lov om endringer i finansmarkedslovgivningen (etablering av felles europeisk tilgangspunkt) (Finansdepartementet)
+- lov/2026-12-18-84: Lov om endringer i skattebetalingsloven (Finansdepartementet)
+- lov/2026-12-18-85: Lov om endringer i skatteforvaltningsloven (Finansdepartementet)
+- … og 6 til
 
 Endrede dokumenter etter endringskilde:
-- forskrift/2026-12-16-2869 endrer 1 dokument: forskrift/2026-12-09-2755 Forskrift om takseringsregler, 2026
-- forskrift/2026-12-15-2881 endrer 1 dokument: forskrift/2022-10-27-1806 Midlertidig forskrift om bruk av flaskehalsinntekter
-- forskrift/2026-12-15-2859 endrer 1 dokument: forskrift/2019-12-18-1900 Verdipapirsentralforskriften
-- forskrift/2026-12-15-2857 endrer 3 dokumenter: forskrift/1998-12-16-1240 Forskrift om årsregnskap for banker mv; forskrift/2015-12-18-1775 Forskrift om årsregnskap for skadeforsikringsforetak; forskrift/2015-12-18-1824 Forskrift om årsregnskap for livsforsikringsforetak
-- forskrift/2026-12-15-2811 endrer 1 dokument: forskrift/2025-07-01-1396 Innkrevingsforskriften
-- forskrift/2026-12-04-2852 endrer 1 dokument: forskrift/2000-12-08-1281 Forskrift om fag underlagt mesterbrevloven
-- (endringskilde ikke oppgitt) endrer 5 dokumenter: forskrift/2025-06-20-1152 Forskrift om HMS-kort i virksomheter som transporterer andres varer med bil; forskrift/2025-09-08-1790 Forskrift om Norgespris; forskrift/2025-12-12-2584 Forskrift om satser for frakttilskudd til transport av kraftfôr; forskrift/2026-11-27-2556 CBAM-forskriften; forskrift/2026-11-30-2619 Vekt- og dimensjonsforskriften
+- forskrift/2026-12-15-2813 endrer 1 dokument: forskrift/2022-06-28-1233 Bilforskriften
+- (endringskilde ikke oppgitt) endrer 9 dokumenter: lov/2021-05-28-49 Lov om kollektiv forvaltning av opphavsrett mv.; lov/2021-12-22-161 Lov om offentliggjøring av bærekraftsinformasjon i finanssektoren mv.; lov/2024-06-21-40 PRIIPs-loven; lov/2025-05-27-20 Kryptoeiendelsloven; lov/2025-06-20-106 Foretaksregisterloven; lov/2025-06-20-95 Lov om behandling av personopplysninger i Norges idrettsforbund mv; … og 3 til
 <!-- AI_SUMMARY_END -->
 
 <!-- RECENT_AMENDMENTS_START -->
@@ -67,21 +68,21 @@ Endrede dokumenter etter endringskilde:
 
 | Date | Amendment | Targets |
 |---|---|---|
-| 2026-12-11 | Endringslov til tobakksskadeloven | [`lov/1973-03-09-14`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-1973-03-09-14.html) [`lov/2017-02-10-5`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-2017-02-10-5.html) |
-| 2026-06-23 | Endringslov til endringslov til merverdiavgiftsloven | [`lov/2009-06-19-58`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-2009-06-19-58.html) [`lov/2025-12-22-121`](https://lovdata.no/dokument/NLO/lov/2025-12-22-121) |
-| 2026-06-23 | Endringslov til utleveringsloven | [`lov/1975-06-13-39`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-1975-06-13-39.html) |
-| 2026-06-23 | Endringslov til folketrygdloven | [`lov/1997-02-28-19`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-1997-02-28-19.html) |
-| 2026-06-23 | Endringslov til folketrygdloven | [`lov/1997-02-28-19`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-1997-02-28-19.html) |
+| 2026-12-18 | Endringslov til regnskapsloven mv. | [`lov/1997-06-13-44`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-1997-06-13-44.html) [`lov/1997-06-13-45`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-1997-06-13-45.html) [`lov/1998-07-17-56`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-1998-07-17-56.html) … |
+| 2026-12-18 | Endringslov til verdipapirfondloven | [`lov/2011-11-25-44`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-2011-11-25-44.html) |
+| 2026-12-18 | Endringslov til verdipapirhandelloven mv. | [`lov/2007-06-29-75`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-2007-06-29-75.html) [`lov/2015-12-04-95`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-2015-12-04-95.html) [`lov/2025-06-20-106`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-2025-06-20-106.html) |
+| 2026-12-18 | Endringslov til verdipapirhandelloven | [`lov/2007-06-29-75`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-2007-06-29-75.html) |
+| 2026-12-18 | Endringslov til finansmarkedslovgivningen | [`lov/1997-06-13-45`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-1997-06-13-45.html) [`lov/1998-07-17-56`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-1998-07-17-56.html) [`lov/2007-06-29-75`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-2007-06-29-75.html) … |
 
 **Forskrifter:**
 
 | Date | Amendment | Targets |
 |---|---|---|
-| 2026-12-17 | Forskrift om endring i forskrift om prisnedskriving ved salg til sp… | [`forskrift/2020-06-22-1400`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2020-06-22-1400.html) |
-| 2026-12-17 | Forskrift om endring i forskrift om Norgespris og strømstønad til h… | [`forskrift/2025-09-08-1792`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2025-09-08-1792.html) |
-| 2026-12-17 | Forskrift om endring i forskrift om strømstønad | [`forskrift/2025-09-08-1791`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2025-09-08-1791.html) |
-| 2026-12-17 | Endr. i forskrift om losavgifter | [`forskrift/1994-12-23-1128`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1994-12-23-1128.html) |
-| 2026-12-17 | Endr. i CBAM-forskriften | [`forskrift/2026-11-27-2556`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2026-11-27-2556.html) |
+| 2026-12-18 | Endr. i CBAM-forskriften | [`forskrift/2026-11-27-2556`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2026-11-27-2556.html) |
+| 2026-12-18 | Forskrift om endring av satser | [`forskrift/1998-09-16-890`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1998-09-16-890.html) [`forskrift/2017-12-13-2100`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2017-12-13-2100.html) [`forskrift/2015-07-02-867`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2015-07-02-867.html) … |
+| 2026-12-18 | Forskrift om endring i forskrift om standarder og nasjonale e-helse… | [`forskrift/2015-07-01-853`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2015-07-01-853.html) |
+| 2026-12-18 | Forskrift om endring i forskrift om omsetningsavgift på jordbruksva… | [`forskrift/1999-06-29-763`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1999-06-29-763.html) |
+| 2026-12-18 | Forskrift om endring i forskrift om tilskudd til audiovisuell produ… | [`forskrift/2016-10-31-1264`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2016-10-31-1264.html) |
 <!-- RECENT_AMENDMENTS_END -->
 
 ## Read, search, and subscribe

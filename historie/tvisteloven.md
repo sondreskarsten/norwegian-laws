@@ -1575,6 +1575,20 @@ refid: "lov/2005-06-17-90"
 > Endringene i loven del I nr. 30 av utlendingsloven §§ 103b og 104a trer i kraft når §§ 103b og 104a blir tilføyd ved ikrafttredelsen av lov 20. desember 2022 nr. 120 om endringer i utlendingsloven (visitasjon og undersøkelse i forbindelse med registrering av søknad om beskyttelse mv.).
 >
 
+### 2026-12-18 — lov/2026-12-18-91
+
+*I lov 17. juni 2005 nr. 90 om mekling og rettergang i sivile tvister skal § 6-2 første ledd bokstav c lyde:*
+
+> saker om patenter, kretsmønstre til integrerte kretser, planteforedlerretter, varemerker, design og opphavsrett og nærstående rettigheter, herunder kollektiv forvaltning av opphavsrett mv.,
+>
+
+### 2027-01-01 — forskrift/2026-12-18-2989
+
+*Delt ikraftsetting av endringsloven. Endringsloven del II (tvisteloven) og IV (lov om behandling av personopplysninger i Norges idrettsforbund mv.) trer i kraft 1. januar 2027.*
+
+> Delt ikraftsetting av endringsloven. Endringsloven del II (tvisteloven) og IV (lov om behandling av personopplysninger i Norges idrettsforbund mv.) trer i kraft 1. januar 2027.
+>
+
 ## § 12
 
 ### 2007-06-29 — lov/2007-06-29-81

@@ -152,6 +152,20 @@ refid: "lov/2018-06-08-28"
 > Loven trer i kraft 1. august 2025.
 >
 
+### 2026-12-18 — lov/2026-12-18-79
+
+*I lov 8. juni 2018 nr. 28 om høyere yrkesfaglig utdanning skal § 33 første ledd annet punktum lyde:*
+
+> Regnskapslovens unntak for små foretak gjelder ikke for private fagskoler.
+>
+
+### 2027-01-01 — forskrift/2026-12-18-2979
+
+*Loven trer i kraft 1. januar 2027.*
+
+> Loven trer i kraft 1. januar 2027.
+>
+
 ## § 14 a
 
 ### 2019-06-21 — lov/2019-06-21-61

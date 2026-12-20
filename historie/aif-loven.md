@@ -113,6 +113,15 @@ refid: "lov/2014-06-20-28"
 > (4) Departementet kan gi forskrift om retningslinjer for aktivt eierskap.
 >
 
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 4-7 fjerde og nytt femte ledd skal lyde:*
+
+> (4) Informasjonen som tilgjengeliggjøres eller offentliggjøres etter annet og tredje ledd, skal sendes Finanstilsynet i et datauttrekkbart eller maskinlesbart format. Finanstilsynet skal sørge for tilgjengeliggjøring av informasjonen gjennom European Single Access Point (ESAP) i samsvar med ESAP-forordningen som inntatt i lov 17. juni 2016 nr. 30 om EØS-finanstilsyn § 3 a første ledd.
+>
+> (5) Informasjonen som sendes etter fjerde ledd første punktum, skal inneholde følgende metadata i samsvar med forskrift gitt etter lov om EØS-finanstilsyn § 3 a annet ledd:forvalterens navn og LEI (Legal Entity Identifier)forvalterens størrelseskategoriinformasjonskategorien indikasjon på om informasjonen inneholder personopplysninger.
+>
+
 ## § 5-2
 
 ### 2019-03-15 — lov/2019-03-15-6
@@ -698,6 +707,20 @@ refid: "lov/2014-06-20-28"
 > (5) Foretak kan ilegges overtredelsesgebyr når foretaket eller noen som har handlet på foretakets vegne, forsettlig eller uaktsomt har begått en overtredelse som nevnt i første eller annet ledd.
 >
 
+### 2026-12-18 — lov/2026-12-18-83
+
+*Kapittel 1a overskriften skal lyde:*
+
+> Kapittel 1A. Gjennomføring av internasjonale forpliktelser
+>
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*Nåværende fjerde ledd blir nytt sjette ledd og skal lyde:*
+
+> (6) Departementet kan gi forskrift om retningslinjer for aktivt eierskap og om hvilke andre metadata innsendingen etter fjerde ledd skal omfatte, datastruktur og plikt til å bruke maskinlesbart format og elektronisk segl.
+>
+
 ### 2027-01-01 — forskrift/2026-11-13-2341
 
 *Ikraftsetting av lov 19. juni 2026 nr. 48 om endringer i konkursloven mv. (rekonstruksjonsforhandling). Loven trer i kraft 1. januar 2027.*
@@ -710,6 +733,28 @@ refid: "lov/2014-06-20-28"
 *Delt ikraftsetting av lov 6. februar 2026 nr. 3 om endringer i verdipapirhandelloven mv. (kapitalkrav for verdipapirforetak). Loven del I, II, IV og V trer i kraft 1. januar 2027.*
 
 > Delt ikraftsetting av lov 6. februar 2026 nr. 3 om endringer i verdipapirhandelloven mv. (kapitalkrav for verdipapirforetak). Loven del I, II, IV og V trer i kraft 1. januar 2027.
+>
+
+## § 1a-1
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 1a-1 paragrafoverskriften og første ledd skal lyde:*
+
+> § 1A-1. Gjennomføring av EuVECA-forordningen
+>
+> (1) Forordning (EU) nr. 345/2013 om venturekapitalfond (EuVECA-forordningen), som inntatt i EØS-avtalen vedlegg IX nr. 31bd, gjelder som lov. Forordningen gjelder med tilpasningene som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av forordning (EU) 2017/1991 og forordning (EU) 2023/2869.
+>
+
+## § 1a-2
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 1a-2 paragrafoverskriften og første ledd skal lyde:*
+
+> § 1A-2. Gjennomføring av EuSEF-forordningen
+>
+> (1) Forordning (EU) nr. 346/2013 om europeiske fond for sosialt entreprenørskap (EuSEF-forordningen), som inntatt i EØS-avtalen vedlegg IX nr. 31be, gjelder som lov. Forordningen gjelder med tilpasningene som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av forordning (EU) 2017/1991 og forordning (EU) 2023/2869.
 >
 
 ## § 1a-3
@@ -729,6 +774,24 @@ refid: "lov/2014-06-20-28"
 > (4) Departementet kan i forskrift gi nærmere regler om ikke-samarbeidsvillige jurisdiksjoner for skattemessige formål som nevnt i forordning (EU) 2015/760 artikkel 11.
 >
 
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 1a-3 paragrafoverskriften og første ledd skal lyde:*
+
+> § 1A-3. Gjennomføring av ELTIF-forordningen
+>
+> (1) Forordning (EU) 2015/760 om europeiske langsiktige investeringsfond (ELTIF-forordningen), som inntatt i EØS-avtalen vedlegg IX nr. 31bgc, gjelder som lov. Forordningen gjelder med tilpasningene som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av forordning (EU) 2023/2869.
+>
+
+## § 1a-4
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 1a-4 paragrafoverskriften skal lyde:*
+
+> § 1A-4. Pengemarkedsfondsforordningen
+>
+
 ## § 1a-5
 
 ### 2022-06-22 — lov/2022-06-22-79
@@ -742,4 +805,11 @@ refid: "lov/2014-06-20-28"
 > (2) Når det i loven her vises til forordning om grensekryssende distribusjon av fond, menes forordningen slik den til enhver tid er gjennomført og endret etter første eller tredje ledd.
 >
 > (3) Departementet kan fastsette utfyllende forskrifter til bestemmelsen her og i forskrift gjøre endringer i, herunder fastsette unntak fra, bestemmelsene gjennomført i første ledd til gjennomføring av Norges forpliktelser etter EØS-avtalen.
+>
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 1a-5 paragrafoverskriften skal lyde:*
+
+> § 1A-5. Gjennomføring av forordning om grensekryssende distribusjon av fond
 >

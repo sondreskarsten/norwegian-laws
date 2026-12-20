@@ -84,6 +84,13 @@ refid: "lov/1975-06-13-35"
 > Loven trer i kraft straks.
 >
 
+### 2027-01-01 — forskrift/2026-12-18-2984
+
+*Loven trer i kraft 1. januar 2027.*
+
+> Loven trer i kraft 1. januar 2027.
+>
+
 ## § 11
 
 ### 2020-06-19 — lov/2020-06-19-75

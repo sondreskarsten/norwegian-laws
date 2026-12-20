@@ -180,6 +180,21 @@ refid: "lov/2020-11-20-128"
 > Revisor- og attestantregisteret skal inneholde følgende opplysninger om revisjonsforetak:navn, kontoradresse, postadresse og organisasjonsnummerrevisorregisternummer tildelt av Finanstilsynetnavn og registernummer på statsautoriserte revisorer som er tilknyttet revisjonsforetaket som innehaver, partner, ansatt eller på annen måte. Det skal angis hvilke statsautoriserte revisorer som har godkjenning som bærekraftsrevisornavn på kontaktperson og revisjonsforetakets nettstedsadressenavn og adresse til hvert avdelingskontor i Norgenavn og adresse på de andre foretakene i revisors nettverk eller opplysning om hvor slik informasjon er allment tilgjengeligom revisjonsforetaket er registrert i andre land, navn på tilsynsmyndighet, revisorregisternummer og organisasjonsnummer i landet, og om registreringen omfatter revisjon av årsregnskap, attestasjon av pliktig bærekraftsrapportering eller begge delernavn og adresse på medlemmer og varamedlemmer i styret og på daglig ledernavn og adresse på aksjeeiere eller deltakere i revisjonsselskap.
 >
 
+## § 6-5
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*Ny § 6-5 skal lyde:*
+
+> § 6-5. Tilgjengeliggjøring gjennom European Single Access Point (ESAP)
+>
+> (1) Finanstilsynet skal sørge for at informasjon som omfattes av § 6-1 sendes til European Single Access Point (ESAP) i et datauttrekkbart format.
+>
+> (2) Innsendingen skal inneholde følgende metadata i samsvar med forskrift gitt etter lov om EØS-finanstilsyn § 3 a annet ledd:navn og, hvis tilgjengelig, LEI (Legal Entity Identifier) på den statsautoriserte revisoren eller revisjonsselskapet som informasjonen gjelderinformasjonskategorien indikasjon på om informasjonen inneholder personopplysninger.
+>
+> (3) Departementet kan i forskrift gi nærmere bestemmelser om hvilke andre metadatainnsendingen skal omfatte, datastruktur og plikt til å bruke elektronisk segl.
+>
+
 ## § 7-1
 
 ### 2024-06-21 — lov/2024-06-21-42
@@ -254,6 +269,13 @@ refid: "lov/2020-11-20-128"
 > (1) Før et revisjonsforetak påtar seg et oppdrag om lovfestet revisjon eller attestasjon av pliktig bærekraftsrapportering, skal revisjonsforetaket be den revidertes forrige revisor opplyse om det foreligger forhold som tilsier at en ny revisor ikke bør påta seg oppdraget. Den forrige revisoren skal uten hinder av taushetsplikten gi opplysninger som nevnt og opplyse om begrunnelsen for sin fratreden. Opplysningene skal gis skriftlig hvis revisjonsforetaket ber om det. Disse bestemmelsene gjelder på samme måte hvis bærekraftsrapporteringen tidligere ble attestert av en uavhengig tilbyder av attestasjonstjenester, jf. § 1-3.
 >
 > (2) Før et revisjonsforetak påtar seg eller fortsetter en lovfestet revisjon av et foretak som er et mellomstort eller stort foretak etter regnskapsloven § 1-5 eller påtar seg eller fortsetter attestasjon av pliktig bærekraftsrapportering etter regnskapsloven § 2-3, skal det vurderes om revisjonsforetaket har nødvendig tilgang på kompetente personer, tid og ressurser til å utføre oppdraget og om den oppdragsansvarlige revisoren har nødvendig godkjenning. Ved lovfestet revisjon av foretak av allmenn interesse skal revisor i tillegg vurdere de forholdene som er angitt i revisjonsforordningen artikkel 6.
+>
+
+### 2026-12-18 — lov/2026-12-18-79
+
+*§ 9-2 annet ledd første punktum skal lyde:*
+
+> Før et revisjonsforetak påtar seg eller fortsetter en lovfestet revisjon av et foretak som ikke er et lite foretak etter regnskapsloven § 1-5, eller påtar seg eller fortsetter attestasjon av pliktig bærekraftsrapportering etter regnskapsloven § 2-3, skal det vurderes om revisjonsforetaket har nødvendig tilgang på kompetente personer, tid og ressurser til å utføre oppdraget og om den oppdragsansvarlige revisoren har nødvendig godkjenning.
 >
 
 ## § 9-3
@@ -352,6 +374,20 @@ refid: "lov/2020-11-20-128"
 > (5) Der attestasjonen er utført av mer enn én revisor, skal revisorene bli enige om resultatet av attestasjonen av bærekraftsrapporteringen og avgi en felles attestasjonsuttalelse. Hvis revisorene ikke blir enige, skal revisorene gi uttrykk for en mening om bærekraftsrapporteringen i hvert sitt avsnitt i attestasjonsuttalelsen og angi årsaken til uenigheten.
 >
 
+### 2026-12-18 — lov/2026-12-18-79
+
+*§ 9-7 a tredje ledd bokstav c skal lyde:*
+
+> gi uttrykk for en mening på grunnlag av et attestasjonsoppdrag som skal gi moderat sikkerhet, ombærekraftsrapporteringen er i samsvar med kravene i regnskapsloven kapittel 2, inkludert standardene for bærekraftsrapportering, og i samsvar med rapporteringskravene i taksonomiforordningen artikkel 8,prosessen som foretaket har gjennomført for å identifisere informasjonen som er rapportert i henhold til standardene, ogoverholdelsen av kravet om å merke bærekraftsrapporteringen i samsvar med kravene til elektronisk rapporteringsformat etter regnskapsloven § 2-7.
+>
+
+### 2026-12-18 — lov/2026-12-18-79
+
+*§ 9-7 a fjerde ledd skal lyde:*
+
+> (4) Revisor skal ta hensyn til retten for foretak i verdikjeden til den reviderte med færre enn 1 000 årsverk til å ikke gi informasjon etter reglene i regnskapsloven § 2-4 a femte ledd.
+>
+
 ## § 9-8
 
 ### 2024-06-21 — lov/2024-06-21-42
@@ -417,6 +453,20 @@ refid: "lov/2020-11-20-128"
 > (1) EØS-avtalen vedlegg XXII (forordning (EU) nr. 537/2014 om særlige plikter ved revisjon av foretak av allmenn interesse og opphevelse av kommisjonsbeslutning 2005/909/EF, med tilpasninger til EØS-avtalen, som endret ved direktiv (EU) 2022/2464) (revisjonsforordningen) gjelder som lov med de endringer og tillegg som følger av protokoll 1 til avtalen og avtalen for øvrig.
 >
 
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 12-1 første ledd skal lyde:*
+
+> (1) Forordning (EU) nr. 537/2014 om særlige plikter ved revisjon av foretak av allmenn interesse og opphevelse av kommisjonsbeslutning 2005/909/EF (revisjonsforordningen), som inntatt i EØS-avtalen vedlegg XXII nr. 10j, gjelder som lov. Forordningen gjelder med tilpasningene som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av direktiv (EU) 2022/246443 og forordning (EU) 2023/2869.
+>
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 12-1 tredje ledd skal lyde:*
+
+> (3) Finanstilsynet er innsamlingsorgan etter forordningen som nevnt i første ledd.
+>
+
 ## § 12-6
 
 ### 2024-06-21 — lov/2024-06-21-42
@@ -431,6 +481,13 @@ refid: "lov/2020-11-20-128"
 *§ 12-6 fjerde ledd første punktum skal lyde:*
 
 > Departementet kan i forskrift pålegge meldeplikt og fastsette krav til melding for revisjonsforetak som er hjemmehørende i et land utenfor EØS, og som reviderer årsregnskapet eller attesterer bærekraftsrapporteringen til et foretak notert på regulert marked i Norge, og som ikke er registreringspliktige.
+>
+
+### 2026-12-18 — lov/2026-12-18-79
+
+*§ 12-6 syvende ledd skal lyde:*
+
+> (7) Departementet kan fastsette forskrift om registrering og tilsyn med registrerte revisjonsforetak og kan i forskriften gi unntak fra første til sjette ledd.
 >
 
 ## § 13-1
@@ -564,4 +621,19 @@ refid: "lov/2020-11-20-128"
 *I lov 20. november 2020 nr. 128 om revisjon og revisorer skal § 14-5 annet ledd annet punktum lyde:*
 
 > Foretak kan ilegges overtredelsesgebyr når foretaket eller noen som har handlet på foretakets vegne, forsettlig eller uaktsomt har overtrådt bestemmelsene nevnt i første ledd.
+>
+
+### 2026-12-18 — lov/2026-12-18-79
+
+*Nåværende § 9-7 a fjerde og femte ledd blir femte og nytt sjette ledd.*
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*Nåværende tredje ledd blir nytt fjerde ledd*
+
+### 2027-01-01 — forskrift/2026-12-18-2979
+
+*Loven trer i kraft 1. januar 2027.*
+
+> Loven trer i kraft 1. januar 2027.
 >

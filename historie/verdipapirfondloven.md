@@ -63,6 +63,13 @@ refid: "lov/2011-11-25-44"
 > (3) Departementet kan fastsette utfyllende forskrifter til bestemmelsen her og i forskrift gjøre endringer i, herunder fastsette unntak fra, bestemmelsene gjennomført i første ledd til gjennomføring av Norges forpliktelser etter EØS-avtalen.
 >
 
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 1-7 første ledd skal lyde:*
+
+> (1) Forordning (EU) 2017/1131 om pengemarkedsfond (pengemarkedsfondsforordningen), som inntatt i EØS-avtalen vedlegg IX nr. 31m, gjelder som lov. Forordningen gjelder med tilpasningene som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av forordning (EU) 2023/2869.
+>
+
 ## § 1-8
 
 ### 2022-06-22 — lov/2022-06-22-79
@@ -179,6 +186,24 @@ refid: "lov/2011-11-25-44"
 *§ 4-1 første ledd skal lyde:*
 
 > (1) Etablering av verdipapirfond krever tillatelse fra Finanstilsynet. Tillatelse gis for hvert enkelt fond. Tillatelse til å etablere UCITS kan gis forvaltningsselskap med tillatelse fra en annen EØS-stat. Tillatelse til å etablere nasjonale fond kan gis forvalter av alternative investeringsfond med tillatelse fra en annen EØS-stat som i hjemstaten har tillatelse til å forvalte tilsvarende fond. Denne bestemmelsen gjelder tilsvarende når et forvaltningsselskap med tillatelse fra en annen EØS-stat søker om å overta forvaltningen av et norsk UCITS, eller når en forvalter av alternative investeringsfond med tillatelse fra en annen EØS-stat søker å overta forvaltningen av et nasjonalt fond.
+>
+
+## § 4-5
+
+### 2026-12-18 — lov/2026-12-18-80
+
+*§ 4-5 overskriften skal lyde:*
+
+> § 4-5. Lik rett i fondet
+>
+
+### 2026-12-18 — lov/2026-12-18-80
+
+*§ 4-5 fjerde ledd og nytt femte ledd skal lyde:*
+
+> (4) Dersom et verdipapirfond har andelsklasser, skal andelseiere i samme andelsklasse likebehandles. Andeler i samme andelsklasse gir lik rett i fondet.
+>
+> (5) Bestemmelsene i første og fjerde ledd er ikke til hinder for at et forvaltningsselskap kan inngå individuelt forhandlede avtaler om inntektsdeling. Departementet kan gi nærmere regler om krav til inntektsdelingsavtaler i forskrift.
 >
 
 ## § 4-10
@@ -340,6 +365,21 @@ refid: "lov/2011-11-25-44"
 > Departementet kan i forskrift også gjøre unntak fra regler om nøkkelinformasjon i denne loven med forskrifter når forvaltningsselskapet for fondet følger kravene til nøkkelinformasjonsdokument etter PRIIPs-loven med forskrifter.
 >
 
+## § 8-4 a
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*Ny § 8-4 a skal lyde:*
+
+> § 8-4 a. Tilgjengeliggjøring gjennom European Single Access Point (ESAP)
+>
+> (1) Informasjon som gis, offentliggjøres eller utarbeides i samsvar med § 8-1 første ledd, § 8-2 første ledd og § 8-3 første ledd, skal sendes Finanstilsynet i et datauttrekkbart eller maskinlesbart format. Finanstilsynet skal sørge for tilgjengeliggjøring av informasjonen gjennom European Single Access Point (ESAP) i samsvar med ESAP-forordningen som inntatt i lov om EØS-finanstilsyn § 3 a første ledd.
+>
+> (2) Informasjonen som sendes etter første ledd første punktum, skal inneholde følgende metadata i samsvar med forskrift gitt etter lov om EØS-finanstilsyn § 3 a annet ledd:verdipapirfondets navn og LEI (Legal Entity Identifier)verdipapirfondets størrelseskategoriinformasjonskategorien indikasjon på om informasjonen inneholder personopplysninger.
+>
+> (3) Departementet kan i forskrift gi nærmere bestemmelser om hvilke andre metadata innsendingen skal omfatte, datastruktur og plikt til å bruke maskinlesbart format og elektronisk segl.
+>
+
 ## § 8-8
 
 ### 2019-12-06 — lov/2019-12-06-77
@@ -355,6 +395,15 @@ refid: "lov/2011-11-25-44"
 > (3) Forvaltningsselskapet skal årlig offentliggjøre hvordan retningslinjene er gjennomført.
 >
 > (4) Departementet kan gi forskrift om retningslinjene for aktivt eierskap.
+>
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 8-8 fjerde og nytt femte ledd skal lyde:*
+
+> (4) Informasjonen som tilgjengeliggjøres eller offentliggjøres etter annet og tredje ledd, skal sendes Finanstilsynet i et datauttrekkbart eller maskinlesbart format. Finanstilsynet skal sørge for tilgjengeliggjøring av informasjonen gjennom European Single Access Point (ESAP) i samsvar med ESAP-forordningen som inntatt i lov om EØS-finanstilsyn § 3 a første ledd.
+>
+> (5) Informasjonen som sendes etter fjerde ledd første punktum, skal inneholde følgende metadata i samsvar med forskrift gitt etter lov om EØS-finanstilsyn § 3 a annet ledd:forvaltningsselskapets navn og LEI (Legal Entity Identifier)forvaltningsselskapets størrelseskategoriinformasjonskategorien indikasjon på om informasjonen inneholder personopplysninger.
 >
 
 ## § 9-2
@@ -917,9 +966,23 @@ refid: "lov/2011-11-25-44"
 > (5) Foretak kan ilegges overtredelsesgebyr når foretaket eller noen som har handlet på foretakets vegne, forsettlig eller uaktsomt har begått en overtredelse som nevnt i første eller annet ledd.
 >
 
+### 2026-12-18 — lov/2026-12-18-83
+
+*Fjerde ledd blir nytt sjette ledd og skal lyde:*
+
+> (6) Departementet kan gi forskrift om retningslinjer for aktivt eierskap og om hvilke andre metadata innsendingen etter fjerde ledd skal omfatte, datastruktur og plikt til å bruke maskinlesbart format og elektronisk segl.
+>
+
 ### 2027-01-01 — forskrift/2026-11-13-2341
 
 *Ikraftsetting av lov 19. juni 2026 nr. 48 om endringer i konkursloven mv. (rekonstruksjonsforhandling). Loven trer i kraft 1. januar 2027.*
 
 > Ikraftsetting av lov 19. juni 2026 nr. 48 om endringer i konkursloven mv. (rekonstruksjonsforhandling). Loven trer i kraft 1. januar 2027.
+>
+
+### 2027-01-01 — forskrift/2026-12-18-2977
+
+*Loven trer i kraft 1. januar 2027.*
+
+> Loven trer i kraft 1. januar 2027.
 >

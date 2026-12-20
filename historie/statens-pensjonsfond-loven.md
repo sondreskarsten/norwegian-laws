@@ -41,6 +41,13 @@ refid: "lov/2005-12-21-123"
 
 *Nåværende §§ 7 til 9 blir nye §§ 10 til 12.*
 
+### 2027-01-01 — forskrift/2026-12-18-2986
+
+*Loven trer i kraft 1. januar 2027.*
+
+> Loven trer i kraft 1. januar 2027.
+>
+
 ## § 1
 
 ### 2019-06-21 — lov/2019-06-21-31
@@ -164,6 +171,13 @@ refid: "lov/2005-12-21-123"
 *§ 4 tredje ledd nr. 2 skal lyde:*
 
 > avgiftsinntekter ved utslipp av CO2i petroleumsvirksomhet på kontinentalsokkelen
+>
+
+### 2026-12-18 — lov/2026-12-18-86
+
+*§ 4 tredje ledd nr. 1 skal lyde:*
+
+> de samlede skatte- og avgiftsinntekter som innkreves ifølge lov 26. mars 1999 nr. 14 om skatt av formue og inntekt kapittel 20 og lov 29. november 1996 nr. 72 om petroleumsvirksomhet
 >
 
 ## § 6

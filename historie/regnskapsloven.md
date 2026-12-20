@@ -151,6 +151,31 @@ refid: "lov/1998-07-17-56"
 > (13) Departementet kan i forskrift gi regler om beregningen av balansesum og salgsinntekter for enkelte regnskapspliktige og om regnskapsføringen ved overgang fra en foretakskategori til en annen.
 >
 
+### 2026-12-18 — lov/2026-12-18-79
+
+*§ 1-5 skal lyde:*
+
+> § 1-5. Kategorier av foretak og konsern
+>
+> (1) Som små foretak regnes regnskapspliktige som på balansedagen overskrider én eller ingen av følgende tre terskler:balansesum: 84 millioner kronersalgsinntekter: 168 millioner kronergjennomsnittlig antall ansatte i regnskapsåret: 50 årsverk
+>
+> (2) Som små konsern regnes konsern som på balansedagen oppfyller vilkårene for små foretak i første ledd, beregnet etter reglene i åttende ledd. Med mindre noe annet er fastsatt, skal små konsern følge reglene for små foretak.
+>
+> (3) Bestemmelsene i §§ 2-3 til 2-8 gjelder for regnskapspliktige som på balansedagen overskrider følgende terskler:salgsinntekter: 5 000 millioner kronergjennomsnittlig antall ansatte i regnskapsåret: 1 000 årsverk
+>
+> (4) Bestemmelsene i §§ 2-3 til 2-8 gjelder for morselskap i konsern som på balansedagen oppfyller vilkårene i tredje ledd, beregnet etter reglene i åttende ledd.
+>
+> (5) Når en regnskapspliktig eller et konsern på balansedagen overskrider eller ikke lenger overskrider grensene for to av tersklene for balansesum, salgsinntekter og gjennomsnittlig antall ansatte i første og tredje ledd, skal dette forholdet få virkning for hvilken størrelseskategori den regnskapspliktige eller konsernet tilhører først for det andre av to regnskapsår etter hverandre hvor forholdet har inntruffet.
+>
+> (6) Inntektene fra den regnskapspliktiges hovedaktiviteter skal anses som salgsinntekt ved vurdering av om terskelverdiene i første og tredje ledd er overskredet.
+>
+> (7) Balansesummen er summen av alle eiendelspostene, jf. § 6-2 A og B.
+>
+> (8) I konsern skal balansesum, salgsinntekter og gjennomsnittlig antall ansatte beregnes enten for konsernet sett som en enhet (konsolidert grunnlag) eller samlet for konsernet uten noen form for eliminering av konserninterne transaksjoner og mellomværende. Hvis beregningen gjøres samlet for konsernet uten elimineringer, økes grensene for balansesum og salgsinntekter med 20 prosent.
+>
+> (9) Departementet kan i forskrift gi regler om beregningen av balansesum og salgsinntekter for enkelte regnskapspliktige og om regnskapsføringen ved overgang fra en foretakskategori til en annen.
+>
+
 ## § 1-6
 
 ### 2004-12-10 — lov/2004-12-10-81
@@ -193,6 +218,20 @@ refid: "lov/1998-07-17-56"
 > (4) Noterte foretak som er små eller mellomstore foretak, kan følge reglene for små og mellomstore foretak i §§ 2-3 til 2-8. Reglene i §§ 2-3 til 2-8 gjelder ikke banker, kredittforetak og forsikringsforetak som er små eller mellomstore foretak og som ikke er noterte foretak.
 >
 
+### 2026-12-18 — lov/2026-12-18-79
+
+*§ 1-6 første ledd skal lyde:*
+
+> (1) Som foretak av allmenn interesse regnesnoterte foretakbankerkredittforetakforsikringsforetak
+>
+
+### 2026-12-18 — lov/2026-12-18-79
+
+*§ 1-6 tredje ledd skal lyde:*
+
+> (3) Lovens unntak for små foretak gjelder ikke for foretak av allmenn interesse.
+>
+
 ## § 1-7
 
 ### 2005-06-10 — lov/2005-06-10-46
@@ -233,6 +272,33 @@ refid: "lov/1998-07-17-56"
 > Med bærekraftsforhold menes miljømessige, sosiale og styringsmessige forhold, inkludert forhold som gjelder arbeidstakere, respekt for menneskerettigheter og bekjempelse av korrupsjon og bestikkelser.
 >
 
+## § 1-12
+
+### 2026-12-18 — lov/2026-12-18-79
+
+*Ny § 1-12 skal lyde:*
+
+> § 1-12. Finansielle holdingselskaper
+>
+> Som finansielt holdingselskap regnes foretak som har som eneste formål å erverve eierandeler i andre foretak og å forvalte disse eierandelene slik at de gir avkastning, uten direkte eller indirekte å ta del i forvaltningen eller ledelsen av disse foretakene, med unntak for rettighetene som aksjeeier.
+>
+
+## § 2-1
+
+### 2026-12-18 — lov/2026-12-18-79
+
+*§ 2-1 første ledd skal lyde:*
+
+> (1) Regnskapspliktige som ikke er små foretak, skal for hvert regnskapsår utarbeide årsberetning i samsvar med bestemmelsene i denne loven.
+>
+
+### 2026-12-18 — lov/2026-12-18-79
+
+*§ 2-1 tredje ledd skal lyde:*
+
+> (3) Årsberetningen skal fastsettes samtidig med årsregnskapet og senest seks måneder etter regnskapsårets slutt.
+>
+
 ## § 2-2
 
 ### 2003-06-06 — lov/2003-06-06-36
@@ -242,6 +308,73 @@ refid: "lov/1998-07-17-56"
 > For hvert regnskapsår skal utgående og inngående merverdiavgift spesifiseres etter kodene i regnskapssystemet.
 >
 
+### 2026-12-18 — lov/2026-12-18-79
+
+*§ 2-2 syvende ledd første punktum skal lyde:*
+
+> (7) Regnskapspliktige som nevnt i § 1-5 tredje ledd skal opplyse om sentrale immaterielle ressurser.
+>
+
+## § 2-3
+
+### 2026-12-18 — lov/2026-12-18-79
+
+*§ 2-3 første til fjerde ledd skal lyde:*
+
+> (1) Foretak som oppfyller vilkårene i § 1-5 tredje ledd, skal innta bærekraftsrapportering for foretaket i årsberetningen i samsvar med §§ 2-4 og 2-4 a.
+>
+> (2) Morselskap som oppfyller vilkårene i § 1-5 fjerde ledd, skal innta konsolidert bærekraftsrapportering for konsernet i årsberetningen i samsvar med §§ 2-4 a og 2-5. Dette gjelder likevel ikke for morselskap i konsern som er et finansielt holdingselskap etter § 1-12 der selskapets datterselskaper har forretningsmodeller og virksomhet som er uavhengige av hverandre. Departementet kan i forskrift gi utfyllende bestemmelser om rekkevidden av unntaket i bestemmelsen her.
+>
+> (3) Et morselskap som utarbeider konsolidert bærekraftsrapportering for konsernet i samsvar med §§ 2-4 a og 2-5, skal anses å ha oppfylt plikten etter første ledd.
+>
+> (4) Et datterselskap er unntatt fra plikt til å utarbeide bærekraftsrapportering etter første ledd hvis datterselskapet med sine datterselskaper er inkludert i årsberetningen til et morselskap, og morselskapets årsberetning er utarbeidet i samsvar med § 2-1 annet ledd, § 2-2, § 2-4 a og § 2-5, og det avgis en attestasjonsuttalelse i samsvar med revisorloven § 9-7 a. Et morselskap som selv er datterselskap, er på samme vilkår unntatt fra plikt til å utarbeide konsolidert bærekraftsrapportering for konsernet etter annet ledd.
+>
+
+### 2026-12-18 — lov/2026-12-18-79
+
+*§ 2-3 åttende ledd oppheves. Nåværende niende ledd blir åttende ledd.*
+
+## § 2-4
+
+### 2026-12-18 — lov/2026-12-18-79
+
+*§ 2-4 tredje ledd skal lyde:*
+
+> (3) Der det passer skal bærekraftsrapporteringen inneholde referanser til annen informasjon i årsberetningen og beløp som er rapportert i årsregnskapet med utdypende forklaringer.
+>
+
+### 2026-12-18 — lov/2026-12-18-79
+
+*§ 2-4 fjerde ledd skal lyde:*
+
+> (4) Følgende opplysninger nevnt i første og annet ledd kan utelates fra bærekraftsrapporteringen:Informasjon som, dersom den offentliggjøres, vil være sterkt skadelig for foretakets kommersielle posisjon, forutsatt at følgende vilkår er oppfylt:Fraværet av informasjonen er ikke til hinder for en rimelig og balansert forståelse av foretakets utvikling, resultat og stilling eller av vesentlige risikoer for foretaket og dets vesentlige innvirkning på bærekraftsforhold.Foretaket har fastslått at det ikke er mulig å offentliggjøre informasjonen på en måte som gjør det mulig å oppfylle formålet med opplysningskravet uten at det gjør betydelig skade på foretakets kommersielle posisjon.Foretaket opplyser om at det har benyttet dette unntaket.Foretaket har gjort en ny vurdering av om informasjonen fortsatt kan utelates, dersom opplysningene var utelatt i årsberetningen for det foregående regnskapsåret.Immaterielle verdier, immaterielle rettigheter, fagkunnskap, teknologisk informasjon eller resultater av innovasjon, som kvalifiserer som en forretningshemmelighet som definert i direktiv (EU) 2016/943 artikkel 2 første ledd punkt 1, forutsatt at følgende vilkår er oppfylt:Foretaket opplyser at det har benyttet dette unntaket.Foretaket har gjort en ny vurdering av om informasjonen fortsatt kan utelates, dersom opplysningene var utelatt i årsberetningen for det foregående regnskapsåret.Graderte opplysninger som definert i forordning (EU) 2023/2418 artikkel 2 første ledd punkt 7, forutsatt at følgende vilkår er oppfylt:Foretaket opplyser at det har benyttet dette unntaket.Foretaket har gjort en ny vurdering av om informasjonen fortsatt kan utelates, dersom opplysningene var utelatt i årsberetningen for det foregående regnskapsåret.Annen informasjon som etter lov eller forskrift skal beskyttes mot uautorisert tilgang eller offentliggjøring, eller som skal beskyttes for å ivareta personvernet eller sikkerheten til en fysisk person eller sikkerheten til en juridisk person, forutsatt at følgende vilkår er oppfylt:Foretaket opplyser at det har benyttet dette unntaket.Foretaket har gjort en ny vurdering av om informasjonen fortsatt kan utelates, dersom opplysningene var utelatt i årsberetningen for det foregående regnskapsåret.
+>
+
+## § 2-4 a
+
+### 2026-12-18 — lov/2026-12-18-79
+
+*Ny § 2-4 a skal lyde:*
+
+> § 2-4 a. Verdikjedeinformasjon
+>
+> (1) Der det er relevant, skal bærekraftsrapporteringen etter § 2-4 inneholde informasjon om foretakets egen virksomhet og verdikjede, inkludert foretakets produkter og tjenester, dets forretningsforbindelser og leverandørkjede.
+>
+> (2) Rapporterende foretak skal etter tredje til syvende ledd forstås om et foretak med plikt til å utarbeide bærekraftsrapportering etter regnskapsloven § 2-3 første eller annet ledd.
+>
+> (3) Skjermet foretak skal etter fjerde til syvende ledd forstås som et foretak sompå balansedagen i gjennomsnitt ikke har hatt over 1 000 årsverk i foregående regnskapsår, oger i verdikjeden til et rapporterende foretak.
+>
+> (4) Et rapporterende foretak kan basere seg på en skriftlig selverklæring fra foretak i dets verdikjeder om at foretaket er et skjermet foretak. Rapporterende foretak må ikke verifisere om foretak i verdikjeden er skjermede foretak.
+>
+> (5) Skjermede foretak har ikke plikt til å gi informasjon utover det som følger av regler i forskrift om standarder for frivillig bærekraftsrapportering fastsatt med hjemmel i § 2-6 nr. 2. Når det inngås avtaler og etableres andre ordninger med formål å oppfylle krav til bærekraftsrapportering etter første ledd og § 2-4, skal rapporterende foretak ikke kreve at skjermede foretak gir informasjon utover det som omfattes av regler som nevnt i første punktum. Avtalevilkår som er i strid med annet punktum, er ikke bindende for det skjermede foretaket, uten at dette skal påvirke hvorvidt avtalens øvrige bestemmelser er bindende.
+>
+> (6) Når et rapporterende foretak, direkte eller indirekte, ber om informasjon fra skjermede foretak med formål om å utarbeide bærekraftsrapportering etter første ledd og § 2-4, og noe eller all informasjon som det bes om er mer omfattende enn det som følger av forskriftsregler nevnt i femte ledd, skal det rapporterende foretak sikre at det skjermede foretaket er informert omhvilken informasjon som er mer omfattende enn det som følger av forskriftsregler nevnt i femte ledd, ogskjermede foretaks rett etter femte ledd til å nekte å gi informasjonen.
+>
+> (7) Rapporterende foretak som rapporterer om verdikjeden uten informasjon fra skjermede foretak som er mer omfattende enn det som følger av forskriftsregler fastsatt med hjemmel i § 2-6 nr. 2, skal anses å ha oppfylt kravet i første ledd om å opplyse om verdikjeden.
+>
+> (8) Departementet kan i forskrift gi regler om selverklæringen nevnt i fjerde ledd.
+>
+
 ## § 2-5
 
 ### 2025-04-10 — lov/2025-04-10-11
@@ -249,6 +382,40 @@ refid: "lov/1998-07-17-56"
 *§ 2-5 første ledd skal lyde:*
 
 > (1) Den konsoliderte bærekraftsrapporteringen i årsberetningen, jf. § 2-3 annet ledd, skal utarbeides i samsvar med bestemmelsene i § 2-4 første til femte ledd. Den konsoliderte bærekraftsrapporteringen skal gi grunnlag for å vurdere morselskapet og alle datterselskapene som en enhet. Den konsoliderte bærekraftsrapporteringen skal være tydelig identifiserbar og gis i en egen del av årsberetningen.
+>
+
+### 2026-12-18 — lov/2026-12-18-79
+
+*§ 2-5 første ledd første punktum skal lyde:*
+
+> Den konsoliderte bærekraftsrapporteringen i årsberetningen, jf. § 2-3 annet ledd, skal utarbeides i samsvar med bestemmelsene i § 2-4 første til femte ledd og § 2-4 a.
+>
+
+### 2026-12-18 — lov/2026-12-18-79
+
+*§ 2-5 fjerde ledd skal lyde:*
+
+> (4) Morselskapet kan unnlate å inkludere informasjon etter første ledd om et datterselskap dersomdatterselskapet inngår i konsernet som følge av fusjon eller oppkjøp i løpet av regnskapsåret, ellerdatterselskapet ikke lenger er en del av konsernet på balansedagen.Morselskapet skal likevel inkludere informasjon om vesentlige hendelser som har påvirket datterselskapet nevnt i første punktum i løpet av regnskapsåret og som har betydning for konsernets påvirkning, risiko og muligheter knyttet til bærekraftsforhold.
+>
+
+## § 2-6
+
+### 2026-12-18 — lov/2026-12-18-79
+
+*§ 2-6 nr. 2 skal lyde:*
+
+> artikkel 29ca om standarder for frivillig bærekraftsrapportering,
+>
+
+## § 2-8
+
+### 2026-12-18 — lov/2026-12-18-79
+
+*§ 2-8 første og annet ledd skal lyde:*
+
+> (1) Datterselskap som inngår i konsern hvor konsernspissen er et morselskap som er etablert utenfor EØS, skal publisere en bærekraftsrapport som dekker det konsernet som datterselskapet inngår i. Plikten gjelder bare hvis datterselskapet hadde salgsinntekter tilsvarende 200 millioner euro i det foregående regnskapsåret og konsernet som datterselskapet inngår i har hatt salgsinntekter på over 450 millioner euro innenfor EØS i hvert av de siste to regnskapsårene. Plikten gjelder likevel ikke om morselskapet er et finansielt holdingselskap der datterselskapene har forretningsmodeller og virksomhet som er uavhengige av hverandre.
+>
+> (2) En norsk filial av et foretak som er etablert utenfor EØS, skal, hvis filialen hadde salgsinntekter tilsvarende 200 millioner euro eller mer i det foregående regnskapsåret, publisere en bærekraftsrapport som dekker konsernet som filialen er en del av. Hvis foretaket som filialen er en del av ikke inngår i et konsern, skal bærekraftsrapporten dekke dette foretaket. Plikten gjelder bare hvis foretaket som filialen er en del avhar en selskapsform som tilsvarer aksjeselskap eller allmennaksjeselskap,enten ikke inngår i et konsern eller inngår i et konsern hvor konsernspissen er et morselskap som er etablert utenfor EØS, oginngår i et konsern som har hatt salgsinntekter på over 450 millioner euro innenfor EØS i hvert av de siste to regnskapsårene, eller selv har hatt slike salgsinntekter.Plikten gjelder likevel ikke hvis foretaket som filialen er en del av har et datterselskap som omfattes av første ledd, eller tilsvarende regler i en annen EØS-stat, eller er et finansielt holdingselskap der datterselskapene har forretningsmodeller og virksomhet som er uavhengige av hverandre. Med filial menes regnskapspliktig etter § 1-2 første ledd nr. 13 som har et fast forretningssted her i riket.
 >
 
 ## § 3-1
@@ -310,6 +477,13 @@ refid: "lov/1998-07-17-56"
 > (3) For konsernregnskap eller selskapsregnskap utarbeidet i samsvar med § 3-9, gjelder ikke bestemmelsene i denne lov § 1-4, § 1-9, § 3-2 første og tredje ledd samt annet ledd annet og tredje punktum, § 3-2a, § 3-4 første og annet ledd, § 3-6, § 3-8, kapittel 4, kapittel 5, kapittel 6, §§ 7-1 til 7-14, § 7-15 fjerde og femte ledd, § 7-16, § 7-17, §§ 7-19 til 7-25, § 7-28, § 7-29, § 7-30b, § 7-33, § 7-34, § 7-35, § 7-36 fjerde til niende ledd og §§ 7-37 til 7-41.
 >
 
+### 2026-12-18 — lov/2026-12-18-79
+
+*§ 3-1 annet ledd skal lyde:*
+
+> (2) Årsregnskapet skal fastsettes senest seks måneder etter regnskapsårets slutt.
+>
+
 ## § 3-2
 
 ### 2004-12-10 — lov/2004-12-10-81
@@ -357,6 +531,22 @@ refid: "lov/1998-07-17-56"
 ### 2025-04-10 — lov/2025-04-10-11
 
 *§ 3-2 annet ledd oppheves.*
+
+### 2026-12-18 — lov/2026-12-18-79
+
+*§ 3-2 første og annet ledd skal lyde:*
+
+> (1) Årsregnskapet skal inneholde resultatregnskap, balanse og noteopplysninger. Foretak som ikke er små foretak skal utarbeide kontantstrømoppstilling. Årsregnskapet kan i tillegg inneholde en oppstilling av endringer i egenkapitalen.
+>
+> (2) For morselskap består årsregnskapet av selskapsregnskap og konsernregnskap. Konsernregnskapet skal omfatte morselskapet og alle datterselskapene. Konsernregnskapet skal vise disse foretakene som en enhet (konsolidering). Transaksjoner mellom konsoliderte foretak skal ikke regnskapsføres i konsernregnskapet.
+>
+
+### 2026-12-18 — lov/2026-12-18-79
+
+*§ 3-2 fjerde ledd skal lyde:*
+
+> (4) Et morselskap kan unnlate å utarbeide konsernregnskap hvis samtlige av selskapets datterselskaper både hver for seg og samlet er av uvesentlig betydning, eller samtlige av foretakets datterselskaper kan utelates fra konsolidering etter § 3-8.
+>
 
 ## § 3-2a
 
@@ -629,6 +819,13 @@ refid: "lov/1998-07-17-56"
 > Årsregnskapet og årsberetningen skal være på norsk. Departementet kan ved forskrift eller enkeltvedtak bestemme at årsregnskapet og/eller årsberetningen kan være på et annet språk.
 >
 
+### 2026-12-18 — lov/2026-12-18-79
+
+*§ 3-4 tredje ledd skal lyde:*
+
+> (3) Årsregnskapet skal være på norsk. Departementet kan ved forskrift eller enkeltvedtak bestemme at årsregnskapet kan være på et annet språk.
+>
+
 ## § 3-5
 
 ### 2010-06-25 — lov/2010-06-25-33
@@ -749,6 +946,13 @@ refid: "lov/1998-07-17-56"
 *§ 3-9 tredje ledd nytt annet punktum skal lyde:*
 
 > Regnskapspliktig som omfattes av forordning (EF) nr. 1606/2002 artikkel 4, men som ikke har konsernregnskapsplikt etter IFRS, skal utarbeide årsregnskap i samsvar med de internasjonale regnskapsstandardene som er vedtatt etter annet ledd, jf. forordningen artikkel 5 bokstav a.
+>
+
+### 2026-12-18 — lov/2026-12-18-79
+
+*§ 3-9 femte ledd skal lyde:*
+
+> (5) Departementet kan gi forskrift om forenklet anvendelse av internasjonale regnskapsstandarder etter forskrifter fastsatt i medhold av annet ledd. I forskriften kan det gjøres unntak fra opplysningskrav i de internasjonale regnskapsstandardene. Forskriften kan i særlige tilfeller tillate avvik fra bestemmelser i de internasjonale regnskapsstandardene om innregning og måling, og om nødvendig fastsette alternativ regnskapsføring. Unntaket i § 3-1 tredje ledd fra kapittel 6 gjelder ikke, med mindre annet følger av forskrift. Forskriften kan fastsette at også andre unntak etter § 3-1 tredje ledd ikke skal gjelde.
 >
 
 ## § 4-1
@@ -1121,6 +1325,13 @@ refid: "lov/1998-07-17-56"
 > Små foretak kan i stedet gi opplysninger som nevnt i §§ 7-35 til 7-46.
 >
 
+### 2026-12-18 — lov/2026-12-18-79
+
+*§ 7-1 første ledd skal lyde:*
+
+> (1) I noter til årsregnskapet skal det gis opplysninger som nevnt i § 7-1 b og i §§ 7-2 til 7-34. Små foretak kan i stedet gi opplysninger som nevnt i §§ 7-35 til 7-46, men må likevel gi opplysninger som nevnt i § 7-1 b.
+>
+
 ## § 7-1 a
 
 ### 2021-04-30 — lov/2021-04-30-26
@@ -1130,6 +1341,17 @@ refid: "lov/1998-07-17-56"
 > § 7-1 a.Rekkefølge
 >
 > Noteopplysninger for poster i balanse og resultatregnskap skal ha samme rekkefølge som postene i oppstillingen for balanse og resultatregnskap.
+>
+
+## § 7-1 b
+
+### 2026-12-18 — lov/2026-12-18-79
+
+*Ny § 7-1 b skal lyde:*
+
+> § 7-1 b. Bruttopresentasjon
+>
+> Det skal opplyses om bruttobeløp for eiendeler og forpliktelser, samt inntekter og kostnader som presenteres netto i resultat- eller balanseoppstilling.
 >
 
 ## § 7-2
@@ -1178,6 +1400,10 @@ refid: "lov/1998-07-17-56"
 >
 > Det skal opplyses om bruttobeløp for eiendeler og forpliktelser, samt inntekter og kostnader som presenteres netto i resultat- eller balanseoppstilling.
 >
+
+### 2026-12-18 — lov/2026-12-18-79
+
+*§ 7-7 a oppheves.*
 
 ## § 7-7 b
 
@@ -1650,6 +1876,15 @@ refid: "lov/1998-07-17-56"
 
 *§ 7-38 annet ledd oppheves.*
 
+### 2026-12-18 — lov/2026-12-18-79
+
+*§ 7-38 skal lyde:*
+
+> § 7-38. Spesifisering av resultatregnskapet
+>
+> Poster i oppstillingsplanen for resultatregnskapet som er slått sammen etter § 6-3 annet ledd, skal spesifiseres. Lønnskostnader skal spesifiseres på lønninger, folketrygdavgift, pensjonskostnader og andre ytelser. § 6-6 annet ledd om sammenligningstall gjelder tilsvarende.
+>
+
 ## § 7-39
 
 ### 2021-04-30 — lov/2021-04-30-26
@@ -1956,6 +2191,13 @@ refid: "lov/1998-07-17-56"
 > Kravet etter første ledd gjelder ikke dersom den regnskapspliktige i selskapsregnskapet har stilt opp resultatregnskapet og balansen i samsvar med bestemmelsene i kapittel 6 og i tilfelle i samsvar med § 7-8 b.
 >
 > Bestemmelsene i § 8-2 første ledd, § 8-3 og § 8-4 gjelder tilsvarende for resultat- og balanseoppstilling som skal utarbeides etter denne paragraf. Regnskapsregisteret kan ikke gjøre innholdet kjent for andre enn kontrollmyndigheter og myndigheter som utarbeider offisiell statistikk.
+>
+
+### 2026-12-18 — lov/2026-12-18-79
+
+*§ 9-2 første ledd skal lyde:*
+
+> (1) Regnskapspliktig som i henhold til § 3-9 tredje eller fjerde ledd utarbeider selskapsregnskap i samsvar med internasjonale regnskapsstandarder fastsatt i medhold av § 3-9 annet ledd, skal utarbeide en egen resultatoppstilling og balanseoppstilling utenfor årsregnskapet i samsvar med kapittel 6 og i tilfelle spesifikasjon av driftskostnadene i samsvar med § 7-8 b. Det samme gjelder regnskapspliktige som utarbeider selskapsregnskap etter forenklet IFRS og som benytter annen resultatoppstilling og balanseoppstilling enn det som følger av kapittel 6 og spesifikasjon av driftskostnadene i samsvar med § 7-8 b.
 >
 
 ## § 9-3
@@ -2640,6 +2882,48 @@ refid: "lov/1998-07-17-56"
 > lovendringene om utlegg som i saker om utlegg kommer gradvis til anvendelse, og
 >
 > innkrevingsloven § 21 som trer i kraft 1. januar 2027.
+>
+
+### 2026-12-18 — lov/2026-12-18-79
+
+*Fjerde ledd oppheves.*
+
+### 2026-12-18 — lov/2026-12-18-79
+
+*Nåværende sjette til åttende ledd oppheves.*
+
+### 2026-12-18 — lov/2026-12-18-79
+
+*Nåværende niende til tolvte ledd blir sjette til niende ledd, og syvende ledd skal lyde:*
+
+> (7) Regnskapspliktige som utarbeider bærekraftsrapportering i samsvar med første til sjette ledd og § 2-4 a, skal anses å ha oppfylt opplysningskravene i § 2-2 tredje ledd om å innta finansielle og ikke-finansielle sentrale resultatindikatorer i årsberetningen, § 2-2 tiende ledd om arbeidsmiljøet og § 2-2 ellevte ledd om påvirkning på miljøforhold.
+>
+
+### 2026-12-18 — lov/2026-12-18-79
+
+*Nåværende fjerde til sjette ledd blir femte til nytt syvende ledd, og sjette ledd skal lyde:*
+
+> (6) Morselskap som utarbeider bærekraftsrapportering i samsvar med første til femte ledd, skal anses å ha oppfylt opplysningskravene i § 2-2 tredje ledd om å innta finansielle og ikke-finansielle sentrale resultatindikatorer i årsberetningen, tiende ledd om arbeidsmiljøet og ellevte ledd om påvirkning på miljøforhold.
+>
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*I lov 17. juli 1998 nr. 56 om årsregnskap m.v. skal ny § 8-2 a lyde:*
+
+> § 8-2 a. Tilgjengeliggjøring gjennom European Single Access Point (ESAP)
+>
+> (1) Foretak som er omfattet av § 2-3 første og annet ledd eller § 2-8 første og annet ledd, skal sende dokumenter som nevnt i § 8-2 første til fjerde ledd til Regnskapsregisteret eller til en offisielt utpekt lagringsmekanisme i et datauttrekkbart eller maskinlesbart format. Regnskapsregisteret eller den offisielt utpekte lagringsmekanismen skal sørge for tilgjengeliggjøring gjennom European Single Access Point (ESAP) i samsvar med ESAP-forordningen som inntatt i lov om EØS-finanstilsyn § 3 a første ledd.
+>
+> (2) Informasjonen som sendes etter første ledd første punktum, skal inneholde følgende metadata i samsvar med forskrift gitt etter lov om EØS-finanstilsyn § 3 a annet ledd:foretakets navn og LEI (Legal Entity Identifier) og, dersom foretaket er omfattet av § 2-5 tredje ledd, navnet på morselskapet som rapporterer på konsolidert nivå og, der det er tilgjengelig, morselskapets LEIforetakets størrelseskategoriforetakets sektorkategoriinformasjonskategorien indikasjon på om informasjonen inneholder personopplysninger.
+>
+> (3) Departementet kan i forskrift gi nærmere bestemmelser om hvilke andre metadata innsendingen skal omfatte, datastruktur og plikt til å bruke maskinlesbart format og elektronisk segl.
+>
+
+### 2027-01-01 — forskrift/2026-12-18-2979
+
+*Loven trer i kraft 1. januar 2027.*
+
+> Loven trer i kraft 1. januar 2027.
 >
 
 ## § 1

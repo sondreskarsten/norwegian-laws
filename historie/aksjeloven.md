@@ -3354,11 +3354,25 @@ refid: "lov/1997-06-13-44"
 > Endringsloven del XII (åpenhetsloven).
 >
 
+### 2026-12-18 — lov/2026-12-18-79
+
+*I lov 13. juni 1997 nr. 44 om aksjeselskaper skal § 7-5 a første ledd første punktum lyde:*
+
+> Styret i selskaper som ikke er små foretak etter regnskapsloven, skal hvert år ha et møte med revisor uten at daglig leder eller andre fra den daglige ledelsen er til stede.
+>
+
 ### 2027-01-01 — forskrift/2026-11-13-2341
 
 *Ikraftsetting av lov 19. juni 2026 nr. 48 om endringer i konkursloven mv. (rekonstruksjonsforhandling). Loven trer i kraft 1. januar 2027.*
 
 > Ikraftsetting av lov 19. juni 2026 nr. 48 om endringer i konkursloven mv. (rekonstruksjonsforhandling). Loven trer i kraft 1. januar 2027.
+>
+
+### 2027-01-01 — forskrift/2026-12-18-2979
+
+*Loven trer i kraft 1. januar 2027.*
+
+> Loven trer i kraft 1. januar 2027.
 >
 
 ## § 1

@@ -105,3 +105,10 @@ refid: "lov/2014-06-20-30"
 
 > Finanstilsynet kan ilegge foretaket overtredelsesgebyr dersom foretaket eller noen som har handlet på vegne av foretaket, forsettlig eller uaktsomt har overtrådt kredittvurderingsbyråforordningen artikkel 4 nr. 1 som gjennomført i § 1 eller forskrifter gitt til utfylling av disse bestemmelsene.
 >
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*I lov 20. juni 2014 nr. 30 om kredittvurderingsbyråer skal § 1 lyde:*
+
+> Forordning (EF) nr. 1060/2009 om kredittvurderingsbyråer (kredittvurderingsbyråforordningen), som inntatt i EØS-avtalen vedlegg IX nr. 31eb, gjelder som lov. Forordningen gjelder med tilpasningene som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger avforordning (EU) nr. 513/2011direktiv 2011/61/EUforordning (EU) nr. 462/2013forordning (EU) 2023/2869
+>
