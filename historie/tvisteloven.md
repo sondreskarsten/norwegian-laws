@@ -1582,11 +1582,25 @@ refid: "lov/2005-06-17-90"
 > saker om patenter, kretsmønstre til integrerte kretser, planteforedlerretter, varemerker, design og opphavsrett og nærstående rettigheter, herunder kollektiv forvaltning av opphavsrett mv.,
 >
 
+### 2026-12-21 — lov/2026-12-21-94
+
+*I lov 17. juni 2005 nr. 90 om mekling og rettergang i sivile tvister skal § 22-5 første ledd første punktum lyde:*
+
+> Retten kan ikke ta imot bevis fra prester og andre med taushetsplikt etter trossamfunnsloven § 20 a første eller tredje ledd, advokater, forsvarere i straffesaker, patentrådgivere oppført på listen nevnt i artikkel 134 nr. 1 i konvensjonen om meddelelse av europeiske patenter 5. oktober 1973, meklere i ekteskapssaker, leger, psykologer, apotekere, jordmødre eller sykepleiere om noe som er betrodd dem i deres stilling.
+>
+
 ### 2027-01-01 — forskrift/2026-12-18-2989
 
 *Delt ikraftsetting av endringsloven. Endringsloven del II (tvisteloven) og IV (lov om behandling av personopplysninger i Norges idrettsforbund mv.) trer i kraft 1. januar 2027.*
 
 > Delt ikraftsetting av endringsloven. Endringsloven del II (tvisteloven) og IV (lov om behandling av personopplysninger i Norges idrettsforbund mv.) trer i kraft 1. januar 2027.
+>
+
+### 2028-01-01 — forskrift/2026-12-21-3019
+
+*Loven trer i kraft 1. januar 2028.*
+
+> Loven trer i kraft 1. januar 2028.
 >
 
 ## § 12

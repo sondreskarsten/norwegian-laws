@@ -266,6 +266,15 @@ refid: "lov/2016-06-17-73"
 
 *§ 5a oppheves.*
 
+## § 5j
+
+### 2026-12-21 — lov/2026-12-21-108
+
+*§ 5j første ledd første punktum skal lyde:*
+
+> Arbeidstilsynet fører innenfor sitt myndighetsområde tilsyn med at pliktene etter §§ 5e, 5f, 5i og 5p overholdes.
+>
+
 ## § 6
 
 ### 2017-04-21 — lov/2017-04-21-18

@@ -52,6 +52,20 @@ refid: "lov/2020-05-07-37"
 > Loven trer i kraft 1. juli 2026.
 >
 
+### 2026-12-21 — lov/2026-12-21-106
+
+*I lov 7. mai 2020 nr. 37 om medisinsk utstyr skal § 1 første ledd lyde:*
+
+> Forordning (EU) 2017/745 om medisinsk utstyr, som inntatt i EØS-avtalen vedlegg II, kapittel XXX nr. 11, gjelder som lov. Forordningen gjelder med tilpasninger som følger av vedlegg II, protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger avforordning (EU) 2020/561forordning (EU) 2023/502forordning (EU) 2023/607forordning (EU) 2023/2197, som endret vedforordning (EU) 2025/788forordning (EU) 2024/568forordning (EU) 2024/1860forordning (EU) 2025/1920
+>
+
+### 2027-01-01 — forskrift/2026-12-21-3078
+
+*Loven trer i kraft 1. januar 2027.*
+
+> Loven trer i kraft 1. januar 2027.
+>
+
 ## § 1
 
 ### 2026-06-19 — lov/2026-06-19-44

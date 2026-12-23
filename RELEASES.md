@@ -6,6 +6,65 @@ No entries exist between 28 July and 2 November 2026: the summary step depended 
 
 <!-- ENTRIES -->
 
+## 2026-12-23
+
+*Oppsummering av endringene, generert fra publiseringens diff*
+
+34 nye dokumenter og 31 endrede dokumenter i denne publiseringen.
+
+Nye dokumenter:
+- forskrift/2026-12-14-2965: Forskrift om bærekrafts- og utslippsreduksjonskriterier for fornybare brensler (forskrift om bærekrafts- og utslippsreduksjonskriterier) (Klima- og miljødepartementet)
+- forskrift/2026-12-14-2966: Forskrift om omsetningskrav for biobrensler og andre krav om oppfyllelse av bærekrafts- og utslippsreduksjonskriteriene (forskrift om omsetnings- og bærekraftskrav) (Klima- og miljødepartementet)
+- forskrift/2026-12-15-2967: Mellombels forskrift om sensurfristar ved Norges Handelshøyskole (NHH) (Kunnskapsdepartementet)
+- forskrift/2026-12-17-2969: Forskrift om endring i CBAM-forskriften (tollbehandling, beregning av CBAM-forpliktelsen og verifikasjon mv.) (Klima- og miljødepartementet)
+- forskrift/2026-12-17-2970: Forskrift om endring av satser (Arbeids- og inkluderingsdepartementet)
+- forskrift/2026-12-17-2971: Forskrift om regulering av fisket med fartøy som fører russisk flagg i Norges økonomiske sone og fiskerisonen ved Jan Mayen i 2027 (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-17-2972: Forskrift om endring i forskrift om standarder og nasjonale e-helseløsninger (Helse- og omsorgsdepartementet)
+- forskrift/2026-12-17-2973: Forskrift om endring i forskrift om omsetningsavgift på jordbruksvarer, og om overproduksjonsavgift på mjølk (Landbruks- og matdepartementet)
+- forskrift/2026-12-17-2974: Forskrift om endring i forskrift om tilskudd til audiovisuell produksjon (Kultur- og likestillingsdepartementet)
+- forskrift/2026-12-17-2976: Forskrift om forsinkelsesrente og kompensasjon for inndrivelseskostnader (Finansdepartementet)
+- forskrift/2026-12-17-2994: Forskrift om endring i forskrift om gebyr på tjenester utført på Statens vegvesen på trafikant- og kjøretøyområdet (Samferdselsdepartementet)
+- forskrift/2026-12-17-2995: Forskrift om opptak, studier, vurdering og eksamen ved Goxtad Akademiet AS (Kunnskapsdepartementet)
+- forskrift/2026-12-17-2996: Forskrift om regulering av fisket etter snabeluer (S. mentella) nord for 62° N i 2027 (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-18-2978: Forskrift om endring i forskrift 20. september 2013 nr. 1097 om behandling av opplysninger i politiet og påtalemyndigheten (Justis- og beredskapsdepartementet)
+- forskrift/2026-12-18-2981: Forskrift om deling av taushetsbelagte opplysninger og behandling av personopplysninger i arbeidet mot økonomisk kriminalitet (ø-kriminformasjonsforskriften) (Justis- og beredskapsdepartementet)
+- forskrift/2026-12-18-2982: Forskrift om besøksbidrag for Longyearbyen (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-18-2992: Forskrift om endring i forskrift 1. mars 2002 nr. 213 om ansattes rett til representasjon i AS Vinmonopolets styre og bedriftsforsamling (Helse- og omsorgsdepartementet)
+- forskrift/2026-12-18-2997: Forskrift om endring i forskrift til lov om statlig garantiordning for lån til små og mellomstore bedrifter (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-18-2999: Forskrift om endring i forskrift 20. september 2013 nr. 1097 om behandling av opplysninger i politiet og påtalemyndigheten (Justis- og beredskapsdepartementet)
+- lov/2026-12-21-100: Lov om endringer i skatteforvaltningsloven (Finansdepartementet)
+- lov/2026-12-21-101: Lov om endringer i lov om oppheving av lov om avgift på utslipp av CO2 i petroleumsvirksomhet på kontinentalsokkelen (Finansdepartementet)
+- lov/2026-12-21-102: Lov om endringer i suppleringsskatteloven (Finansdepartementet)
+- lov/2026-12-21-104: Lov om endringer i særavgiftsloven (Finansdepartementet)
+- lov/2026-12-21-105: Lov om rettidig tilgjengelighet og forsyning av forsvarsprodukter (forsvarsforsyningsloven) (Forsvarsdepartementet)
+- lov/2026-12-21-106: Lov om endringar i lov om medisinsk utstyr (gjennomføring av forordning (EU) 2024/568 om gebyrer og avgifter som skal betales til Det europeiske legemiddelbyrå (EMA)) (Helse- og omsorgsdepartementet)
+- lov/2026-12-21-107: Lov om endringer i rettsgebyrloven (nedjustering av gebyret for behandling av begjæringer om tvangssalg etter tvangsfullbyrdelsesloven) (Justis- og beredskapsdepartementet)
+- lov/2026-12-21-108: Lov om endringer i lov om god handelsskikk i dagligvarekjeden mv. (presiseringer i god handelsskikk-standarden mv.) (Nærings- og fiskeridepartementet)
+- lov/2026-12-21-92: Lov om lønnsnemndbehandling av arbeidstvisten mellom Fagforbundet/LO og NHO Geneo / NHO i forbindelse med tariffrevisjonen 2026 av Overenskomst 453 – Blindeforbundet, barnevern, asylmottak, kino, m.fl. (Arbeids- og inkluderingsdepartementet)
+- lov/2026-12-21-93: Lov om endringar i folketrygdloven og enkelte andre lover (oppfølging av tiltak i forslaget til statsbudsjett for 2027 m.m.) (Arbeids- og inkluderingsdepartementet)
+- lov/2026-12-21-94: Lov om endringer i trossamfunnsloven mv. (taushetsplikt) (Barne- og familiedepartementet)
+- lov/2026-12-21-95: Lov om endringer i skatteloven (Finansdepartementet)
+- lov/2026-12-21-96: Lov om endringer i merverdiavgiftskompensasjonsloven (Finansdepartementet)
+- lov/2026-12-21-98: Lov om endringer i skattebetalingsloven (Finansdepartementet)
+- lov/2026-12-21-99: Lov om endringer i merverdiavgiftsloven (Finansdepartementet)
+
+Endrede dokumenter etter endringskilde:
+- lov/2026-12-21-98 endrer 1 dokument: lov/2005-06-17-67 Skattebetalingsloven – sktbl
+- lov/2026-12-21-97 endrer 1 dokument: lov/2005-06-17-64 Barnehageloven – bhl
+- lov/2026-12-21-95 endrer 1 dokument: lov/1999-03-26-14 Skatteloven – sktl
+- lov/2026-12-21-93 endrer 3 dokumenter: lov/1997-02-28-19 Folketrygdloven – ftrl; lov/2010-02-12-4 Lov om pensjon for oppdragstaker i barnevernet; lov/2010-06-25-28 Lov om AFP for medlemmer av Statens pensjonskasse
+- lov/2026-12-21-108 endrer 1 dokument: lov/2016-06-17-73 Anskaffelsesloven
+- lov/2026-12-21-103 endrer 1 dokument: lov/2025-04-25-12 Innkrevingsloven
+- lov/2026-12-21-102 endrer 1 dokument: lov/2024-01-12-1 Suppleringsskatteloven
+- lov/2026-12-21-100 endrer 1 dokument: lov/2016-05-27-14 Skatteforvaltningsloven – sktfvl
+- forskrift/2026-12-18-2998 endrer 1 dokument: forskrift/2026-06-25-1341 Forskrift om ikrafttredelse og overgangsregler til lov 7. mai 2026 nr. 16 om endringer i foretakspensjonsloven og forsikringsvirksomhetsloven (forvaltning av garanterte pensjonsprodukter)
+- forskrift/2026-12-17-2993 endrer 1 dokument: forskrift/2026-12-01-2595 Endr. i innkrevingsforskriften
+- forskrift/2026-12-17-2975 endrer 1 dokument: forskrift/2004-12-23-1851 Klimakvoteforskriften
+- forskrift/2026-12-16-2884 endrer 1 dokument: forskrift/2022-06-28-1233 Bilforskriften
+- forskrift/2026-12-15-2968 endrer 1 dokument: forskrift/2026-11-02-2222 Forskrift om minimumskrav til nullutslippsløsninger, biogass og biodrivstoff ved offentlige anskaffelser av bygge- og anleggskontrakter
+- forskrift/2026-10-29-2964 endrer 2 dokumenter: forskrift/2018-11-27-1907 Forskrift om opptak til Universitetet i Bergen; forskrift/2023-06-15-1359 UiBs studieforskrift
+- (endringskilde ikke oppgitt) endrer 14 dokumenter: forskrift/2022-06-17-1045 A-kriminformasjonsforskriften; forskrift/2025-12-01-2991 Forskrift om opptak, disiplinære sanksjoner, klagebestemmelser og eksamen ved fagskolen Gokstad Akademiet AS; forskrift/2026-06-25-1372 Forskrift om forsinkelsesrente og kompensasjon for inndrivelseskostnader; forskrift/2026-11-27-2556 CBAM-forskriften; lov/2023-12-20-96 Endringslov til lov om avgift på utslipp av CO2; lov/2024-06-21-40 PRIIPs-loven; … og 8 til
+
 ## 2026-12-20
 
 *Oppsummering av endringene, generert fra publiseringens diff*

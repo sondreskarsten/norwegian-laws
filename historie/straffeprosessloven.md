@@ -1572,6 +1572,13 @@ refid: "lov/1981-05-22-25"
 > Fullbyrding av dom besluttes av den myndigheten som har fremmet kravet.
 >
 
+### 2026-12-21 — lov/2026-12-21-94
+
+*I lov 22. mai 1981 nr. 25 om rettergangsmåten i straffesaker skal § 119 første ledd lyde:*
+
+> Uten samtykke av den som har krav på hemmelighold, må retten ikke ta imot forklaring av prester og andre med taushetsplikt etter trossamfunnsloven § 20 a første eller tredje ledd, advokater, forsvarere i straffesaker, patentrådgivere oppført på listen nevnt i artikkel 134 nr. 1 i konvensjonen om meddelelse av europeiske patenter 5. oktober 1973, meklere i ekteskapssaker, leger, psykologer, apotekere, jordmødre eller sykepleiere om noe som er betrodd dem i deres stilling.
+>
+
 ### 2027-01-01 — forskrift/2026-12-18-2983
 
 *Loven trer i kraft 1. januar 2027.*
@@ -1590,6 +1597,20 @@ refid: "lov/1981-05-22-25"
 > Endringsloven del II (politiloven) § 17 f
 >
 > Endringsloven del IV (politiregisterloven) §§ 3, 40, 65a og 69
+>
+
+### 2027-01-01 — forskrift/2026-12-18-3077
+
+*Ikraftsetting av lov 23. juni 2026 nr. 73 om endringer i straffeprosessloven. Loven trer i kraft 1. januar 2027.*
+
+> Ikraftsetting av lov 23. juni 2026 nr. 73 om endringer i straffeprosessloven. Loven trer i kraft 1. januar 2027.
+>
+
+### 2028-01-01 — forskrift/2026-12-21-3019
+
+*Loven trer i kraft 1. januar 2028.*
+
+> Loven trer i kraft 1. januar 2028.
 >
 
 ## § 1

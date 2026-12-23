@@ -290,6 +290,13 @@ refid: "lov/2016-05-27-14"
 > (1) Før enkeltvedtak treffes, skal den vedtaket retter seg mot varsles med en passende frist for å uttale seg om saken. Den som har klagerett etter § 13-2, skal varsles om vedtak som nevnt i denne bestemmelsen. Fristen for å uttale seg er seks måneder i saker om Safe Harbour-regler gitt i medhold av suppleringsskatteloven § 5-7.
 >
 
+### 2026-12-21 — lov/2026-12-21-100
+
+*§ 5-6 første ledd tredje punktum skal lyde:*
+
+> Fristen for å uttale seg er seks måneder i saker om Safe Harbour-regler gitt i medhold av suppleringsskatteloven kapittel 8.
+>
+
 ## § 5-11
 
 ### 2018-12-20 — lov/2018-12-20-110
@@ -821,6 +828,17 @@ refid: "lov/2016-05-27-14"
 > Grunnlaget for kompensasjonskravet skal kontrolleres og attesteres av statsautorisert revisor eller kommunerevisor.
 >
 
+### 2026-12-21 — lov/2026-12-21-100
+
+*§ 8-7 skal lyde:*
+
+> § 8-7. Skattemelding for merverdiavgiftskompensasjon
+>
+> (1) Den som krever å få kompensert merverdiavgift etter merverdiavgiftskompensasjonsloven, skal levere skattemelding med opplysninger som har betydning for fastsetting av merverdiavgiftskompensasjon.
+>
+> (2) Grunnlaget for kompensasjonskravet skal kontrolleres og attesteres av statsautorisert revisor eller kommunerevisor. Dette gjelder også når krav om merverdiavgiftskompensasjon blir fremmet som endringsmelding etter § 9-4 eller som anmodning om endring etter kapittel 12.
+>
+
 ## § 8-8
 
 ### 2018-06-22 — lov/2018-06-22-71
@@ -1122,6 +1140,20 @@ refid: "lov/2016-05-27-14"
 > (1) Skattepliktige kan endre opplysninger i tidligere leverte skattemeldinger for formues- og inntektsskatt, svalbardskatt, merverdiavgift, arbeidsgiveravgift, finansskatt på lønn og særavgifter ved levering av endringsmelding. Trekkpliktige etter skattebetalingsloven § 5-4 (kildeskatteordning), skattebetalingsloven § 5-4b, Svalbardskatteloven § 3-1, Jan Mayen-skatteloven og artistskatteloven kan på samme måte endre opplysninger i levert melding om trekk. Dette gjelder likevel ikke grunnlag som er fastsatt av skattemyndighetene, eller på områder hvor myndighetene har varslet om at fastsettingen er under kontroll. Skattepliktige etter skatteloven § 20-3 kan ikke endre opplysninger i tidligere leverte skattemeldinger etter første punktum. Første punktum gjelder ikke for krav om inntreden eller uttreden av rederiskatteordningen, jf. skatteloven §§ 8-10 til 8-20.
 >
 
+### 2026-12-21 — lov/2026-12-21-100
+
+*§ 9-4 første ledd første punktum skal lyde:*
+
+> Skattepliktige kan endre opplysninger i tidligere leverte skattemeldinger for formues- og inntektsskatt, svalbardskatt, petroleumsskatt, merverdiavgift, arbeidsgiveravgift, finansskatt på lønn, særavgifter og merverdiavgiftskompensasjon ved levering av endringsmelding.
+>
+
+### 2026-12-21 — lov/2026-12-21-100
+
+*§ 9-4 andre ledd skal lyde:*
+
+> (2) Endringsmelding som nevnt i første ledd må være kommet fram til skattemyndighetene senest tre år etter leveringsfristen for skattemelding og melding om trekk. For merverdiavgiftskompensasjon må endringsmelding være kommet fram senest tre år etter utløpet av skattleggingsperioden.
+>
+
 ## § 9-5
 
 ### 2019-12-20 — lov/2019-12-20-101
@@ -1348,6 +1380,17 @@ refid: "lov/2016-05-27-14"
 *§ 12-6 første ledd nytt siste punktum skal lyde:*
 
 > Når det ikke er fastsatt skatt etter skatteloven § 10-70 første ledd, er fristen for å ta opp saken til endring 15 år etter utgangen av skattleggingsperioden.
+>
+
+### 2026-12-21 — lov/2026-12-21-100
+
+*§ 12-6 første ledd tredje punktum oppheves. Fjerde, femte og sjette punktum blir tredje, fjerde og femte punktum.*
+
+### 2026-12-21 — lov/2026-12-21-100
+
+*§ 12-6 første ledd femte punktum skal lyde:*
+
+> Fristen for å bestride bruk av Safe Harbour-regler gitt i medhold av suppleringsskatteloven kapittel 8 er likevel tre år etter at melding for suppleringsskatt er mottatt.
 >
 
 ## § 12-8

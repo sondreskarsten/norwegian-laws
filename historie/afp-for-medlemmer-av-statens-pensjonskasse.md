@@ -304,6 +304,13 @@ refid: "lov/2010-06-25-28"
 > En arbeidstaker som fratrer sin stilling etter fylte 62 år, har rett til avtalefestet pensjon når dette er bestemt i tariffavtale hvor staten er part, eller i tariffavtale godkjent av departementet, og arbeidstakeren
 >
 
+### 2026-12-21 — lov/2026-12-21-93
+
+*§ 2 første ledd innleiinga skal lyde:*
+
+> En arbeidstaker som fratrer sin stilling etter fylte 62 år, har rett til avtalefestet pensjon når dette er bestemt i tariffavtale hvor staten er part, eller i avtale med Statens pensjonskasse om tilsvarende avtalefestet pensjon, og arbeidstakeren
+>
+
 ## § 3
 
 ### 2014-06-20 — lov/2014-06-20-24
@@ -349,6 +356,13 @@ refid: "lov/2010-06-25-28"
 
 *§ 3 første ledd bokstav b fjerde punktum blir oppheva.*
 
+### 2026-12-21 — lov/2026-12-21-93
+
+*§ 3 første ledd første punktum skal lyde:*
+
+> Pensjonen beregnes i samsvar med tariffavtale hvor staten er part.
+>
+
 ## § 4
 
 ### 2022-12-20 — lov/2022-12-20-100
@@ -372,6 +386,13 @@ refid: "lov/2010-06-25-28"
 *§ 4 første ledd femte punktum skal lyde:*
 
 > Ved første reguleringstidspunkt etter pensjonsuttak i månedene juni til april reguleres pensjonen, unntatt AFP-tillegg, med en faktor som består av lønnsvekst og av gjennomsnittlig lønns- og prisvekst, vektet ut fra når i denne perioden pensjonen ble tatt ut.
+>
+
+### 2026-12-21 — lov/2026-12-21-93
+
+*§ 4 første ledd første punktum skal lyde:*
+
+> Pensjonen reguleres i samsvar med tariffavtale hvor staten er part.
 >
 
 ## § 5
@@ -415,6 +436,13 @@ refid: "lov/2010-06-25-28"
 *§ 7 andre ledd skal lyde:*
 
 > En arbeidstaker som er født i perioden 1963 til og med 1965, og som er tilknyttet en virksomhet med avtalefestet pensjon som det ytes statstilskott til etter AFP-tilskottsloven, har rett til avtalefestet pensjon etter kapittelet her dersom vilkårene for privat AFP ikke er oppfylt, og arbeidstakeren har vært tilknyttet ordningen etter AFP-tilskottsloven de siste tre årene før uttakstidspunktet og for øvrig oppfyller vilkårene etter kapittelet her. Vilkåret om tilknytning til ordningen etter AFP-tilskottsloven i de siste tre årene før uttakstidspunktet gjelder ikke dersom arbeidstakeren i den aktuelle perioden er ansatt i en stilling som blir virksomhetsoverdratt fra offentlig til privat sektor, jf. arbeidsmiljøloven kapittel 16.
+>
+
+### 2026-12-21 — lov/2026-12-21-93
+
+*§ 7 første ledd første punktum skal lyde:*
+
+> Kapittelet gjelder avtalefestet pensjon til arbeidstakere i stilling som gir rett til medlemskap i Statens pensjonskasse, når dette er bestemt i tariffavtale hvor staten er part, eller i avtale med Statens pensjonskasse om tilsvarende avtalefestet pensjon.
 >
 
 ## § 8

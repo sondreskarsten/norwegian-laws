@@ -773,6 +773,15 @@ refid: "lov/2005-05-20-28"
 > Loven trer i kraft 1. juli 2026.
 >
 
+### 2026-12-21 — lov/2026-12-21-94
+
+*I lov 20. mai 2005 nr. 28 om straff skal § 211 lyde:*
+
+> § 211. Brudd på taushetsplikt for enkelte yrkesgrupper
+>
+> Med bot eller fengsel inntil 1 år straffes forsvarere i straffesaker, meklingsmenn i ekteskapssaker, og disses hjelpere, som uberettiget røper eller unnlater å hindre at andre får adgang eller kjennskap til hemmeligheter som er betrodd dem eller deres foresatte i anledning av stillingen eller oppdraget.
+>
+
 ### 2027-01-01 — forskrift/2026-11-13-2341
 
 *Ikraftsetting av lov 19. juni 2026 nr. 48 om endringer i konkursloven mv. (rekonstruksjonsforhandling). Loven trer i kraft 1. januar 2027.*
@@ -792,6 +801,13 @@ refid: "lov/2005-05-20-28"
 *Loven trer i kraft 1. januar 2027.*
 
 > Loven trer i kraft 1. januar 2027.
+>
+
+### 2028-01-01 — forskrift/2026-12-21-3019
+
+*Loven trer i kraft 1. januar 2028.*
+
+> Loven trer i kraft 1. januar 2028.
 >
 
 ## § 10

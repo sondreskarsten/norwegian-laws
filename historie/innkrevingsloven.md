@@ -58,6 +58,13 @@ refid: "lov/2025-04-25-12"
 > Avgjørelse om gebyr har tvangskraft.
 >
 
+### 2026-12-21 — lov/2026-12-21-103
+
+*§ 23 tredje ledd første punktum skal lyde:*
+
+> Tvangsfullbyrdelsesloven §§ 1-5 til 1-10, kapittel 4, § 5-9, § 5-10, § 5-15, § 7-9 fjerde til sjette ledd, §§ 7-11 til 7-19, § 7-23, § 7-25, § 7-26 første og andre ledd, § 7-27 første punktum og § 7-28 gjelder ved Innkrevingsmyndighetens behandling av saker om utlegg.
+>
+
 ## § 26
 
 ### 2025-12-22 — lov/2025-12-22-124

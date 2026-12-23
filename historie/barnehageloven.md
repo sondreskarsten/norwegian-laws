@@ -645,6 +645,10 @@ refid: "lov/2005-06-17-64"
 > Loven trer i kraft 1. juli 2026.
 >
 
+### 2026-12-21 — lov/2026-12-21-97
+
+*Nåværende tredje ledd blir nytt fjerde ledd.*
+
 ## § 1
 
 ### 2008-12-19 — lov/2008-12-19-119
@@ -1410,6 +1414,13 @@ refid: "lov/2005-06-17-64"
 > Klager på enkeltvedtak om godkjenning av yrkeskvalifikasjoner fra utlandet kan behandles av klagenemnd etter reglene i § 24 fjerde ledd.
 >
 
+### 2026-12-21 — lov/2026-12-21-97
+
+*§ 25 tredje ledd skal lyde:*
+
+> Kommunen kan gi forskrift om pedagogisk bemanning og annen relevant kompetanse utover det departementet har fastsatt i forskrift etter andre ledd.
+>
+
 ## § 26
 
 ### 2025-06-20 — lov/2025-06-20-100
@@ -1916,6 +1927,13 @@ refid: "lov/2005-06-17-64"
 *§ 7 a tredje ledd skal lyde:*
 
 > Første ledd gjelder ikke for åpne barnehager og ikke for barnehageeiere som alene, sammen med nærstående eller selskap i samme konsern eierordinære barnehager med til sammen færre enn tretti barn, ellerfamiliebarnehager med til sammen inntil ti barn.
+>
+
+### 2026-12-21 — lov/2026-12-21-97
+
+*§ 7 a tredje ledd skal lyde:*
+
+> Første ledd gjelder ikke for åpne barnehager og ikke for eiere som alene, sammen med nærstående eller selskap i samme konsern eierordinære barnehager med til sammen færre enn tretti barn, ellerfamiliebarnehager med til sammen inntil ti barn
 >
 
 ## § 7 b

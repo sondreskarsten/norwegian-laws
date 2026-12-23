@@ -1373,6 +1373,13 @@ refid: "lov/2005-06-17-67"
 > (1) Når årsregnskapet til en arbeidsgiver som har plikt til å foreta forskuddstrekk, skattetrekk etter § 5-4 første ledd (kildeskatteordning) eller utleggstrekk, er fastsatt i strid med bestemmelser i eller i medhold av regnskapsloven eller bokføringsloven eller god regnskapsskikk eller bokføringsskikk, kan skattekontoret pålegge at ett eller flere årsregnskap revideres av en statsautorisert revisor i samsvar med bestemmelsene i revisorloven for følgende selskap:aksjeselskap der det er truffet beslutning i medhold av fullmakt etter aksjeloven § 7-6,selskap som nevnt i regnskapsloven § 1-2 første ledd nr. 13 som er organisert etter en utenlandsk selskapsform som i det vesentligste tilsvarer definisjonen av aksjeselskap i aksjeloven § 1-1 annet ledd, og som ikke har revisjonsplikt etter revisorloven § 2-1.
 >
 
+### 2026-12-21 — lov/2026-12-21-98
+
+*§ 5-13b første ledd skal lyde:*
+
+> (1) Når årsregnskapet til en arbeidsgiver som har plikt til å foreta forskuddstrekk, skattetrekk etter § 5-4 første ledd (kildeskatteordning) eller utleggstrekk etter innkrevingsloven eller tvangsfullbyrdelsesloven, er fastsatt i strid med bestemmelser i eller i medhold av regnskapsloven eller bokføringsloven eller god regnskapsskikk eller bokføringsskikk, kan skattekontoret pålegge at ett eller flere årsregnskap revideres av en statsautorisert revisor i samsvar med bestemmelsene i revisorloven for følgende selskap:aksjeselskap der det er truffet beslutning i medhold av fullmakt etter aksjeloven § 7-6,selskap som nevnt i regnskapsloven § 1-2 første ledd nr. 13 som er organisert etter en utenlandsk selskapsform som i det vesentligste tilsvarer definisjonen av aksjeselskap i aksjeloven § 1-1 annet ledd, og som ikke har revisjonsplikt etter revisorloven § 2-1.
+>
+
 ## § 5-13c
 
 ### 2015-01-01 — lov/2014-12-19-82
@@ -2217,6 +2224,15 @@ refid: "lov/2005-06-17-67"
 > For betaling av lønnstrekk av inntekt på Svalbard gjelder § 10-10 tilsvarende.
 >
 
+### 2026-12-21 — lov/2026-12-21-98
+
+*§ 10-11 skal lyde:*
+
+> § 10-11. Lønnstrekk til Svalbard
+>
+> For betaling av lønnstrekk av inntekt på Svalbard gjelder § 10-10 første og tredje ledd tilsvarende.
+>
+
 ## § 10-12
 
 ### 2017-06-21 — lov/2017-06-21-81
@@ -2719,6 +2735,20 @@ refid: "lov/2005-06-17-67"
 > (4) Treffes det vedtak om å nekte bruk av Safe Harbour-regler gitt i medhold av suppleringsskatteloven § 5-7, skal suppleringsskatt og renter etter § 11-2 betales senest tre uker etter at endret skattemelding for suppleringsskatt er levert.
 >
 
+### 2026-12-21 — lov/2026-12-21-98
+
+*§ 10-53 tredje ledd skal lyde:*
+
+> (3) Treffes det vedtak som innebærer tilbakebetaling av kompensasjon for merverdiavgift, skal beløpet betales tilbake senest tre uker etter at melding om vedtaket er sendt. Ved tilbakebetaling av kompensasjon som følge av endring etter reglene i skatteforvaltningsloven § 9-4, skal beløpet betales tilbake senest tre uker etter at melding om endring er kommet fram til skatte- og avgiftsmyndighetene.
+>
+
+### 2026-12-21 — lov/2026-12-21-98
+
+*§ 10-53 fjerde ledd skal lyde:*
+
+> (4) Treffes det vedtak om å nekte bruk av Safe Harbour-regler gitt i medhold av suppleringsskatteloven kapittel 8, skal suppleringsskatt og renter etter § 11-2 betales senest tre uker etter at endret skattemelding for suppleringsskatt er levert.
+>
+
 ## § 10-60
 
 ### 2006-12-15 — lov/2006-12-15-85
@@ -2798,6 +2828,13 @@ refid: "lov/2005-06-17-67"
 *§ 10-60 femte ledd skal lyde:*
 
 > (5) For krav på utbetaling av kompensasjon for merverdiavgift skal fristen regnes fra utløpet av fristen for å sende inn skattemelding etter bestemmelser gitt i medhold av skatteforvaltningsloven § 8-16, jf. § 8-7.
+>
+
+### 2026-12-21 — lov/2026-12-21-98
+
+*§ 10-60 femte ledd skal lyde:*
+
+> (5) For krav på utbetaling av kompensasjon for merverdiavgift regnes fristen fra skattemeldingen er mottatt av skatte- og avgiftsmyndighetene. Ved vedtak som medfører utbetaling av kompensasjon, gjelder fristen etter første ledd tilsvarende.
 >
 
 ## § 11-1
@@ -2903,6 +2940,13 @@ refid: "lov/2005-06-17-67"
 > (4) Av skatt som nevnt i skatteloven § 20-3 etter ny avregning, jf. § 7-2, beregnes renten fra 1. januar i året etter inntektsåret.
 >
 
+### 2026-12-21 — lov/2026-12-21-98
+
+*§ 11-2 sjette ledd skal lyde:*
+
+> (6) Av for mye utbetalt kompensasjon for merverdiavgift beregnes renten fra beløpet ble utbetalt og fram til det treffes vedtak om endring mv., eller ny endret melding kommer fram til skatte- og avgiftsmyndighetene.
+>
+
 ## § 11-3
 
 ### 2005-12-09 — lov/2005-12-09-115
@@ -3000,6 +3044,13 @@ refid: "lov/2005-06-17-67"
 *§ 11-4 femte ledd skal lyde:*
 
 > (5) Ved utbetaling av for mye betalt skatt som nevnt i skatteloven § 20-3 etter ny avregning, jf. § 7-2, skal det beregnes renter fra 1. januar i året etter inntektsåret frem til forfallstidspunktet i § 10-60.
+>
+
+### 2026-12-21 — lov/2026-12-21-98
+
+*§ 11-4 nytt syvende ledd skal lyde:*
+
+> (7) Ved endringsvedtak eller egenretting som medfører utbetaling av merverdiavgiftskompensasjon, skal det beregnes renter fra tre uker etter opprinnelig skattemelding er mottatt av skatte- og avgiftsmyndighetene og fram til forfallstidspunktet i § 10-60. Dersom beløpet i en periode har vært innbetalt til skatte- og avgiftsmyndighetene, gjelder første ledd tilsvarende.
 >
 
 ## § 11-5
@@ -3189,6 +3240,13 @@ refid: "lov/2005-06-17-67"
 ### 2025-04-25 — lov/2025-04-25-12
 
 *§ 12-1 femte ledd oppheves.*
+
+### 2026-12-21 — lov/2026-12-21-98
+
+*§ 12-1 første ledd skal lyde:*
+
+> (1) Foreldelsesloven gjelder med de unntak som følger av annet til fjerde ledd.
+>
 
 ## § 12-2
 

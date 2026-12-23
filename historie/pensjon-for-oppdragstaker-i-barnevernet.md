@@ -123,3 +123,19 @@ refid: "lov/2010-02-12-4"
 ### 2023-11-24 — lov/2023-11-24-83
 
 *§ 3 andre ledd andre punktum oppheves.*
+
+## § 6
+
+### 2026-12-21 — lov/2026-12-21-93
+
+*§ 6 overskrifta skal lyde:*
+
+> § 6. Avtalefestet pensjon
+>
+
+### 2026-12-21 — lov/2026-12-21-93
+
+*§ 6 andre ledd skal lyde:*
+
+> Departementet kan i forskrift fastsette egne vilkår om avtalefestet pensjon for oppdragstakere etter loven her.
+>

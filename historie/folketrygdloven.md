@@ -2684,6 +2684,13 @@ refid: "lov/1997-02-28-19"
 > Stønaden skal dekke de nødvendige utgiftene med fradrag av en egenandel på 10 prosent av full gravferdsstønad.
 >
 
+### 2026-12-21 — lov/2026-12-21-93
+
+*§ 7-3 tredje ledd skal lyde:*
+
+> Stønaden skal dekke de nødvendige utgiftene med fradrag av en egenandel på 20 prosent av full gravferdsstønad.
+>
+
 ## § 7-5
 
 ### 2002-12-20 — lov/2002-12-20-111
@@ -3341,6 +3348,13 @@ refid: "lov/1997-02-28-19"
 > For timelønnede arbeidstakere med skiftende arbeidsperioder omgjøres den aktuelle månedsinntekten til et sykepengegrunnlag per dag i arbeidsgiverperioden ved at inntekten fordeles på antall faktiske arbeidsdager i beregningsperioden.
 >
 
+### 2026-12-21 — lov/2026-12-21-93
+
+*§ 8-28 andre ledd skal lyde:*
+
+> Den aktuelle månedsinntekten skal i utgangspunktet beregnes etter den gjennomsnittlige arbeidsinntekten som arbeidstakeren har hatt i arbeidsforholdet, og som rapporteres til a-ordningen etter reglene i a-opplysningsloven i en nærmere bestemt periode før han eller hun ble arbeidsufør (beregningsperioden). Se likevel fjerde og femte ledd.
+>
+
 ## § 8-29
 
 ### 2001-06-15 — lov/2001-06-15-90
@@ -3818,6 +3832,17 @@ refid: "lov/1997-02-28-19"
 > I § 11-13 andre ledd bokstav c, § 13-2 andre ledd sjuende strekpunkt og § 15-14 første punktum skal ordet «uførepensjon» erstattes med «uføretrygd».
 >
 
+### 2026-12-21 — lov/2026-12-21-93
+
+*§ 8-50 skal lyde:*
+
+> § 8-50. Medlemmer med uføretrygd
+>
+> Når trygden yter sykepenger til et medlem som mottar uføretrygd etter kapittel 12, kan sykepengegrunnlaget ikke overstige fastsatt inntekt etter uførhet, se § 12-9 tredje ledd.
+>
+> Til et medlem som deltar i tiltaket varig tilrettelagt arbeid etter arbeidsmarkedsloven, ytes det likevel sykepenger etter bestemmelsene i kapittelet her ut fra den arbeidsinntekten som medlemmet har i tillegg til uføretrygden.
+>
+
 ## § 8-51
 
 ### 2008-12-19 — lov/2008-12-19-107
@@ -4053,6 +4078,13 @@ refid: "lov/1997-02-28-19"
 *§ 9-5 tredje ledd skal lyde:*
 
 > Retten til omsorgspenger gjelder til og med det kalenderåret barnet fyller 12 år. Dersom barnet er kronisk eller langvarig sykt eller funksjonshemmet, og vilkårene for utvidet rett til omsorgspenger etter § 9-6 andre ledd er oppfylt, gjelder retten til og med det året barnet fyller 18 år.
+>
+
+### 2026-12-21 — lov/2026-12-21-93
+
+*§ 9-5 tredje ledd skal lyde:*
+
+> Retten til omsorgspenger gjelder til og med det kalenderåret barnet fyller 12 år. Dersom barnet er kronisk eller langvarig sykt eller funksjonshemmet, og vilkårene for utvidet rett til omsorgspenger etter § 9-6 andre ledd er oppfylt, gjelder retten til og med det kalenderåret barnet fyller 18 år. Vedtak om utvidet rett til omsorgspenger kan begrenses i tid dersom vilkårene for å gi utvidet rett ikke forventes å være oppfylt til og med det kalenderåret barnet fyller 18 år.
 >
 
 ## § 9-6
@@ -4410,6 +4442,13 @@ refid: "lov/1997-02-28-19"
 > Til et medlem som trenger nødvendig opplæring for å ta seg av og behandle et barn med en funksjonshemning eller en langvarig sykdom, ytes det opplæringspenger dersom medlemmet gjennomgår opplæring ved en godkjent helseinstitusjon eller deltar på foreldrekurs ved et offentlig spesialpedagogisk kompetansesenter.
 >
 > Stønaden kan gis selv om barnet har fylt 18 år.
+>
+
+### 2026-12-21 — lov/2026-12-21-93
+
+*§ 9-14 første ledd skal lyde:*
+
+> Til et medlem som har omsorg for et barn med en funksjonshemming eller en langvarig sykdom, ytes det opplæringspenger dersom medlemmet gjennomgår opplæring ved en godkjent helseinstitusjon eller deltar på anerkjent pedagogisk opplæring. Det er et vilkår at opplæringen er nødvendig for at omsorgspersonen skal kunne ta seg av og behandle barnet.
 >
 
 ## § 9-15

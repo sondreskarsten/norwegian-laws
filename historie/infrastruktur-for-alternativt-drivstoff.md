@@ -21,6 +21,13 @@ refid: "lov/2020-06-19-95"
 > Loven gjelder fra den tid Kongen bestemmer. Fra samme tid oppheves lov 19. juni 2020 nr. 95 om infrastruktur for alternativt drivstoff.
 >
 
+### 2027-01-01 — forskrift/2026-12-18-3073
+
+*Ikraftsetting av lov 19. juni 2026 nr. 63 om infrastruktur for alternativt drivstoff. Loven trer i kraft 1. januar 2027.*
+
+> Ikraftsetting av lov 19. juni 2026 nr. 63 om infrastruktur for alternativt drivstoff. Loven trer i kraft 1. januar 2027.
+>
+
 ## § 1
 
 ### 2023-06-16 — lov/2023-06-16-74
