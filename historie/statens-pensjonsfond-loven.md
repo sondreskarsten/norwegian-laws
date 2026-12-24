@@ -48,6 +48,13 @@ refid: "lov/2005-12-21-123"
 > Loven trer i kraft 1. januar 2027.
 >
 
+### 2027-01-01 — forskrift/2026-12-21-3084
+
+*Ikraftsetting av lov 20. desember 2023 nr. 104 om endringer i lov om Statens pensjonsfond. Loven trer i kraft 1. januar 2027.*
+
+> Ikraftsetting av lov 20. desember 2023 nr. 104 om endringer i lov om Statens pensjonsfond. Loven trer i kraft 1. januar 2027.
+>
+
 ## § 1
 
 ### 2019-06-21 — lov/2019-06-21-31

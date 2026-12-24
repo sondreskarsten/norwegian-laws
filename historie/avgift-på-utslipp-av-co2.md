@@ -18,6 +18,19 @@ refid: "lov/1990-12-21-72"
 > Loven trer i kraft 1. april 2024.
 >
 
+### 2027-01-01 — forskrift/2026-12-21-3083
+
+*Ikraftsetting av lov 20. desember 2023 nr. 96 om oppheving av lov om avgift på utslipp av CO*
+
+> Ikraftsetting av lov 20. desember 2023 nr. 96 om oppheving av lov om avgift på utslipp av CO
+>
+> i petroleumsvirksomhet på kontinentalsokkelen
+>
+> Ikraftsetting av lov 20. desember 2023 nr. 96 om oppheving av lov om avgift på utslipp av CO
+>
+> i petroleumsvirksomhet på kontinentalsokkelen. Loven trer i kraft 1. januar 2027.
+>
+
 ## § 2
 
 ### 2007-01-01 — lov/2006-12-15-78
