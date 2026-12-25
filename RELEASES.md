@@ -6,6 +6,45 @@ No entries exist between 28 July and 2 November 2026: the summary step depended 
 
 <!-- ENTRIES -->
 
+## 2026-12-25
+
+*Oppsummering av endringene, generert fra publiseringens diff*
+
+22 nye dokumenter og 8 endrede dokumenter i denne publiseringen.
+
+Nye dokumenter:
+- forskrift/2026-12-08-3138: Forskrift om endring i deklareringsforskriften (indeksregulering av gebyrsatser) (Klima- og miljødepartementet)
+- forskrift/2026-12-14-3085: Forskrift om endring i forskrift om gebyr og avgift i forbindelse med akvakulturvirksomhet (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-17-3086: Forskrift om endring i forskrift om opptak til høgare utdanning (Kunnskapsdepartementet)
+- forskrift/2026-12-17-3106: Forskrift om opptak ved Universitetet i Sørøst-Norge (Landbruks- og matdepartementet)
+- forskrift/2026-12-18-3087: Forskrift om endring i forskrift om finansforetak og finanskonsern og forskrift om kapitalkrav og gjennomføring av CRR/CRD-regelverket mv. (Finansdepartementet)
+- forskrift/2026-12-18-3088: Forskrift om studier og eksamener ved Universitetet i Oslo (Kunnskapsdepartementet)
+- forskrift/2026-12-18-3090: Forskrift for graden doctor philosophiae (dr.philos.) ved Universitetet i Oslo (Kunnskapsdepartementet)
+- forskrift/2026-12-18-3091: Forskrift om fastsetting av normpriser (Energidepartementet)
+- forskrift/2026-12-18-3092: Forskrift om endring i forskrift om krav til elektrisitetsmålere (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-18-3093: Forskrift om lokale opptak til Universitetet i Oslo (Kunnskapsdepartementet)
+- forskrift/2026-12-18-3099: Forskrift om regulering av fisket etter sei i Nordsjøen og Skagerrak i 2027 (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-18-3107: Forskrift for graden philosophiae doctor (ph.d.) ved Universitetet i Oslo (Kunnskapsdepartementet)
+- forskrift/2026-12-18-3109: Forskrift om endring i forskrift om pass og nasjonalt ID-kort (pass- og ID-kortforskriften) (Justis- og beredskapsdepartementet)
+- forskrift/2026-12-18-3110: Forskrift om regulering av norske fartøys fiske i britisk sone i 2027 (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-18-3139: Forskrift om endring i forskrift om ressursforvaltning i petroleumsvirksomheten (Energidepartementet)
+- forskrift/2026-12-21-3111: Forskrift om klassifisering av varer (tolltariffen) (Finansdepartementet)
+- forskrift/2026-12-21-3121: Forskrift om kvoter i jakt på kystsel i 2027 (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-21-3140: Forskrift om endring i forskrift om midlertidig bruk av utenlandsregistrert motorvogn (midlertidigforskriften) (Finansdepartementet)
+- forskrift/2026-12-21-3142: Forskrift om endring i forskrift om gjennomføring av fiske, fangst og høsting av viltlevende marine ressurser (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-21-3147: Forskrift om endring i forskrift om landtransport av farlig gods (Justis- og beredskapsdepartementet)
+- forskrift/2026-12-21-3148: Forskrift om adgang til å delta i kystfartøygruppens fiske og enkelte andre fiskerier i 2027 (deltakerforskriften) (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-21-3149: Forskrift om regulering av fisket etter makrell i 2027 (Nærings- og fiskeridepartementet)
+
+Endrede dokumenter etter endringskilde:
+- forskrift/2026-12-21-3150 endrer 1 dokument: forskrift/2026-10-23-2117 Delegering av Kongens myndighet etter Grunnloven § 21, for så vidt gjelder konstitusjon av enkelte embetsmenn i inntil ett år, jf. lov 16. juni 2017 nr. 67 om statens ansatte mv. § 14 første ledd, til Digitaliserings- og forvaltningsdepartementet, Justis- og beredskapsdepartementet, Statsministerens kontor og Riksadvokaten
+- forskrift/2026-12-21-3144 endrer 1 dokument: forskrift/1997-03-11-220 Yrkessykdomsforskriften
+- forskrift/2026-12-21-3114 endrer 1 dokument: forskrift/2022-04-06-633 Dyreimportforskriften
+- forskrift/2026-12-18-3108 endrer 1 dokument: forskrift/2009-10-15-1286 Utlendingsforskriften
+- forskrift/2026-12-18-3095 endrer 1 dokument: forskrift/2007-12-04-1353 Forskrift om flyselskaper med driftsforbud
+- forskrift/2026-12-16-3082 endrer 1 dokument: forskrift/2025-09-25-1997 Forskrift om innkjøpsordning for funksjonell internettilgang
+- (endringskilde ikke oppgitt) endrer 2 dokumenter: forskrift/2026-11-30-2560 Midlertidigforskriften; lov/2026-12-18-91 Endringslov til åndsverkloven mv.
+
 ## 2026-12-24
 
 *Oppsummering av endringene, generert fra publiseringens diff*

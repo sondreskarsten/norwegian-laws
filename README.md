@@ -11,40 +11,42 @@ The current reader reflects the consolidated sources selected for its last succe
 Recent parsed amendment acts, ordered by their source publication date and refreshed by the publishing workflow:
 
 <!-- AI_SUMMARY_START -->
-*Oppsummering av endringene, generert fra publiseringens diff · 2026-12-24*
+*Oppsummering av endringene, generert fra publiseringens diff · 2026-12-25*
 
-24 nye dokumenter og 8 endrede dokumenter i denne publiseringen.
+22 nye dokumenter og 8 endrede dokumenter i denne publiseringen.
 
 Nye dokumenter:
-- forskrift/2026-12-16-3001: Forskrift om endring i forskrift om normaltransport på riks-, fylkes- og kommunale veger (Samferdselsdepartementet)
-- forskrift/2026-12-16-3002: Forskrift om endring i forskrift om tømmertransport på riks-, fylkes- og kommunale veger (Samferdselsdepartementet)
-- forskrift/2026-12-16-3003: Forskrift om endring i forskrift om modulvogntog på riks-, fylkes- og kommunale veger (Samferdselsdepartementet)
-- forskrift/2026-12-16-3004: Forskrift om endring i forskrift om spesialtransport på riks-, fylkes- og kommunale veger (Samferdselsdepartementet)
-- forskrift/2026-12-16-3005: Forskrift om endring i forskrift om 12/100 for spesialtransport på riks-, fylkes- og kommunale veger (Samferdselsdepartementet)
-- forskrift/2026-12-16-3006: Forskrift om endring i forskrift om 12/65 for mobilkran, betongpumpebil og liftbil på riks-, fylkes- og kommunale veger (Samferdselsdepartementet)
-- forskrift/2026-12-16-3064: Forskrift om endring i forskrift om vilkårsparkering for allmennheten og håndheving av private parkeringsreguleringer (parkeringsforskriften) (Samferdselsdepartementet)
-- forskrift/2026-12-17-3010: Forskrift om endring i forskrift om grossistvirksomhet med legemidler (grossistforskriften) (Helse- og omsorgsdepartementet)
-- forskrift/2026-12-17-3011: Forskrift om endring i forskrift om stønad til dekning av utgifter til undersøkelse og behandling hos lege (Helse- og omsorgsdepartementet)
-- forskrift/2026-12-17-3012: Forskrift om endring i forskrift om førerkort (førerkortforskriften) (Samferdselsdepartementet)
-- forskrift/2026-12-17-3014: Forskrift om fastsettelse av avgiftsgrunnlag og avgiftssatser i folketrygden for visse grupper medlemmer for året 2027 (Arbeids- og inkluderingsdepartementet)
-- forskrift/2026-12-17-3015: Forskrift om endring i forskrift om styring og opplysningsplikt i petroleumsvirksomheten og på enkelte landanlegg (styringsforskriften) (Energidepartementet\nKlima- og miljødepartementet)
-- forskrift/2026-12-17-3065: Forskrift om endring i forskrift om utforming og utrustning av innretninger med mer i petroleumsvirksomheten (innretningsforskriften) (Energidepartementet)
-- forskrift/2026-12-17-3066: Forskrift om endring i forskrift om tekniske og operasjonelle forhold på landanlegg i petroleumsvirksomheten med mer (Energidepartementet)
-- forskrift/2026-12-18-3007: Stortingsvedtak om formues- og inntektsskatt til Svalbard for inntektsåret 2027
-- forskrift/2026-12-18-3008: Stortingsvedtak om avgift av kol som blir utført frå Svalbard, for budsjetterminen 2027 (Stortinget)
-- forskrift/2026-12-18-3016: Forskrift om endring i forskrift om lån fra Husbanken (Kommunal- og distriktsdepartementet)
-- forskrift/2026-12-18-3017: Overføring av myndighet etter forurensningsloven begrenset til gjennomføring og håndheving av forskrift om fjerning av vrak etter reglene i Nairobi-konvensjonen fra Klima- og miljødepartementet til Nærings- og fiskeridepartementet (Statsministerens kontor)
-- forskrift/2026-12-18-3068: Forskrift om endring i forskrift om tilsynsrådet for tvangsreturer og utlendingsinternatet (Justis- og beredskapsdepartementet)
-- forskrift/2026-12-18-3069: Forskrift om statens utlendingsinternat (Justis- og beredskapsdepartementet)
-- forskrift/2026-12-18-3070: Forskrift om overgangsregler til lov 18. desember 2026 nr. 79 om endringer i regnskapsloven mv. (forenkling) (Finansdepartementet)
-- forskrift/2026-12-18-3074: Forskrift om endring i forskrift til bokføringsloven (Finansdepartementet)
-- forskrift/2026-12-18-3075: Forskrift om endring i forskrift til utfylling og gjennomføring mv. av regnskapsloven av 17. juli 1998 nr. 56 (Finansdepartementet)
-- forskrift/2026-12-18-3076: Forskrift om endring i forskrift til skatteforvaltningsloven (Finansdepartementet)
+- forskrift/2026-12-08-3138: Forskrift om endring i deklareringsforskriften (indeksregulering av gebyrsatser) (Klima- og miljødepartementet)
+- forskrift/2026-12-14-3085: Forskrift om endring i forskrift om gebyr og avgift i forbindelse med akvakulturvirksomhet (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-17-3086: Forskrift om endring i forskrift om opptak til høgare utdanning (Kunnskapsdepartementet)
+- forskrift/2026-12-17-3106: Forskrift om opptak ved Universitetet i Sørøst-Norge (Landbruks- og matdepartementet)
+- forskrift/2026-12-18-3087: Forskrift om endring i forskrift om finansforetak og finanskonsern og forskrift om kapitalkrav og gjennomføring av CRR/CRD-regelverket mv. (Finansdepartementet)
+- forskrift/2026-12-18-3088: Forskrift om studier og eksamener ved Universitetet i Oslo (Kunnskapsdepartementet)
+- forskrift/2026-12-18-3090: Forskrift for graden doctor philosophiae (dr.philos.) ved Universitetet i Oslo (Kunnskapsdepartementet)
+- forskrift/2026-12-18-3091: Forskrift om fastsetting av normpriser (Energidepartementet)
+- forskrift/2026-12-18-3092: Forskrift om endring i forskrift om krav til elektrisitetsmålere (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-18-3093: Forskrift om lokale opptak til Universitetet i Oslo (Kunnskapsdepartementet)
+- forskrift/2026-12-18-3099: Forskrift om regulering av fisket etter sei i Nordsjøen og Skagerrak i 2027 (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-18-3107: Forskrift for graden philosophiae doctor (ph.d.) ved Universitetet i Oslo (Kunnskapsdepartementet)
+- forskrift/2026-12-18-3109: Forskrift om endring i forskrift om pass og nasjonalt ID-kort (pass- og ID-kortforskriften) (Justis- og beredskapsdepartementet)
+- forskrift/2026-12-18-3110: Forskrift om regulering av norske fartøys fiske i britisk sone i 2027 (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-18-3139: Forskrift om endring i forskrift om ressursforvaltning i petroleumsvirksomheten (Energidepartementet)
+- forskrift/2026-12-21-3111: Forskrift om klassifisering av varer (tolltariffen) (Finansdepartementet)
+- forskrift/2026-12-21-3121: Forskrift om kvoter i jakt på kystsel i 2027 (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-21-3140: Forskrift om endring i forskrift om midlertidig bruk av utenlandsregistrert motorvogn (midlertidigforskriften) (Finansdepartementet)
+- forskrift/2026-12-21-3142: Forskrift om endring i forskrift om gjennomføring av fiske, fangst og høsting av viltlevende marine ressurser (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-21-3147: Forskrift om endring i forskrift om landtransport av farlig gods (Justis- og beredskapsdepartementet)
+- forskrift/2026-12-21-3148: Forskrift om adgang til å delta i kystfartøygruppens fiske og enkelte andre fiskerier i 2027 (deltakerforskriften) (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-21-3149: Forskrift om regulering av fisket etter makrell i 2027 (Nærings- og fiskeridepartementet)
 
 Endrede dokumenter etter endringskilde:
-- forskrift/2026-12-18-3072 endrer 1 dokument: forskrift/2022-04-06-633 Dyreimportforskriften
-- forskrift/2026-12-17-3013 endrer 1 dokument: forskrift/2025-01-29-115 Forskrift om lagring og bruk av gjødsel mv.
-- (endringskilde ikke oppgitt) endrer 6 dokumenter: forskrift/2025-12-19-2784 Forskrift om fastsettelse av avgiftsgrunnlag og avgiftssatser i folketrygden for visse grupper medlemmer for året 2026; forskrift/2025-12-19-2785 Forskrift om avgifter til folketrygden for året 2026 for misjonærer mv. som er medlem i folketrygden i medhold av folketrygdloven § 2-8; forskrift/2025-12-19-2786 Forskrift om avgifter til folketrygden for året 2026 for arbeidstakere utsendt til Norge fra Amerikas forente stater, Canada og Sør-Korea; lov/2023-12-20-104 Endringslov til lov om Statens pensjonsfond; lov/2023-12-20-96 Endringslov til lov om avgift på utslipp av CO2; lov/2026-06-19-46 Endringslov til politiregisterloven og grenseloven mv.
+- forskrift/2026-12-21-3150 endrer 1 dokument: forskrift/2026-10-23-2117 Delegering av Kongens myndighet etter Grunnloven § 21, for så vidt gjelder konstitusjon av enkelte embetsmenn i inntil ett år, jf. lov 16. juni 2017 nr. 67 om statens ansatte mv. § 14 første ledd, til Digitaliserings- og forvaltningsdepartementet, Justis- og beredskapsdepartementet, Statsministerens kontor og Riksadvokaten
+- forskrift/2026-12-21-3144 endrer 1 dokument: forskrift/1997-03-11-220 Yrkessykdomsforskriften
+- forskrift/2026-12-21-3114 endrer 1 dokument: forskrift/2022-04-06-633 Dyreimportforskriften
+- forskrift/2026-12-18-3108 endrer 1 dokument: forskrift/2009-10-15-1286 Utlendingsforskriften
+- forskrift/2026-12-18-3095 endrer 1 dokument: forskrift/2007-12-04-1353 Forskrift om flyselskaper med driftsforbud
+- forskrift/2026-12-16-3082 endrer 1 dokument: forskrift/2025-09-25-1997 Forskrift om innkjøpsordning for funksjonell internettilgang
+- (endringskilde ikke oppgitt) endrer 2 dokumenter: forskrift/2026-11-30-2560 Midlertidigforskriften; lov/2026-12-18-91 Endringslov til åndsverkloven mv.
 <!-- AI_SUMMARY_END -->
 
 <!-- RECENT_AMENDMENTS_START -->
@@ -62,11 +64,11 @@ Endrede dokumenter etter endringskilde:
 
 | Date | Amendment | Targets |
 |---|---|---|
-| 2026-12-22 | Forskrift om endring i forskrift om spesielle kvoteordninger for ky… | [`forskrift/2003-11-07-1309`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2003-11-07-1309.html) [`forskrift/2005-03-04-193`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2005-03-04-193.html) [`forskrift/2006-10-13-1157`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2006-10-13-1157.html) |
-| 2026-12-22 | Endr. i deklareringsforskriften | [`forskrift/2015-05-19-541`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2015-05-19-541.html) |
-| 2026-12-22 | Forskrift om endring i forskrift om gebyr og avgift i forbindelse m… | [`forskrift/2001-12-21-1597`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2001-12-21-1597.html) |
-| 2026-12-22 | Endr. i finansieringsforskriften | [`forskrift/2026-03-23-454`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2026-03-23-454.html) |
-| 2026-12-22 | Forskrift om endring i forskrift om opptak til høgare utdanning | [`forskrift/2025-09-11-1850`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2025-09-11-1850.html) |
+| 2026-12-23 | Endr. i Sjøfartsdirektoratets gebyrtariff | [`forskrift/2009-12-21-1738`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2009-12-21-1738.html) |
+| 2026-12-23 | Forskrift om endring i forskrift om kost-nytteanalyse av muligheten… | [`forskrift/2024-09-25-2263`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2024-09-25-2263.html) |
+| 2026-12-23 | Forskrift om endring i forskrift om krav til CO2-utslipp mv. for pr… | [`forskrift/2018-12-28-2247`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2018-12-28-2247.html) |
+| 2026-12-23 | Forskrift om endring i forskrift om krav til CO2-utslipp mv. for pr… | [`forskrift/2018-12-28-2247`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2018-12-28-2247.html) |
+| 2026-12-23 | Forskrift om endring i forskrift om studier og eksamen ved Universi… | [`forskrift/2025-06-12-1278`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2025-06-12-1278.html) |
 <!-- RECENT_AMENDMENTS_END -->
 
 ## Read, search, and subscribe
