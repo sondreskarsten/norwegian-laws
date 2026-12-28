@@ -6,6 +6,27 @@ No entries exist between 28 July and 2 November 2026: the summary step depended 
 
 <!-- ENTRIES -->
 
+## 2026-12-28
+
+*Oppsummering av endringene, generert fra publiseringens diff*
+
+7 nye dokumenter og 4 endrede dokumenter i denne publiseringen.
+
+Nye dokumenter:
+- forskrift/2026-12-17-3160: Forskrift om ikke-kommersiell forflytning av kjæledyr (kjæledyrforskriften) (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-18-3089: Forskrift om endring i forskrift til utfylling og gjennomføring mv. av skatteloven av 26. mars 1999 nr. 14 (Finansdepartementet)
+- forskrift/2026-12-18-3163: Stortingsvedtak om inntekter ved tildeling av tillatelser for 2027 (Stortinget)
+- forskrift/2026-12-21-3168: Forskrift om regulering av fisket etter brosme og lange nord for 62° N i 2027 (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-21-3169: Forskrift om regulering av fisket etter torsk i Nordsjøen og Skagerrak i 2027 (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-21-3170: Forskrift om forbud mot fiske i gyteområder for torsk i Norges økonomiske sone sør for 62° i 2027 (Nærings- og fiskeridepartementet)
+- forskrift/2026-12-21-3175: Forskrift om regulering av fisket etter hyse sør for 62 grader nord i Nordsjøen og Skagerrak i 2027 (Nærings- og fiskeridepartementet)
+
+Endrede dokumenter etter endringskilde:
+- forskrift/2026-12-21-3200 endrer 1 dokument: forskrift/1999-11-19-1158 FSFIN Forskrift til skatteloven
+- forskrift/2026-12-21-3112 endrer 1 dokument: forskrift/2014-12-10-1572 Kravforskriften
+- forskrift/2026-12-18-3162 endrer 1 dokument: forskrift/2005-04-12-319 Forskrift om tilsetningsstoffer i forvarer
+- forskrift/2026-12-16-3158 endrer 1 dokument: forskrift/2025-09-25-1997 Forskrift om innkjøpsordning for funksjonell internettilgang
+
 ## 2026-12-25
 
 *Oppsummering av endringene, generert fra publiseringens diff*
