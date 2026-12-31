@@ -242,7 +242,7 @@ def _parse_law_metadata(soup: BeautifulSoup) -> dict:
         "title": extract_header_text(header, "title"),
         "short_title": extract_header_text(header, "titleShort"),
         "ministry": "\n".join(extract_header_list(header, "ministry")),
-        "date_in_force": extract_header_field(header, "dateInForce"),
+        "date_in_force": _text(header.find("dd", class_="dateInForce")) if header.find("dd", class_="dateInForce") else "",
         "last_amended": last_amended,
         "last_amended_in_force": last_amended_in_force,
         "legal_area": "\n".join(extract_header_list(header, "legalArea")),
