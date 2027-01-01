@@ -56,6 +56,16 @@ def test_second_stream_agrees_with_the_parsed_model():
     assert not result["lost"] and not result["novel"]
 
 
+def test_in_force_dates_on_separate_lines_keep_the_space_between_them():
+    for lines in ("2026-12-21 med virkning fra 2026,<br/>2026-12-21,<br/>2027-01-04",
+                  "<p>2026-12-21 med virkning fra 2026,</p><p>2026-12-21,</p><p>2027-01-04</p>"):
+        document = DOCUMENT.replace(b'<dd class="dateInForce">1991-01-01</dd>',
+                                    f'<dd class="dateInForce">{lines}</dd>'.encode())
+        law = parse_law(document)
+        assert law.date_in_force == "2026-12-21 med virkning fra 2026, 2026-12-21, 2027-01-04"
+        assert compare_document(document, asdict(law))["header"] == {}
+
+
 def test_second_stream_reports_header_and_body_disagreement():
     law = asdict(parse_law(DOCUMENT))
     law["ministry"] = "FinansdepartementetNærings- og fiskeridepartementet"
